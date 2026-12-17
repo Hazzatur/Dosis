@@ -1,0 +1,46 @@
+# Dosis sync server behind Caddy (automatic HTTPS with a real certificate).
+# See docs/sync-server.md#compose-with-caddy. Run from this folder (server/):
+#
+#   1. Put the hashed tokens-file lines in ./tokens.txt (docs/sync-server.md#tokens).
+#   2. Replace dosis.example.com in deploy/Caddyfile with your domain (its DNS must point here).
+#   3. docker compose up -d --build        # or: podman compose up -d --build
+#
+# Ports 80 and 443 must be reachable from the internet for the Let's Encrypt challenge.
+name: dosis
+
+services:
+  dosis:
+    build:
+      context: ..                  # the repository root: the Dockerfile needs the Gradle wrapper
+      dockerfile: server/Dockerfile
+    image: localhost/dosis-server:0.8.0
+    restart: unless-stopped
+    environment:
+      DOSIS_TOKENS_FILE: /etc/dosis/tokens.txt
+      DOSIS_TRUST_PROXY: "true"    # Caddy sets X-Forwarded-For; the right-most entry is used
+    volumes:
+      - dosis-data:/data
+      - ./tokens.txt:/etc/dosis/tokens.txt:ro,Z
+    read_only: true
+    tmpfs:
+      - /tmp:rw,exec,nosuid,nodev,size=64m   # the SQLite driver unpacks a native library here
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    # No "ports:": only Caddy reaches the server, over the compose network.
+
+  caddy:
+    image: docker.io/library/caddy:2
+    restart: unless-stopped
+    depends_on:
+      dosis:
+        condition: service_healthy   # uses the image's HEALTHCHECK
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro,Z
+      - caddy-data:/data             # certificates; keep this volume
+      - caddy-config:/config
+
+volumes:
+  dosis-data: {}
+  caddy-data: {}
+  caddy-config: {}

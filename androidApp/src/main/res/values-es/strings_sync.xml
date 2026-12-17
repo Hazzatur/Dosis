@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package sync (v0.3). -->
+<resources>
+    <string name="sync_channel_name">Sincronización</string>
+    <string name="sync_notification_syncing">Sincronizando…</string>
+</resources>

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "meds" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="as_needed">si es necesario</string>
+    <string name="course_ends">termina el %1$s</string>
+    <plurals name="course_progress">
+        <item quantity="one">%1$d de %2$d dosis tomada</item>
+        <item quantity="many">%1$d de %2$d dosis tomadas</item>
+        <item quantity="other">%1$d de %2$d dosis tomadas</item>
+    </plurals>
+    <string name="course_stopped">Suspendida el %1$s</string>
+    <string name="ed_add_time">Agregar hora</string>
+    <string name="ed_amount">Cantidad por dosis</string>
+    <string name="ed_amount_changed_body">Las dosis pasadas conservan la cantidad con la que se registraron. Las nuevas usarán %1$s. Si tu médico te indicó un tratamiento nuevo, mejor usa “Empezar tratamiento nuevo”.</string>
+    <string name="ed_amount_changed_title">¿Cambiar la cantidad?</string>
+    <string name="ed_apply">Aplicar</string>
+    <string name="ed_backfill">¿Generar las dosis pasadas para registrarlas?</string>
+    <string name="ed_backfill_off">Solo se planean las dosis de ahora en adelante.</string>
+    <string name="ed_backfill_on">Las dosis anteriores aparecen como “sin registrar” para que las registres. Nunca suenan.</string>
+    <string name="ed_change_anyway">Cambiar cantidad</string>
+    <string name="ed_change_schedule_title">¿Cambiar el horario?</string>
+    <string name="ed_choose">Elegir…</string>
+    <string name="ed_color">Color</string>
+    <string-array name="ed_colors">
+        <item>Verde azulado</item>
+        <item>Índigo</item>
+        <item>Morado</item>
+        <item>Rosa</item>
+        <item>Naranja</item>
+        <item>Ámbar</item>
+        <item>Cian</item>
+        <item>Café</item>
+        <item>Gris</item>
+        <item>Oliva</item>
+    </string-array>
+    <string name="ed_count_label">Dosis</string>
+    <string name="ed_days_label">Días</string>
+    <string name="ed_delete_body">No se puede deshacer. Para terminar el tratamiento y conservar el registro, usa Suspender tratamiento.</string>
+    <plurals name="ed_delete_logged">
+        <item quantity="one">Su %1$d dosis registrada ya no se mostrará.</item>
+        <item quantity="many">Sus %1$d dosis registradas ya no se mostrarán.</item>
+        <item quantity="other">Sus %1$d dosis registradas ya no se mostrarán.</item>
+    </plurals>
+    <string name="ed_delete_med">Eliminar medicina</string>
+    <string name="ed_delete_title">¿Eliminar %1$s?</string>
+    <string name="ed_deleted_msg">%1$s eliminada</string>
+    <string name="ed_end_count">Un número de dosis</string>
+    <string name="ed_end_days">Durante un número de días</string>
+    <string name="ed_end_ongoing">Sin fecha de fin</string>
+    <string name="ed_end_until">Hasta una fecha</string>
+    <string name="ed_err_amount">Escribe una cantidad mayor que 0</string>
+    <string name="ed_err_count">Escribe un número de dosis de 1 a 500</string>
+    <string name="ed_err_days">Escribe el número de días</string>
+    <string name="ed_err_end">Elige por cuánto tiempo tomarla</string>
+    <string name="ed_err_first">Elige cuándo es la primera dosis</string>
+    <string name="ed_err_interval">Elige cuántas horas entre dosis</string>
+    <string name="ed_err_name">Escribe el nombre de la medicina</string>
+    <string name="ed_err_next">Elige cuándo es la siguiente dosis</string>
+    <string name="ed_err_prn">Usa números enteros positivos o déjalo vacío</string>
+    <string name="ed_err_rule">Elige cómo se toma</string>
+    <string name="ed_err_times">Agrega al menos una hora</string>
+    <string name="ed_every_h">Cada %1$d h</string>
+    <string name="ed_first_dose">Primera dosis</string>
+    <string name="ed_first_just_took">Ya la tomé</string>
+    <string name="ed_first_just_took_help">La primera dosis se registrará como tomada a esta hora: %1$s.</string>
+    <string name="ed_first_pick">Elegir fecha y hora</string>
+    <string name="ed_form">Presentación</string>
+    <string-array name="ed_forms">
+        <item>Tableta</item>
+        <item>Cápsula</item>
+        <item>Suspensión</item>
+        <item>Jarabe</item>
+        <item>Inhalador</item>
+        <item>Gotas</item>
+        <item>Inyección</item>
+        <item>Crema</item>
+        <item>Otro</item>
+    </string-array>
+    <string name="ed_hours">Horas</string>
+    <string name="ed_how_often">Cada cuánto</string>
+    <plurals name="ed_impact_added">
+        <item quantity="one">por %1$d dosis nueva.</item>
+        <item quantity="many">por %1$d dosis nuevas.</item>
+        <item quantity="other">por %1$d dosis nuevas.</item>
+    </plurals>
+    <string name="ed_impact_from">Desde %1$s.</string>
+    <string name="ed_impact_kept">Las dosis pasadas se conservan como están.</string>
+    <string name="ed_impact_recalc">Las próximas dosis se recalculan.</string>
+    <plurals name="ed_impact_replaced">
+        <item quantity="one">%1$d dosis próxima se reemplaza</item>
+        <item quantity="many">%1$d dosis próximas se reemplazan</item>
+        <item quantity="other">%1$d dosis próximas se reemplazan</item>
+    </plurals>
+    <string name="ed_instructions">Indicaciones</string>
+    <string name="ed_instructions_hint">p. ej. con alimentos</string>
+    <string name="ed_meds_empty">Aún no hay medicinas. Agrega una o importa una receta desde Ajustes.</string>
+    <string name="ed_midday">Al mediodía %1$s</string>
+    <string name="ed_minutes">Minutos</string>
+    <string name="ed_more">Más opciones</string>
+    <string name="ed_morning">En la mañana %1$s</string>
+    <string name="ed_name">Nombre</string>
+    <string name="ed_new_course">Empezar tratamiento nuevo</string>
+    <string name="ed_new_course_banner">El tratamiento anterior se suspendió. Revisa los datos y guarda para empezar el nuevo.</string>
+    <string name="ed_next_dose">Los cambios empiezan desde</string>
+    <string name="ed_next_dose_date">Fecha de la siguiente dosis</string>
+    <string name="ed_next_dose_help">Las dosis anteriores se conservan como están.</string>
+    <string name="ed_next_dose_time">Hora de la siguiente dosis</string>
+    <string name="ed_night">En la noche %1$s</string>
+    <string name="ed_ongoing_warning">Sin fecha de fin: los recordatorios siguen hasta que suspendas esta medicina.</string>
+    <string name="ed_optional">Opcional</string>
+    <string name="ed_other">Otro</string>
+    <string name="ed_preview_first">primera %1$s</string>
+    <string name="ed_preview_incomplete">Completa el horario para ver las dosis.</string>
+    <string name="ed_preview_last">última %1$s</string>
+    <string name="ed_preview_next_times">Siguientes:</string>
+    <string name="ed_preview_none">No hay dosis con estos datos.</string>
+    <string name="ed_preview_ongoing">Sin fecha de fin</string>
+    <string name="ed_preview_prn">Si es necesario: sin recordatorios. Registra cada dosis con “Tomar ahora”.</string>
+    <plurals name="ed_preview_total">
+        <item quantity="one">%1$d dosis</item>
+        <item quantity="many">%1$d dosis</item>
+        <item quantity="other">%1$d dosis</item>
+    </plurals>
+    <string name="ed_prn_ingredient_hint">Revisa que no comparta un ingrediente con otra medicina que tomes (por ejemplo paracetamol en antigripales o combinaciones).</string>
+    <string name="ed_prn_last_uses">Últimas veces:</string>
+    <plurals name="ed_prn_limit_max">
+        <item quantity="one">máximo %1$d en 24 h</item>
+        <item quantity="many">máximo %1$d en 24 h</item>
+        <item quantity="other">máximo %1$d en 24 h</item>
+    </plurals>
+    <string name="ed_prn_limit_min">Al menos %1$s entre dosis</string>
+    <string name="ed_prn_max">Máximo … en 24 h</string>
+    <string name="ed_prn_min">Al menos … horas entre dosis</string>
+    <string name="ed_remove">quitar</string>
+    <string name="ed_resume">Reanudar</string>
+    <string name="ed_resume_body">¿Cuándo es la siguiente dosis? No se agregan las dosis del tiempo en que estuvo suspendida.</string>
+    <string name="ed_resume_title">¿Reanudar %1$s?</string>
+    <string name="ed_resumed_msg">%1$s reanudada</string>
+    <string name="ed_rule_interval">Cada cierto número de horas</string>
+    <string name="ed_rule_prn">Si es necesario</string>
+    <string name="ed_rule_times">A horas fijas</string>
+    <string name="ed_section_how_long">Por cuánto tiempo</string>
+    <string name="ed_section_preview">Vista previa</string>
+    <string name="ed_section_stopped">Suspendidas</string>
+    <string name="ed_section_what">Qué</string>
+    <string name="ed_section_when">Cuándo</string>
+    <string name="ed_seg_care_plan">Plan de cuidados</string>
+    <string name="ed_seg_medicines">Medicinas</string>
+    <string name="ed_selected">seleccionado</string>
+    <string name="ed_start_date">Fecha de inicio</string>
+    <string name="ed_stop">Suspender tratamiento</string>
+    <string name="ed_stopped_msg">%1$s suspendida</string>
+    <string name="ed_strength">Concentración</string>
+    <string name="ed_strength_hint">p. ej. 500 mg</string>
+    <string name="ed_times">Horas</string>
+    <string name="ed_title_edit">Editar medicina</string>
+    <string name="ed_title_new">Agregar medicina</string>
+    <string name="ed_unit">Unidad</string>
+    <string-array name="ed_units">
+        <item>tableta</item>
+        <item>cápsula</item>
+        <item>mL</item>
+        <item>gotas</item>
+        <item>disparo</item>
+        <item>sobre</item>
+        <item>aplicación</item>
+        <item>unidad</item>
+    </string-array>
+    <string name="ed_warn_long_course">Tratamiento muy largo: revisa cuándo termina.</string>
+    <string name="ed_warn_many_times">Muchas dosis al día: revisa tu receta.</string>
+    <string name="ed_warn_short_interval">Intervalo muy corto: revisa tu receta.</string>
+    <string name="ed_warn_start_past">La primera dosis es en el pasado.</string>
+    <string name="every_n_hours">cada %1$d h</string>
+    <string name="next_dose">Siguiente: %1$s</string>
+    <string name="stop_course">Suspender tratamiento</string>
+    <string name="stop_course_body">Se eliminarán las dosis futuras. Hazlo solo si tu médico te indicó suspenderlo. El historial se conserva.</string>
+    <string name="stop_course_title">¿Suspender %1$s?</string>
+    <!-- v0.7 multi-person (plan-final §6/§8) -->
+    <string name="ed_person">Persona</string>
+    <string name="ed_title_new_person">Agregar medicina · %1$s</string>
+    <string name="ed_title_edit_person">Editar medicina · %1$s</string>
+    <string name="ed_group">Grupo (opcional)</string>
+    <string name="ed_group_supplements">Suplementos</string>
+    <string name="ed_group_prescription">Receta</string>
+    <string name="ed_move_to_person">Pasar a otra persona…</string>
+    <string name="ed_move_title">¿Pasar a %1$s?</string>
+    <string name="ed_move_body">Su historial de dosis también se pasa. A partir de ahora, sus recordatorios muestran %1$s.</string>
+    <string name="meds_empty_person">Aún no hay medicinas · %1$s</string>
+</resources>

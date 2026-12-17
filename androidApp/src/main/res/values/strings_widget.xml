@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package widget (v0.3). -->
+<resources>
+    <string name="widget_description">The next medicines at a glance. Tap it to open Dosis.</string>
+    <string name="widget_due_now">Due now</string>
+    <string name="widget_next">Next: %1$s</string>
+    <string name="widget_tomorrow_at">tomorrow %1$s</string>
+    <string name="widget_yesterday_at">yesterday %1$s</string>
+    <!-- %1$s = short weekday ("Mon"), %2$s = time -->
+    <string name="widget_day_at">%1$s %2$s</string>
+    <string name="widget_nothing">Nothing scheduled</string>
+    <string name="widget_open">Open Dosis</string>
+    <plurals name="widget_more">
+        <item quantity="one">+%d more</item>
+        <item quantity="other">+%d more</item>
+    </plurals>
+    <plurals name="widget_med_count">
+        <item quantity="one">%d medicine</item>
+        <item quantity="other">%d medicines</item>
+    </plurals>
+    <plurals name="widget_not_logged">
+        <item quantity="one">%d not logged</item>
+        <item quantity="other">%d not logged</item>
+    </plurals>
+    <string name="widget_preview_title">Next: 20:00</string>
+    <string name="widget_preview_body">2 medicines</string>
+
+    <string name="widget_settings_title">Home-screen widget</string>
+    <string name="widget_settings_desc">Shows the next doses for the people this device rings for. Tap it to open Dosis.</string>
+    <string name="widget_show_names">Show medicine names on the widget</string>
+    <string name="widget_show_names_hint">Off: the widget only says how many. Anyone who sees your home screen can read it.</string>
+    <string name="widget_names_hidden_lock">App lock is on, so the widget keeps names hidden.</string>
+    <string name="widget_add">Add to home screen</string>
+
+    <!-- Optional Take button (v0.6, off by default). -->
+    <string name="widget_take_switch">Take button on the widget</string>
+    <string name="widget_take_hint_off">Off: the widget never logs a dose.</string>
+    <string name="widget_take_hint_on">On: one tap logs the medicines due now as taken. The button shows only when one person\'s group is due and nothing needs checking (a dose not logged, or the next dose close). Otherwise, open Dosis. To undo, open Dosis.</string>
+    <string name="widget_take_hint_lock">App lock is on, so the widget has no Take button.</string>
+    <string name="widget_take">Take</string>
+    <string name="widget_take_all">Take all</string>
+    <!-- Button description for screen readers (v0.7): %1$d = how many medicines, %2$s = the slot's time, %3$s = the
+         person's label. Never medicine names. -->
+    <plurals name="widget_take_desc_person">
+        <item quantity="one">%3$s · Take: %1$d medicine due at %2$s</item>
+        <item quantity="other">%3$s · Take all: %1$d medicines due at %2$s</item>
+    </plurals>
+    <string name="widget_open_to_log">Open Dosis to log</string>
+    <!-- %1$s = time of the widget Take -->
+    <string name="widget_logged_at">Logged at %1$s</string>
+    <string name="widget_take_refused">Not logged. Open Dosis.</string>
+
+    <!-- v0.7 people (plan v07 §5.3/§8). Shown when sync is on and this device rings for nobody (redteam copy 11). -->
+    <string name="widget_ring_nobody">This device won\'t ring for anyone.</string>
+    <!-- Label of a person who has no name yet (the default person is 1). Same text as person_numbered_fallback. -->
+    <string name="widget_person_numbered">Person %1$d</string>
+</resources>

@@ -1,0 +1,46 @@
+{
+  "request": {
+    "protocol": 1,
+    "deviceId": "device-a",
+    "since": "42",
+    "changes": [
+      {
+        "table": "dose",
+        "id": "med-1@1797134400",
+        "updatedAt": 1797134460000,
+        "updatedBy": "device-a",
+        "deleted": false,
+        "enc": 0,
+        "data": "{\"id\":\"med-1@1797134400\",\"medicationId\":\"med-1\",\"plannedAt\":1797134400000,\"status\":\"TAKEN\",\"actualAt\":1797134460000,\"updatedAt\":1797134460000,\"updatedBy\":\"device-a\"}"
+      },
+      {
+        "table": "medication",
+        "id": "med-1",
+        "updatedAt": 1797134000000,
+        "updatedBy": "device-b",
+        "deleted": true,
+        "enc": 0,
+        "data": "{}"
+      }
+    ]
+  },
+  "response": {
+    "cursor": "57",
+    "changes": [
+      {
+        "table": "vital",
+        "id": "v-1",
+        "updatedAt": 1797134500000,
+        "updatedBy": "device-b",
+        "deleted": false,
+        "enc": 0,
+        "data": "{\"id\":\"v-1\",\"takenAt\":1797134500000,\"temperatureC\":38.4}"
+      }
+    ],
+    "hasMore": false,
+    "rejected": [ { "table": "dose", "id": "x", "reason": "future_timestamp" } ],
+    "serverTime": 1797134600000,
+    "epoch": "e1"
+  },
+  "info": { "serverTime": 1797134600000, "version": "0.2.0", "protocol": 1 }
+}

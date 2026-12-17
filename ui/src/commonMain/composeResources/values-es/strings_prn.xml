@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "prn" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="ed_prn_log_anyway">Registrar de todos modos</string>
+    <string name="ed_prn_logged">%1$s registrada (%2$s)</string>
+    <string name="ed_prn_max_body">En las últimas 24 h: %1$d de %2$d. Si registras esta, serían %3$d de %2$d.</string>
+    <string name="ed_prn_max_title">Límite diario alcanzado</string>
+    <string name="ed_prn_min_is">Deben pasar al menos %1$s entre dosis.</string>
+    <string name="ed_prn_next_at">Siguiente: %1$s</string>
+    <string name="ed_prn_override_max">Registrada a pesar de la advertencia de límite diario</string>
+    <string name="ed_prn_override_min">Registrada a pesar de la advertencia de intervalo mínimo</string>
+    <string name="ed_prn_same_ingredient">Otras medicinas pueden tener el mismo ingrediente (por ejemplo paracetamol en antigripales). Cuéntalas también. Si tienes duda, pregunta a tu farmacéutico.</string>
+    <string name="ed_prn_soon_body">La última dosis fue hace %1$s (%2$s).</string>
+    <string name="ed_prn_soon_title">Es muy pronto para otra dosis de %1$s</string>
+    <string name="ed_prn_wait">Esperar</string>
+    <!-- v0.7 multi-person (plan-final §6/§8, UX §4). -->
+    <string name="ed_prn_max_title_person">Límite diario alcanzado · %1$s</string>
+    <string name="prn_for">Para %1$s</string>
+    <string name="prn_take_now_desc">%1$s · Tomar %2$s ahora</string>
+</resources>

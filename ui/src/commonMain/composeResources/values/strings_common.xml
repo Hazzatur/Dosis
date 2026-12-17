@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "common" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="backfill_when_title">When did you take %1$s?</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="ed_close">Close</string>
+    <string name="ed_cp_add">Add</string>
+    <string name="ed_cp_add_question">Add a question for the doctor</string>
+    <string name="ed_date">Date</string>
+    <string name="ed_discard">Discard</string>
+    <string name="ed_discard_title">Discard changes?</string>
+    <string name="ed_edit">Edit</string>
+    <string name="ed_err_until">Choose the last day</string>
+    <string name="ed_err_until_before">The last day is before the start</string>
+    <string name="ed_keep_editing">Keep editing</string>
+    <string name="ed_last_day">Last day</string>
+    <string name="ed_n_h">%1$d h</string>
+    <string name="ed_n_h_min">%1$d h %2$d min</string>
+    <string name="ed_prn_earlier">Took it earlier…</string>
+    <string name="ed_prn_recent_title">Taken in the last 24 h:</string>
+    <string name="ed_prn_take_now">Take %1$s now</string>
+    <string name="ed_save_failed">Could not save</string>
+    <string name="ed_time">Time</string>
+    <string name="every_n_min">every %1$d min</string>
+    <string name="exported">Backup saved</string>
+    <string name="import_failed">Could not import</string>
+    <string name="import_prescription">Import prescription</string>
+    <string name="imported">Prescription imported</string>
+    <string name="n_min">%1$d min</string>
+    <string name="ok">OK</string>
+    <plurals name="restore_count_doses">
+        <item quantity="one">%1$d logged dose</item>
+        <item quantity="other">%1$d logged doses</item>
+    </plurals>
+    <plurals name="restore_count_meds">
+        <item quantity="one">%1$d medicine</item>
+        <item quantity="other">%1$d medicines</item>
+    </plurals>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="section_questions">Questions for the doctor or pharmacist</string>
+    <string name="state_due">Due</string>
+    <string name="state_not_logged">Not logged</string>
+    <string name="state_overdue">Late</string>
+    <string name="state_skipped">Skipped</string>
+    <string name="state_taken">Taken</string>
+    <string name="state_unknown">Not sure</string>
+    <string name="state_upcoming">Upcoming</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_meds">Meds</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_vitals">Vitals</string>
+    <string name="undo">Undo</string>
+    <string name="yesterday">yesterday</string>
+</resources>

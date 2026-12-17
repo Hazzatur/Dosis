@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sonido personalizado (W5) -->
+    <string name="sound_from_file">Usar un archivo de sonido…</string>
+    <string name="sound_from_file_help">Se copia a la carpeta Notifications/Dosis del teléfono para que Android pueda reproducirlo. Hasta 5 MB.</string>
+    <string name="sound_file_too_large">Ese archivo pesa más de 5 MB. Elige un sonido más corto.</string>
+    <string name="sound_file_not_audio">Ese archivo no es un sonido que Android pueda reproducir.</string>
+    <string name="sound_file_failed">No se pudo copiar el sonido. Se sigue usando el anterior.</string>
+    <string name="sound_file_set">Los recordatorios ahora usan “%1$s”. Envía un recordatorio de prueba para comprobar que lo escuchas.</string>
+    <string name="sound_file_long">Este sonido dura más de 30 segundos; Android podría cortarlo.</string>
+    <string name="sound_missing_title">Sonido de recordatorio restablecido</string>
+    <string name="sound_missing_body">Tu sonido personalizado ya no existe; se usa el predeterminado.</string>
+
+    <!-- Restaurar (W5) -->
+
+    <!-- Exportar CSV (W5) -->
+</resources>

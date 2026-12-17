@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.8 Show connect code (package CODE): the screen-lock prompt before the code is shown. Copy: plan-final.md §6. -->
+<resources>
+    <string name="show_code_auth_title">Confirm it\'s you</string>
+    <string name="show_code_auth_subtitle">To show the connect code</string>
+</resources>

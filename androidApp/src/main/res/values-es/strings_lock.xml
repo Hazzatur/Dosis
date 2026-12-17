@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package lock (v0.3). -->
+<resources>
+    <string name="lock_section">Privacidad</string>
+    <string name="lock_app">Bloquear Dosis</string>
+    <string name="lock_app_help">Pide tu huella, rostro o bloqueo de pantalla al abrir Dosis y después de 1 minuto fuera. Las alarmas y los botones de las notificaciones siguen funcionando con Dosis bloqueada.</string>
+    <string name="lock_no_device_lock">Primero configura un bloqueo de pantalla (PIN, patrón o contraseña) en el teléfono.</string>
+    <string name="lock_alarm_shows">En la pantalla de bloqueo, la alarma muestra</string>
+    <string name="lock_alarm_names">Nombres de las medicinas</string>
+    <string name="lock_alarm_count">Solo cuántas</string>
+    <string name="lock_alarm_help">“Tomé todas” y “Posponer” funcionan igual.</string>
+    <string name="lock_alarm_forced">Con “Bloquear Dosis” activado, la alarma muestra solo cuántas sobre la pantalla de bloqueo. “Tomé todas” y “Posponer” siguen funcionando.</string>
+    <string name="lock_alarm_show">Mostrar</string>
+    <plurals name="lock_alarm_count_due">
+        <item quantity="one">Es hora de tomar %d medicina</item>
+        <item quantity="many">Es hora de tomar %d medicinas</item>
+        <item quantity="other">Es hora de tomar %d medicinas</item>
+    </plurals>
+    <string name="lock_title">Dosis está bloqueada</string>
+    <string name="lock_unlock">Desbloquear</string>
+    <string name="lock_prompt_title">Desbloquear Dosis</string>
+    <string name="lock_enable_prompt_title">Activar el bloqueo de Dosis</string>
+    <string name="lock_prompt_subtitle">Usa tu huella, rostro o bloqueo de pantalla</string>
+    <string name="lock_unavailable_now">Este teléfono ya no tiene bloqueo de pantalla, así que Dosis no se puede bloquear.</string>
+    <string name="lock_turn_off_continue">Desactivar el bloqueo y continuar</string>
+    <string name="lock_alarms_still_work">Las alarmas siguen sonando aunque Dosis esté bloqueada.</string>
+</resources>

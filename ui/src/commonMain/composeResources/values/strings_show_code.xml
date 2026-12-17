@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.8 Settings → Data → "Show connect code". Reviewed copy: don't reword it. Compose rules: only %1$s / %1$d
+     placeholders, no escaped quotes. -->
+<resources>
+    <string name="show_code_button">Show connect code</string>
+    <string name="show_code_title">Show your connect code?</string>
+    <string name="show_code_body">This code is the key to all the health data on your server. Anyone who scans or photographs it can read and change that data from anywhere your server can be reached. Show it only to set up a device you trust, where no one else can see your screen. The new device uses this device's token: hiding the code doesn't cancel it, and removing that token from the server disconnects both.</string>
+    <string name="show_code_computer">On a computer, screenshots, screen sharing and remote-desktop apps can capture it.</string>
+    <string name="show_code_confirm">Show code</string>
+    <string name="show_code_hide">Hide code</string>
+    <string name="show_code_qr_desc">QR connect code for %1$s</string>
+    <string name="show_code_text_a11y">Token, hidden from screen readers</string>
+    <string name="show_code_footer">Closes by itself after 2 minutes or when you leave Dosis.</string>
+    <string name="show_code_closed">The code was hidden. Show it again if you still need it.</string>
+    <string name="show_code_how">On the other phone, open Dosis → Settings → Data → Connect… → Scan QR code. On a computer, choose Connect… and type the server address and the token shown below. Spaces in the token don't matter.</string>
+    <string name="show_code_unavailable">Can't read this device's connect code. Ask whoever runs your Dosis server for a new one.</string>
+</resources>

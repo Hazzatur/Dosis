@@ -1,0 +1,5 @@
+• Recordatorios más firmes: si una notificación falla, suena una sencilla y el siguiente recordatorio siempre queda listo.
+• Se quitan las notificaciones viejas de dosis que ya reemplazó la siguiente.
+• "2 tabletas": las unidades se traducen y van en plural.
+• Reemplazar todos los datos con un respaldo, con copia de protección y Deshacer.
+• Sincronización: pega el código de conexión; errores de certificado más claros; el otro teléfono deja de sonar al tomar tus dosis.

@@ -1,0 +1,42 @@
+# Allowlist: send ONLY what the server build needs. Everything else (personal health data,
+# signing keys, local SDK paths, Firebase config, build output) never enters the context.
+*
+!gradlew
+!gradle/
+!settings.gradle.kts
+!build.gradle.kts
+!gradle.properties
+!server/
+!protocol/
+!LICENSE
+
+# Never, even if a rule above is widened later.
+private/
+**/private/
+local.properties
+**/local.properties
+**/build
+.gradle
+**/.gradle
+**/.kotlin
+dist
+*.jks
+*.keystore
+google-services.json
+*.receta.json
+# photos or scans of prescriptions dropped at the project root
+/*.jpg
+/*.jpeg
+/*.png
+/*.heic
+/*.webp
+/*.pdf
+.git
+# Deployment files next to the code: not needed to build, and tokens/databases must never
+# end up in a build layer.
+server/compose.yaml
+server/deploy
+**/*tokens*.txt
+**/*.db
+**/*.db-wal
+**/*.db-shm

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package sync/scan (v0.6, QR scanner for the sync connect code). Copy: redteam.md M10. -->
+<resources>
+    <string name="scan_button">Escanear código QR</string>
+    <string name="scan_title">Escanea el código de conexión</string>
+    <string name="scan_hint">Apunta la cámara al código QR del servidor o de otro dispositivo.</string>
+    <string name="scan_not_dosis">Este no es un código de conexión de Dosis.</string>
+    <string name="scan_permission_denied">Dosis usa la cámara solo para escanear este código. También puedes pegar el código.</string>
+    <string name="scan_permission_off">El acceso a la cámara está desactivado para Dosis. Actívalo en la configuración del teléfono o pega el código.</string>
+    <string name="scan_open_settings">Abrir configuración</string>
+    <string name="scan_camera_failed">No se pudo abrir la cámara. Cierra otras apps que la usen e inténtalo de nuevo, o pega el código.</string>
+    <string name="scan_close">Cerrar</string>
+    <string name="scan_starting">Abriendo la cámara…</string>
+    <string name="scan_torch">Linterna</string>
+    <string name="scan_code_read">Código leído. Revisa la dirección del servidor y toca “Siguiente”.</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "calendar" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="cal_day">Day</string>
+    <plurals name="cal_day_desc">
+        <item quantity="one">Day %1$d: %2$d of %3$d dose taken</item>
+        <item quantity="other">Day %1$d: %2$d of %3$d doses taken</item>
+    </plurals>
+    <string name="cal_month">Month</string>
+    <string name="cal_next">Next</string>
+    <string name="cal_nothing">Nothing scheduled.</string>
+    <string name="cal_prev">Previous</string>
+    <string name="cal_today">Go to today</string>
+    <string name="cal_week">Week</string>
+    <string name="cal_year">Year</string>
+    <plurals name="ed_cal_prn_count">
+        <item quantity="one">%1$d as-needed dose</item>
+        <item quantity="other">%1$d as-needed doses</item>
+    </plurals>
+    <string name="ed_cal_prn_label">As needed</string>
+    <string name="legend_all_taken">All taken</string>
+    <string name="legend_none_taken">None logged</string>
+    <string name="legend_partial">Some taken</string>
+    <string name="legend_planned">Planned</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.8 Ajustes → Datos → "Mostrar código de conexión". Texto revisado: no lo cambies. -->
+<resources>
+    <string name="show_code_button">Mostrar código de conexión</string>
+    <string name="show_code_title">¿Mostrar tu código de conexión?</string>
+    <string name="show_code_body">Este código es la llave de todos los datos de salud en tu servidor. Quien lo escanee o le tome una foto puede leer y cambiar esos datos desde donde se pueda llegar a tu servidor. Muéstralo solo para configurar un dispositivo de confianza y donde nadie más vea tu pantalla. El dispositivo nuevo usa el token de este: ocultar el código no lo cancela, y si quitas ese token del servidor, se desconectan los dos.</string>
+    <string name="show_code_computer">En una computadora, las capturas de pantalla, compartir pantalla y las apps de escritorio remoto pueden copiarlo.</string>
+    <string name="show_code_confirm">Mostrar código</string>
+    <string name="show_code_hide">Ocultar código</string>
+    <string name="show_code_qr_desc">Código QR de conexión para %1$s</string>
+    <string name="show_code_text_a11y">Token, oculto para lectores de pantalla</string>
+    <string name="show_code_footer">Se cierra solo después de 2 minutos o cuando sales de Dosis.</string>
+    <string name="show_code_closed">El código se ocultó. Vuelve a mostrarlo si todavía lo necesitas.</string>
+    <string name="show_code_how">En el otro teléfono, abre Dosis → Ajustes → Datos → Conectar… → Escanear código QR. En una computadora, elige Conectar… y escribe la dirección del servidor y el token que aparecen abajo. Los espacios en el token no importan.</string>
+    <string name="show_code_unavailable">No se puede leer el código de conexión de este dispositivo. Pide uno nuevo a quien administra tu servidor de Dosis.</string>
+</resources>

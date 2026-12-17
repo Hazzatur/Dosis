@@ -1,0 +1,3 @@
+• Under the hood: the screens are now shared with the coming Linux and web versions of Dosis. On Android everything looks and works as before.
+• Reminders, the alarm page, the widget and the app lock are unchanged.
+• Updated to Compose 1.13 and Material 3 1.5.

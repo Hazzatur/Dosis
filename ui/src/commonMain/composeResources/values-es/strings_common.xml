@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "common" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="backfill_when_title">¿A qué hora tomaste %1$s?</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="ed_close">Cerrar</string>
+    <string name="ed_cp_add">Agregar</string>
+    <string name="ed_cp_add_question">Agregar una pregunta para el médico</string>
+    <string name="ed_date">Fecha</string>
+    <string name="ed_discard">Descartar</string>
+    <string name="ed_discard_title">¿Descartar los cambios?</string>
+    <string name="ed_edit">Editar</string>
+    <string name="ed_err_until">Elige el último día</string>
+    <string name="ed_err_until_before">El último día es antes del inicio</string>
+    <string name="ed_keep_editing">Seguir editando</string>
+    <string name="ed_last_day">Último día</string>
+    <string name="ed_n_h">%1$d h</string>
+    <string name="ed_n_h_min">%1$d h %2$d min</string>
+    <string name="ed_prn_earlier">La tomé antes…</string>
+    <string name="ed_prn_recent_title">Tomado en las últimas 24 h:</string>
+    <string name="ed_prn_take_now">Tomar %1$s ahora</string>
+    <string name="ed_save_failed">No se pudo guardar</string>
+    <string name="ed_time">Hora</string>
+    <string name="every_n_min">cada %1$d min</string>
+    <string name="exported">Respaldo guardado</string>
+    <string name="import_failed">No se pudo importar</string>
+    <string name="import_prescription">Importar receta</string>
+    <string name="imported">Receta importada</string>
+    <string name="n_min">%1$d min</string>
+    <string name="ok">Aceptar</string>
+    <plurals name="restore_count_doses">
+        <item quantity="one">%1$d dosis registrada</item>
+        <item quantity="many">%1$d dosis registradas</item>
+        <item quantity="other">%1$d dosis registradas</item>
+    </plurals>
+    <plurals name="restore_count_meds">
+        <item quantity="one">%1$d medicina</item>
+        <item quantity="many">%1$d medicinas</item>
+        <item quantity="other">%1$d medicinas</item>
+    </plurals>
+    <string name="save">Guardar</string>
+    <string name="saved">Guardado</string>
+    <string name="section_questions">Preguntas para el médico o farmacéutico</string>
+    <string name="state_due">Es hora</string>
+    <string name="state_not_logged">Sin registrar</string>
+    <string name="state_overdue">Atrasada</string>
+    <string name="state_skipped">Omitida</string>
+    <string name="state_taken">Tomada</string>
+    <string name="state_unknown">No sé si la tomé</string>
+    <string name="state_upcoming">Próxima</string>
+    <string name="tab_calendar">Calendario</string>
+    <string name="tab_meds">Medicinas</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="tab_today">Hoy</string>
+    <string name="tab_vitals">Signos</string>
+    <string name="undo">Deshacer</string>
+    <string name="yesterday">ayer</string>
+</resources>

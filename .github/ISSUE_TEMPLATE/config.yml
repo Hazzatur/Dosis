@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/Hazzatur/Dosis/blob/main/SECURITY.md
+    about: Report it privately as SECURITY.md describes, never in a public issue. Never include real health data.
+  - name: Help, FAQ and install guide
+    url: https://github.com/Hazzatur/Dosis/wiki
+    about: "It didn't ring, it rang twice, watches, connecting a device. Puedes escribir en español."
+  - name: Questions about your own medicines
+    url: https://github.com/Hazzatur/Dosis/wiki/Troubleshooting-FAQ
+    about: Dosis can't give medical advice. Ask your doctor or pharmacist.

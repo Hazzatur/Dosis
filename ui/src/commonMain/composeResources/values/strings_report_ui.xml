@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "report_ui" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="report_close">Close</string>
+    <string name="report_empty_range">Nothing was recorded in these dates.</string>
+    <string name="report_entry">Share with doctor</string>
+    <string name="report_failed">Couldn't create the report (%1$s).</string>
+    <string name="report_include_notes">Include dose notes</string>
+    <string name="report_include_notes_hint">Notes are free text and may be private. Off by default.</string>
+    <string name="report_lang_en">English</string>
+    <string name="report_lang_es">Español</string>
+    <string name="report_language">Report language</string>
+    <string name="report_patient_name">Patient name (optional, not saved)</string>
+    <string name="report_preview">Preview of page 1</string>
+    <string name="report_privacy_hint">The report contains health information. It is only sent to the app you choose, and the file is deleted from the phone after an hour.</string>
+    <string name="report_privacy_hint_computer">The report contains health information. Save it only in a folder you trust, and delete it when you no longer need it.</string>
+    <string name="report_range">Dates</string>
+    <string name="report_range_30">Last 30 days</string>
+    <string name="report_range_7">Last 7 days</string>
+    <string name="report_range_course">This course</string>
+    <string name="report_range_custom">Choose dates…</string>
+    <string name="report_range_since_appt">Since last appointment</string>
+    <string name="report_range_value">%1$s to %2$s</string>
+    <string name="report_save_csv">Save doses as CSV</string>
+    <string name="report_save_pdf">Save PDF</string>
+    <string name="report_save_text">Save as text</string>
+    <string name="report_saved">Report saved.</string>
+    <string name="report_share_csv">Share doses as CSV</string>
+    <string name="report_share_pdf">Share PDF</string>
+    <string name="report_share_text">Share as text</string>
+    <string name="report_title">Doctor report</string>
+    <string name="report_working">Preparing the report…</string>
+    <!-- v0.7 multi-person (plan §6, UX §4, RT copy 9) -->
+    <string name="report_person">Person</string>
+    <string name="report_person_only">Includes only this person's medicines, doses, readings, questions and appointments.</string>
+    <plurals name="report_unassigned">
+        <item quantity="one">%1$d entry has no person and isn't included.</item>
+        <item quantity="other">%1$d entries have no person and aren't included.</item>
+    </plurals>
+    <string name="report_unassigned_whose">Whose is this?</string>
+    <string name="report_unassigned_hint">Unknown person. Update Dosis on every device.</string>
+</resources>

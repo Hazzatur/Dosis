@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.7 multi-person: notifications and the alarm page (package R). Copy: plan-final §8 (UX §4 / RT copy). -->
+<resources>
+    <string name="person_numbered_fallback">Persona %1$d</string>
+    <string name="person_unknown_hint">Persona desconocida. Actualiza Dosis en todos los dispositivos.</string>
+    <plurals name="notif_people_title">
+        <item quantity="one">%3$s · %2$s · %1$d medicina</item>
+        <item quantity="many">%3$s · %2$s · %1$d medicinas</item>
+        <item quantity="other">%3$s · %2$s · %1$d medicinas</item>
+    </plurals>
+    <string name="notif_public_person">Recordatorio de medicina · %1$s</string>
+    <string name="today_take_all_person">Tomar todas · %1$s</string>
+    <string name="notif_take_refused">No se registró. Abre Dosis para elegir de quién es la dosis.</string>
+    <string name="alarm_people_title">Hora de la medicina</string>
+    <string name="alarm_people_hint">Registra a cada persona por separado para que ninguna dosis se marque por error.</string>
+    <plurals name="alarm_take_person">
+        <item quantity="one">Tomar · %2$s</item>
+        <item quantity="many">Tomar todas · %2$s</item>
+        <item quantity="other">Tomar todas · %2$s</item>
+    </plurals>
+    <plurals name="alarm_take_person_desc">
+        <item quantity="one">%2$s · Tomar: %1$d medicina, hora %3$s</item>
+        <item quantity="many">%2$s · Tomar todas: %1$d medicinas, hora %3$s</item>
+        <item quantity="other">%2$s · Tomar todas: %1$d medicinas, hora %3$s</item>
+    </plurals>
+    <string name="alarm_logged_person">Registrado · %1$s</string>
+    <string name="alarm_snooze_rest">Posponer las demás %1$d min</string>
+    <plurals name="lock_alarm_count_person">
+        <item quantity="one">Es hora de tomar %1$d medicina · %2$s</item>
+        <item quantity="many">Es hora de tomar %1$d medicinas · %2$s</item>
+        <item quantity="other">Es hora de tomar %1$d medicinas · %2$s</item>
+    </plurals>
+</resources>

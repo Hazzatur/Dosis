@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom sound (W5) -->
+    <string name="sound_from_file">Use a sound file…</string>
+    <string name="sound_from_file_help">Copied to the phone\'s Notifications/Dosis folder so Android can play it. Up to 5 MB.</string>
+    <string name="sound_file_too_large">That file is larger than 5 MB. Pick a shorter sound.</string>
+    <string name="sound_file_not_audio">That file is not a sound Android can play.</string>
+    <string name="sound_file_failed">Could not copy the sound. Your previous sound is still in use.</string>
+    <string name="sound_file_set">Reminders now use “%1$s”. Send a test reminder to check that you can hear it.</string>
+    <string name="sound_file_long">This sound is longer than 30 seconds; Android may cut it off.</string>
+    <string name="sound_missing_title">Reminder sound reset</string>
+    <string name="sound_missing_body">Your custom sound is missing; using the default.</string>
+
+    <!-- Restore (W5) -->
+
+    <!-- CSV export (W5) -->
+</resources>

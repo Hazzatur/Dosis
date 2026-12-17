@@ -1,0 +1,24 @@
+Dosis is a free, open-source medication reminder and tracker. No ads, no account, no tracking. Your data stays on your phone.
+
+<b>Reminders that ring</b>
+• One exact alarm, re-armed after a reboot, an app update or a time-zone change.
+• Alarm style (the default) rings like a clock alarm: it plays on the alarm volume, vibrates and shows a full-screen alarm over the lock screen with Take all, Snooze, Silence and Open.
+• One notification per time slot ("10:00 PM · 5 medicines"), repeated every 10 minutes until you confirm, up to a limit.
+• A setup wizard walks through everything that can stop a reminder from ringing (notifications, exact alarms, battery saving, full-screen alarm, alarm volume, and the extra Xiaomi/Redmi/POCO permissions) and lets you test the alarm with the phone locked.
+
+<b>Safe by design</b>
+• A late dose stays tied to its prescribed time. Once the next dose of the same medicine is due, the older one can only be recorded ("took it at…", "not taken", "not sure"), never offered as "take now".
+• Warns before a dose that is close to the next one. Never auto-marks anything as "missed". No streaks or gamification.
+
+<b>Everything in one place</b>
+• Today: due-now slots, today's timeline, back-fill card, countdowns and questions for your doctor.
+• Calendar: day timeline, week (medicines × days), month and year views. Status uses symbols as well as color.
+• Medicines: every few hours, set times or as needed, with a preview before saving. Editing keeps past history.
+• As needed: one-tap logging with a warning if it is too soon or over the daily limit.
+• Care plan: appointments, questions for your doctor (with a large-text view) and instructions.
+• Vitals: temperature in °C or °F, blood pressure, pulse and SpO₂, with a fever chart.
+• Themes: System, White, Dark and OLED black, with 13 highlight colors or wallpaper colors.
+• Backup and restore (restore merges and never deletes), CSV export, prescription import as JSON.
+• English and Spanish.
+
+Dosis is not a medical device and does not give medical advice. Follow your doctor's and pharmacist's instructions.

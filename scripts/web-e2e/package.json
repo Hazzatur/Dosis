@@ -1,0 +1,7 @@
+{
+  "name": "dosis-web-e2e",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "devDependencies": { "playwright": "1.63.0" }
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Linux desktop app (package D), es-MX (tú). Texto revisado: no lo cambies. -->
+<resources>
+    <string name="desk_honesty">Dosis te avisa en esta computadora solo mientras está encendida, sin suspenderse y con tu sesión iniciada. No puede despertar una laptop suspendida, y el modo No molestar puede silenciarla. Usa tu teléfono como alarma principal.</string>
+    <string name="desk_quit_confirm">¿Salir de Dosis? No te avisará en esta computadora hasta que vuelvas a abrirla.</string>
+    <string name="desk_no_tray">Tu escritorio no tiene bandeja del sistema. Deja Dosis abierta (minimizada) para recibir recordatorios en esta computadora.</string>
+    <string name="desk_own_list">Esta computadora lleva su propia lista. Las dosis que registres en tu teléfono no aparecen aquí, así que esta computadora te avisará aunque ya hayas tomado la dosis. Revisa tu teléfono antes de tomarla.</string>
+    <string name="desk_no_lock">En esta computadora no hay bloqueo de la app. Cualquiera que pueda usar este navegador o esta cuenta de la computadora puede ver tus medicinas. El bloqueo de la app en tu teléfono no protege esta computadora. No uses Dosis en una computadora compartida o pública.</string>
+    <string name="desk_names_in_notifications">Mostrar los nombres de las medicinas en las notificaciones</string>
+    <string name="desk_names_help">Desactivado: las notificaciones solo dicen cuántas medicinas hay que tomar, para que quien esté cerca de tu pantalla no las vea.</string>
+    <string name="desk_start_at_login">Abrir al iniciar sesión</string>
+    <string name="desk_start_at_login_help">Dosis se abre en la bandeja cuando inicias sesión, para poder avisarte.</string>
+    <string name="desk_phone_question">¿También usas Dosis en un teléfono?</string>
+    <string name="desk_yes">Sí</string>
+    <string name="desk_no">No</string>
+    <string name="desk_phone_yes_help">Conecta esta computadora al mismo servidor de Dosis que tu teléfono, para que los dos muestren las mismas dosis.</string>
+    <string name="desk_setup_title">Dosis en esta computadora</string>
+    <string name="desk_test_in_10s">Recordatorio de prueba en 10 s</string>
+    <string name="desk_test_scheduled">En 10 segundos aparecerá un recordatorio de prueba.</string>
+    <string name="desk_done">Listo</string>
+    <string name="desk_section_title">Esta computadora</string>
+    <string name="desk_quit">Salir</string>
+    <string name="desk_quit_dosis">Salir de Dosis</string>
+    <string name="desk_tray_open">Abrir Dosis</string>
+    <string name="desk_tray_next">Próximo recordatorio: %1$s</string>
+    <string name="desk_tray_none">Sin recordatorios programados</string>
+    <string name="desk_tray_quit">Salir…</string>
+    <plurals name="desk_notif_title">
+        <item quantity="one">%2$s · %1$d medicina</item>
+        <item quantity="many">%2$s · %1$d medicinas</item>
+        <item quantity="other">%2$s · %1$d medicinas</item>
+    </plurals>
+    <string name="desk_notif_open_to_see">Abre Dosis para ver qué medicinas tomar.</string>
+    <string name="desk_notif_again">Recordatorio</string>
+    <string name="desk_action_take_all">Tomé todas</string>
+    <string name="desk_action_snooze">Posponer %1$d min</string>
+    <string name="desk_action_open">Abrir</string>
+    <string name="desk_test_title">Recordatorio de prueba</string>
+    <string name="desk_test_body">Si ves y escuchas esto, los recordatorios funcionan.</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "people" (es-MX, tú), v0.7 multi-person (plan-final §8: UX §4 / RT copy, exact).
+     Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="person_numbered_fallback">Persona %1$d</string>
+    <string name="person_unknown_hint">Persona desconocida. Actualiza Dosis en todos los dispositivos.</string>
+
+    <string name="name_prompt_title">¿De quién son estas medicinas?</string>
+    <string name="name_prompt_body">Escribe el nombre de esta persona. Todos los dispositivos sincronizados con este lo van a mostrar, así que usa un nombre, no “yo”.</string>
+    <string name="name_prompt_move_hint">Si algunas son de otra persona, después puedes cambiarlas en Medicinas.</string>
+    <string name="name_prompt_privacy">El nombre o la etiqueta corta se ve en la pantalla de bloqueo. Los nombres de las medicinas siguen tus ajustes de privacidad.</string>
+    <string name="name_prompt_later">Más tarde</string>
+    <string name="name_required_first">Primero ponle nombre a la persona de estas medicinas.</string>
+
+    <string name="people_title">Personas</string>
+    <string name="people_add">Agregar persona</string>
+    <string name="people_name">Nombre</string>
+    <string name="people_name_hint">p. ej. Ana</string>
+    <string name="people_name_required">Escribe un nombre.</string>
+    <string name="people_name_taken">Otra persona ya tiene este nombre.</string>
+    <string name="people_label">Etiqueta corta</string>
+    <string name="people_label_help">Aparece en los recordatorios, la pantalla de bloqueo y el widget. Usa una inicial para más privacidad.</string>
+    <string name="people_label_taken">Otra persona ya usa esta etiqueta.</string>
+    <string name="people_name_similar">Dos nombres empiezan igual. Elige etiquetas fáciles de distinguir.</string>
+    <string name="people_color">Color</string>
+    <string-array name="people_color_names">
+        <item>Azul</item>
+        <item>Naranja</item>
+        <item>Celeste</item>
+        <item>Rosa</item>
+        <item>Violeta</item>
+        <item>Café</item>
+        <item>Gris pizarra</item>
+        <item>Dorado</item>
+    </string-array>
+    <plurals name="people_meds_count">
+        <item quantity="one">%1$d medicina</item>
+        <item quantity="many">%1$d medicinas</item>
+        <item quantity="other">%1$d medicinas</item>
+    </plurals>
+    <string name="people_rings_here">Suena aquí</string>
+    <string name="people_not_ringing_here">No suena aquí</string>
+    <string name="people_delete">Eliminar persona</string>
+    <string name="people_delete_title">¿Eliminar a %1$s?</string>
+    <string name="people_delete_body">Esta persona no tiene medicinas ni mediciones. Se quitará de todos los dispositivos sincronizados.</string>
+    <string name="people_delete_blocked_title">Aún no se puede eliminar a %1$s</string>
+    <string name="people_delete_blocked_body">Esta persona todavía tiene medicinas (también cuentan las suspendidas), mediciones, preguntas o citas. Primero pásalas a otra persona o elimínalas.</string>
+    <string name="people_show_meds">Ver sus medicinas</string>
+    <string name="people_update_first_title">Primero actualiza todos tus dispositivos</string>
+    <string name="people_update_first_body">Las versiones anteriores de Dosis (antes de la 0.7) en un teléfono, una computadora o el servidor no saben de quién es cada medicina. Muestran las medicinas de todos sin nombre, y su “Tomé todas” registra las dosis de todos a esa hora. Actualízalos todos antes de agregar a una segunda persona.</string>
+    <string name="people_update_first_ok">Ya están actualizados, continuar</string>
+
+
+    <string name="filter_everyone">Todos</string>
+    <string name="filter_all_groups">Todos los grupos</string>
+    <string name="filter_row_desc">Mostrar medicinas de</string>
+    <string name="filter_hint_once">Los filtros solo cambian lo que ves. Los recordatorios siguen sonando como lo elegiste para este dispositivo.</string>
+
+    <string name="import_whose">¿De quién es esta receta?</string>
+    <string name="import_new_person">Nueva persona…</string>
+    <string name="import_confirm">Importar</string>
+    <string name="import_already_same">Esta receta ya está en Dosis para %1$s.</string>
+    <string name="import_same_file_other">Esta receta también está en Dosis para %1$s. Se agregó para %2$s como un tratamiento aparte.</string>
+</resources>

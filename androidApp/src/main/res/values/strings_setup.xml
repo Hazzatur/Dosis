@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_step_of">Step %1$d of %2$d</string>
+    <string name="setup_skip_all">Skip setup</string>
+    <string name="setup_close">Close</string>
+    <string name="setup_back">Back</string>
+    <string name="setup_next">Next</string>
+    <string name="setup_skip_step">Skip for now</string>
+    <string name="setup_finish">Finish</string>
+    <string name="setup_all_set">All set</string>
+    <string name="setup_not_yet">Not done yet</string>
+    <string name="setup_unknown">This phone doesn’t let the app check this, so check it yourself.</string>
+    <string name="setup_confirm">I’ve turned this on</string>
+    <string name="setup_open">Open</string>
+    <string name="setup_allow">Allow</string>
+    <string name="setup_open_setting">Open setting</string>
+    <string name="setup_recommended">Recommended</string>
+
+    <string name="setup_welcome_title">Let’s make sure your reminders ring</string>
+    <string name="setup_welcome_body">To save battery, phones can delay, silence or close apps, and you could miss a dose. This takes about a minute. Each step explains what’s needed and opens the right setting.\n\nYou can run it again anytime from Settings.</string>
+    <string name="setup_notif_title">Allow notifications</string>
+    <string name="setup_notif_body">Reminders, the list of medicines due and the Take all / Snooze buttons all appear as notifications.</string>
+    <string name="setup_style_title">How should reminders sound?</string>
+    <string name="setup_style_body">You can change this later in Settings.</string>
+    <string name="setup_exact_title">Allow exact alarms</string>
+    <string name="setup_exact_body">So each reminder rings at the exact minute, instead of whenever Android gets to it.</string>
+    <string name="setup_battery_title">Don’t let battery saving stop reminders</string>
+    <string name="setup_battery_body">Choose Allow (or “Unrestricted”) so Android doesn’t put the app to sleep before a dose. Between reminders the app does nothing, so this barely affects battery.</string>
+    <string name="setup_fullscreen_title">Show the alarm on the lock screen</string>
+    <string name="setup_fullscreen_body">Lets the alarm fill the screen, like a clock alarm, even when the phone is locked.</string>
+    <string name="setup_volume_title">Check the alarm volume</string>
+    <string name="setup_volume_body">Medicine alarms ring at the alarm volume, the same one your clock app uses. The ringtone, call and media volumes don’t change it.</string>
+    <string name="setup_volume_label">Alarm volume</string>
+    <string name="setup_volume_low">That’s quite low. You may not hear it from another room.</string>
+    <string name="setup_autostart_title">Turn on Autostart</string>
+    <string name="setup_autostart_body">Xiaomi, Redmi and POCO phones stop apps from starting in the background unless Autostart is on. Without it, reminders can be lost after a restart or after you clear recent apps.</string>
+    <string name="setup_autostart_open">Open Autostart</string>
+    <string name="setup_lock_title">Let the alarm show over other screens</string>
+    <string name="setup_lock_body">Under Other permissions, allow:\n• Show on Lock screen\n• Display pop-up windows while running in the background\n\nWithout these the phone may only show a notification.</string>
+    <string name="setup_lock_open">Open permissions</string>
+    <string name="setup_test_title">Try it</string>
+    <string name="setup_test_body_alarm">Ring a test alarm now. You should hear it and see the alarm screen. Tap Stop to come back.\n\nTo test the lock screen too, tap “Test in 10 s” and lock your phone right away.</string>
+    <string name="setup_test_body_notif">Send a test reminder now. To test it with the screen off too, tap “Test in 10 s” and lock your phone right away.</string>
+    <string name="setup_test_now">Test now</string>
+    <string name="setup_test_later">Test in 10 s</string>
+    <string name="setup_test_scheduled">Lock your phone now. It will ring in 10 seconds.</string>
+    <string name="setup_test_help">Didn’t hear it, or the alarm screen didn’t appear? Go back through the steps, or read the tips for your phone.</string>
+    <string name="setup_done_title">You’re all set</string>
+    <string name="setup_done_title_pending">Almost there</string>
+    <string name="setup_done_body">You can check this again anytime in Settings → Will reminders ring?</string>
+    <string name="setup_done_pending">You could still miss a reminder because of the items with a warning. You can fix them here or later in Settings.</string>
+
+    <string name="rel_xiaomi_autostart">Autostart on</string>
+    <string name="rel_xiaomi_lock">Lock screen and pop-up permissions</string>
+</resources>

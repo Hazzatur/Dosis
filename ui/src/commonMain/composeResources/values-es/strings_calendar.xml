@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "calendar" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="cal_day">Día</string>
+    <plurals name="cal_day_desc">
+        <item quantity="one">Día %1$d: %2$d de %3$d dosis tomada</item>
+        <item quantity="many">Día %1$d: %2$d de %3$d dosis tomadas</item>
+        <item quantity="other">Día %1$d: %2$d de %3$d dosis tomadas</item>
+    </plurals>
+    <string name="cal_month">Mes</string>
+    <string name="cal_next">Siguiente</string>
+    <string name="cal_nothing">Nada programado.</string>
+    <string name="cal_prev">Anterior</string>
+    <string name="cal_today">Ir a hoy</string>
+    <string name="cal_week">Semana</string>
+    <string name="cal_year">Año</string>
+    <plurals name="ed_cal_prn_count">
+        <item quantity="one">%1$d dosis (si es necesario)</item>
+        <item quantity="many">%1$d dosis (si es necesario)</item>
+        <item quantity="other">%1$d dosis (si es necesario)</item>
+    </plurals>
+    <string name="ed_cal_prn_label">Si es necesario</string>
+    <string name="legend_all_taken">Todas tomadas</string>
+    <string name="legend_none_taken">Ninguna registrada</string>
+    <string name="legend_partial">Algunas tomadas</string>
+    <string name="legend_planned">Programadas</string>
+</resources>

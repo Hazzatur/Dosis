@@ -1,0 +1,3 @@
+• Botón Tomar opcional en el widget (desactivado por defecto: Ajustes → Widget). Registra las dosis que tocan ahora solo cuando no hay nada que revisar.
+• Conecta la sincronización escaneando el código QR que muestra tu servidor.
+• Textos más claros en español e inglés.

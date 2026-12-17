@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "settings" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="about_body">Dosis es software libre y de código abierto (GPL-3.0). Sin anuncios ni rastreo.</string>
+    <string name="change">Cambiar</string>
+    <string name="disclaimer">Dosis te ayuda a recordar; no da consejo médico. Sigue las indicaciones de tu médico y farmacéutico.</string>
+    <string name="export_backup">Exportar respaldo (JSON)</string>
+    <string name="load_bundled">Cargar receta incluida</string>
+    <string name="rel_dontkill">Consejos para tu teléfono (dontkillmyapp.com)</string>
+    <string name="rel_next_alarm">Siguiente recordatorio: %1$s</string>
+    <string name="rel_no_alarm">No hay recordatorio programado</string>
+    <string name="reliability_title">¿Sonarán los recordatorios?</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_accent">Color de resaltado</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_data">Datos</string>
+    <string name="settings_dynamic_color">Usar colores del fondo de pantalla</string>
+    <string name="settings_realert">Repetir si no se registra</string>
+    <string name="settings_reminder_style">Tipo de recordatorio</string>
+    <string name="settings_reminders">Recordatorios</string>
+    <string name="settings_snooze">Tiempo al posponer</string>
+    <string name="settings_sound">Sonido</string>
+    <string name="settings_temperature">Temperatura</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_units">Unidades</string>
+    <string name="settings_vibrate">Vibrar</string>
+    <string name="setup_run_again">Repetir configuración</string>
+    <string name="sound_default">Predeterminado</string>
+    <string name="style_alarm">Alarma</string>
+    <string name="style_alarm_help">Suena con el volumen de alarma, como la alarma de un reloj. Ideal para dosis de noche o madrugada.</string>
+    <string name="style_notification">Notificación</string>
+    <string name="style_notification_help">Sonido normal de notificación. El ahorro de batería puede retrasarlo unos minutos.</string>
+    <string name="test_notification">Enviar recordatorio de prueba</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_light">Blanco</string>
+    <string name="theme_oled">OLED</string>
+    <string name="theme_system">Sistema</string>
+</resources>

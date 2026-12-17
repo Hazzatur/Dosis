@@ -1,0 +1,6 @@
+• Asistente de configuración con alarma de prueba; el estilo alarma suena con el volumen de alarma incluso en Xiaomi/HyperOS.
+• Informe para el médico (PDF, texto, CSV).
+• Copias de seguridad antes de restaurar, "Deshacer última restauración" y copia diaria opcional en una carpeta.
+• Bloqueo opcional de la app y widget de solo lectura.
+• Sincronización experimental con tu propio servidor (desactivada de inicio).
+• Cada dosis registrada guarda su cantidad.

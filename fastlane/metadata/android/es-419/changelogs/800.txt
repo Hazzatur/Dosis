@@ -1,0 +1,6 @@
+• Primera versión pública.
+• Licencias de código abierto: Ajustes → Acerca de.
+• Sincronización: muestra el código de conexión de este dispositivo para conectar otro teléfono o computadora.
+• Al conectar un dispositivo que ya tiene medicinas, puedes elegir la etiqueta corta de esa persona.
+• Widget: "Registrado" y el botón Tomar ahora se quitan a tiempo.
+• Ya no aparece el aviso “se agregó en otro dispositivo” para personas que ya tenías, después de actualizar.

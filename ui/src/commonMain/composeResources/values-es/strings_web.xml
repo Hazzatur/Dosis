@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "web" (es). Owner: W (webApp). Copy marked "red team" is reviewed copy:
+     do not reword it. Compose rules: only %1$s / %1$d placeholders, no escapes but \n. -->
+<resources>
+    <!-- red team -->
+    <string name="web_first_run_data">Tus datos se guardan solo en este navegador, en esta dirección web exacta. Si borras los datos del sitio, usas una ventana privada o Safari hace su limpieza de 7 días, se borran. Exporta un respaldo seguido o conecta tu servidor de Dosis.</string>
+    <string name="web_reminders_honesty">Los recordatorios solo funcionan mientras Dosis está abierta en una pestaña de esta computadora. El navegador puede retrasar o pausar las pestañas en segundo plano, y nada suena si lo cierras o la computadora se suspende. Tu teléfono es tu alarma.</string>
+    <string name="web_no_app_lock">En esta computadora no hay bloqueo de la app. Cualquiera que pueda usar este navegador o esta cuenta de la computadora puede ver tus medicinas. El bloqueo de la app en tu teléfono no protege esta computadora. No uses Dosis en una computadora compartida o pública.</string>
+    <string name="web_delete_body">Esto borra tus medicinas, tu historial y la conexión al servidor solo de este navegador. Tu teléfono y tu servidor conservan los suyos. Si este navegador es tu única copia, exporta antes un respaldo.</string>
+    <string name="web_sound_locked">El sonido está apagado hasta que hagas clic en cualquier parte de Dosis</string>
+    <string name="web_mobile">En un teléfono, usa la app de Dosis: esta versión web no puede sonar de forma confiable.</string>
+    <string name="web_unsent">Guardado en este navegador · todavía no se envía a tu servidor</string>
+
+    <string name="web_first_run_title">Antes de empezar</string>
+    <string name="web_first_run_ok">Entendido</string>
+    <string name="web_delete_title">Borrar los datos de Dosis de este navegador</string>
+    <string name="web_delete_confirm">Borrar de este navegador</string>
+    <string name="web_delete_failed">No se pudo borrar todo. Cierra las otras pestañas de Dosis e inténtalo de nuevo.</string>
+    <string name="web_locked_title">Dosis ya está abierta en otra pestaña.</string>
+    <string name="web_locked_body">Solo una pestaña puede usar tus datos de Dosis a la vez. Sigue en la otra pestaña o usa Dosis aquí; si la usas aquí, la otra se detiene.</string>
+    <string name="web_use_here">Usar aquí</string>
+    <string name="web_cant_save_title">Este navegador no puede guardar los datos de Dosis</string>
+    <string name="web_cant_save_body">Dosis guarda tus datos en el almacenamiento privado del navegador, y aquí no está disponible. Las ventanas privadas y algunas opciones de privacidad lo desactivan. Abre Dosis en una ventana normal de Chrome, Edge, Firefox o Safari actualizado.</string>
+    <string name="web_error_code">Código: %1$s</string>
+    <string name="web_try_again">Reintentar</string>
+    <string name="web_reload_title">Vuelve a cargar Dosis</string>
+    <string name="web_reload_body">Tus datos los guardó una versión de Dosis más nueva que esta página. Vuelve a cargar la página para obtener la versión más nueva. No se cambió nada.</string>
+    <string name="web_reload">Volver a cargar</string>
+    <string name="web_backup_nudge">Pasaron más de 7 días desde tu último respaldo de este navegador. Exporta uno ahora para que, si se borran los datos del navegador, no pierdas los tuyos.</string>
+    <string name="web_backup_export">Exportar respaldo</string>
+    <string name="web_later">Después</string>
+    <plurals name="web_slot_title">
+        <item quantity="one">%2$s · %1$d medicina</item>
+        <item quantity="many">%2$s · %1$d medicinas</item>
+        <item quantity="other">%2$s · %1$d medicinas</item>
+    </plurals>
+    <string name="web_notif_body">Abre Dosis para ver cuáles son y registrarlas.</string>
+    <string name="web_test_title">Recordatorio de prueba</string>
+    <string name="web_test_body">Si ves y escuchas esto, los recordatorios funcionan en esta pestaña.</string>
+    <string name="web_snooze_n">Posponer %1$d min</string>
+    <string name="web_section_browser">Este navegador</string>
+    <string name="web_notifications_title">Notificaciones del navegador</string>
+    <string name="web_notifications_on">Permitidas: los recordatorios también aparecen como notificación del sistema mientras esta pestaña esté abierta.</string>
+    <string name="web_notifications_off">No permitidas: los recordatorios solo aparecen dentro de esta pestaña.</string>
+    <string name="web_notifications_blocked">Bloqueadas en la configuración del sitio en el navegador: los recordatorios solo aparecen dentro de esta pestaña.</string>
+    <string name="web_notifications_allow">Permitir notificaciones</string>
+    <string name="web_storage_title">Almacenamiento</string>
+    <string name="web_storage_persisted">El navegador aceptó no borrar los datos de Dosis por su cuenta.</string>
+    <string name="web_storage_not_persisted">El navegador puede borrar los datos de Dosis si se queda sin espacio. Exporta un respaldo seguido.</string>
+</resources>

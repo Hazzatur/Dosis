@@ -1,0 +1,5 @@
+# Caddy obtains and renews a Let's Encrypt certificate for this name automatically.
+# Replace the name with your own domain; its DNS record must point to this host.
+dosis.example.com {
+    reverse_proxy dosis:8080
+}

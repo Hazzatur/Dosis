@@ -1,0 +1,43 @@
+name: Feature request
+description: An idea that would make Dosis more useful.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Use made-up data only.** Don't include real medicine names, doses, notes, people's names, server addresses or tokens, or backup/CSV/report files. Puedes escribir en español.
+
+        Planned ideas are listed in [docs/PLAN.md](https://github.com/Hazzatur/Dosis/blob/main/docs/PLAN.md). Dosis is maintained in spare time, so replies can take a while.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The situation or problem, in your own words. Use a made-up example such as "Testamol every 8 hours".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How you imagine it could work, if you have an idea.
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - Android
+        - Linux AppImage
+        - Web
+        - Sync server
+    validations:
+      required: false
+  - type: checkboxes
+    id: made_up_data
+    attributes:
+      label: Data
+      options:
+        - label: "I used made-up data: no real medicines, doses, notes, people's names, server addresses or tokens."
+          required: true

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "web" (en). Owner: W (webApp). Copy marked "red team" is reviewed copy:
+     do not reword it. Compose rules: only %1$s / %1$d placeholders, no escapes but \n. -->
+<resources>
+    <!-- red team -->
+    <string name="web_first_run_data">Your data is stored only in this browser, at this exact web address. Clearing site data, a private window, or Safari's 7-day cleanup deletes it. Export a backup often, or connect your Dosis server.</string>
+    <string name="web_reminders_honesty">Reminders work only while Dosis is open in a tab on this computer. Browsers can delay or pause background tabs, and nothing rings when the browser is closed or the computer sleeps. Your phone is your alarm.</string>
+    <string name="web_no_app_lock">There's no app lock on this computer. Anyone who can use this browser or this computer account can see your medicines. The app lock on your phone doesn't protect this computer. Don't use Dosis on a shared or public computer.</string>
+    <string name="web_delete_body">This deletes your medicines, history and server connection from this browser only. Your phone and your server keep theirs. If this browser is your only copy, export a backup first.</string>
+    <string name="web_sound_locked">Sound is off until you click anywhere in Dosis</string>
+    <string name="web_mobile">On a phone, use the Dosis app: this web version can't ring reliably.</string>
+    <string name="web_unsent">Saved in this browser · not sent to your server yet</string>
+
+    <string name="web_first_run_title">Before you start</string>
+    <string name="web_first_run_ok">I understand</string>
+    <string name="web_delete_title">Delete Dosis data from this browser</string>
+    <string name="web_delete_confirm">Delete from this browser</string>
+    <string name="web_delete_failed">Not everything could be deleted. Close other Dosis tabs and try again.</string>
+    <string name="web_locked_title">Dosis is already open in another tab.</string>
+    <string name="web_locked_body">Only one tab can use your Dosis data at a time. Use it there, or use it here instead: the other tab stops.</string>
+    <string name="web_use_here">Use here</string>
+    <string name="web_cant_save_title">This browser can't save Dosis data</string>
+    <string name="web_cant_save_body">Dosis keeps your data in the browser's private storage, and it isn't available here. Private windows and some privacy settings turn it off. Open Dosis in a normal window of an up-to-date Chrome, Edge, Firefox or Safari.</string>
+    <string name="web_error_code">Code: %1$s</string>
+    <string name="web_try_again">Try again</string>
+    <string name="web_reload_title">Reload Dosis</string>
+    <string name="web_reload_body">Your data was saved by a newer version of Dosis than this page. Reload the page to get the newest version. Nothing was changed.</string>
+    <string name="web_reload">Reload</string>
+    <string name="web_backup_nudge">More than 7 days have passed since your last backup from this browser. Export one now so a cleared browser doesn't take your data with it.</string>
+    <string name="web_backup_export">Export backup</string>
+    <string name="web_later">Later</string>
+    <plurals name="web_slot_title">
+        <item quantity="one">%2$s · %1$d medicine</item>
+        <item quantity="other">%2$s · %1$d medicines</item>
+    </plurals>
+    <string name="web_notif_body">Open Dosis to see which ones and log them.</string>
+    <string name="web_test_title">Test reminder</string>
+    <string name="web_test_body">If you can see and hear this, reminders work in this tab.</string>
+    <string name="web_snooze_n">Snooze %1$d min</string>
+    <string name="web_section_browser">This browser</string>
+    <string name="web_notifications_title">Browser notifications</string>
+    <string name="web_notifications_on">Allowed: reminders also show as a system notification while this tab is open.</string>
+    <string name="web_notifications_off">Not allowed: reminders show only inside this tab.</string>
+    <string name="web_notifications_blocked">Blocked in this site's browser settings: reminders show only inside this tab.</string>
+    <string name="web_notifications_allow">Allow notifications</string>
+    <string name="web_storage_title">Storage</string>
+    <string name="web_storage_persisted">The browser agreed not to clear Dosis data on its own.</string>
+    <string name="web_storage_not_persisted">The browser may clear Dosis data when it runs low on space. Export a backup often.</string>
+</resources>

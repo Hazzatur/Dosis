@@ -1,0 +1,6 @@
+• Setup wizard with a test alarm; Alarm style rings on the alarm volume even on Xiaomi/HyperOS.
+• Doctor report (PDF, text, CSV).
+• Safety copies before restore, "Undo last restore" and optional daily backup to a folder.
+• Optional app lock and a read-only home-screen widget.
+• Experimental sync with your own server (off by default).
+• Each logged dose keeps its amount.

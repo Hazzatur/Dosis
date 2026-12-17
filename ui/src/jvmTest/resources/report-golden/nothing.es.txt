@@ -1,0 +1,17 @@
+=== text
+Resumen de Dosis, 01/12/2026 al 14/12/2026
+No hay nada registrado en estas fechas.
+
+Registrado por el paciente en la app Dosis; no verificado por personal médico.
+=== doc
+Title(text=Dosis: resumen de medicamentos y síntomas)
+Para(text=Fechas: 01/12/2026 al 14/12/2026, small=false, bold=false, large=false)
+Para(text=Creado el 14/12/2026 09:00 (zona horaria America/Mexico_City), small=true, bold=false, large=false)
+Para(text=Registrado por el paciente en la app Dosis; no verificado por personal médico., small=true, bold=false, large=false)
+Gap(points=6.0)
+Para(text=No hay nada registrado en estas fechas., small=false, bold=false, large=false)
+=== pdf
+Generado por Dosis el 14/12/2026 09:00. No es consejo médico.
+Página 1 de 3
+=== csv
+﻿medication,strength,planned,status,actual,as_needed,note,amount,unit

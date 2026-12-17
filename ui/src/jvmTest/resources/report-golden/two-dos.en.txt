@@ -1,0 +1,62 @@
+=== text
+Dosis summary, Dec 1, 2026 to Dec 14, 2026
+Patient: Persona Dos
+Placebina: due 5 · on time 3 · late 0 · skipped 1 · not sure 0 · not logged 1
+Fever ≥ 38.0 °C: episodes 1 · highest 39.2 °C
+Blood pressure: readings 1 · ▲ 0 · ▼ 0
+
+Questions for the doctor:
+1. Placebina with coffee?
+
+Recorded by the patient in the Dosis app; not verified by a clinician.
+=== doc
+Title(text=Dosis: medication and symptom summary)
+Para(text=Patient: Persona Dos, small=false, bold=true, large=false)
+Para(text=Dates: Dec 1, 2026 to Dec 14, 2026, small=false, bold=false, large=false)
+Para(text=Created Dec 14, 2026 09:00 (time zone America/Mexico_City), small=true, bold=false, large=false)
+Para(text=Recorded by the patient in the Dosis app; not verified by a clinician., small=true, bold=false, large=false)
+Gap(points=6.0)
+Heading(text=Medicines)
+Table(weights=[3.0, 2.2, 2.6, 2.6], header=[Medicine, Amount, Schedule, Course], rows=[[Placebina 20 mg, 1 tablet, daily at 09:00, Dec 10, 2026 to Dec 14, 2026
+active]], numeric=[])
+Heading(text=Scheduled doses)
+Table(weights=[3.0, 1.2, 1.2, 1.2, 1.2, 1.2, 1.3], header=[Medicine, Due, On time, Late, Skipped, Not sure, Not logged], rows=[[Placebina, 5, 3, 0, 1, 0, 1]], numeric=[1, 2, 3, 4, 5, 6])
+Para(text=On time = taken within 60 min of the planned time. Only doses planned up to the time of this report are counted. These are counts as recorded by the patient, not scores., small=true, bold=false, large=false)
+Heading(text=Late, skipped and unlogged doses)
+Table(weights=[2.2, 3.0, 2.0, 1.8, 1.6], header=[Planned, Medicine, What happened, Taken at, Delay], rows=[[Dec 11, 2026 09:00, Placebina 20 mg, Skipped, —, —], [Dec 13, 2026 09:00, Placebina 20 mg, Not logged, —, —]], numeric=[])
+Heading(text=Temperature)
+Para(text=Readings: 1 · lowest 39.2 °C · highest 39.2 °C, small=false, bold=false, large=false)
+Table(weights=[2.0, 2.6, 2.6, 1.4], header=[Date, Lowest, Highest, Readings], rows=[[Dec 11, 2026, 39.2 °C · 07:00, 39.2 °C · 07:00, 1]], numeric=[3])
+Para(text=Fever episodes (≥ 38.0 °C), small=false, bold=true, large=false)
+Para(text=• Dec 11, 2026 07:00: peak 39.2 °C, readings above the threshold: 1, after a fever reducer: 0; no lower reading yet, small=false, bold=false, large=false)
+Para(text=Last reading at or above 38.0 °C: Dec 11, 2026 07:00, small=false, bold=false, large=false)
+Para(text=Temperatures are shown in °C; readings typed in °F are also shown as typed, in brackets. Readings less than 12 h apart belong to the same episode., small=true, bold=false, large=false)
+Heading(text=Blood pressure, pulse and oxygen)
+Table(weights=[2.6, 2.0, 1.2, 1.2], header=[Time, BP (mmHg), Pulse, SpO₂], rows=[[Dec 12, 2026 07:00, 132/84, 90, —]], numeric=[1, 2, 3])
+Para(text=▲ blood pressure at or above 140/90 mmHg · ▼ below 90/60 mmHg · SpO₂ ▼ below 94%. Simple reference marks only, not a diagnosis., small=true, bold=false, large=false)
+Heading(text=Questions for the doctor)
+Para(text=1. Placebina with coffee?, small=false, bold=false, large=true)
+Lines(count=2)
+Heading(text=Care plan)
+Para(text=Appointments, small=false, bold=true, large=false)
+Para(text=• Dec 20, 2026 16:00 · Dentist, small=false, bold=false, large=false)
+=== report csv
+﻿medication,strength,planned,status,actual,as_needed,note,amount,unit,person
+"Placebina","20 mg","2026-12-10T09:00","TAKEN","2026-12-10T09:20","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-11T09:00","SKIPPED","2026-12-11T09:20","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-12T09:00","TAKEN","2026-12-12T09:20","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-13T09:00","PLANNED","","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-14T09:00","TAKEN","2026-12-14T09:20","false","","1","tablet","Persona Dos"
+
+=== doses csv
+﻿medication,strength,planned,status,actual,as_needed,note,amount,unit,person
+"Placebina","20 mg","2026-12-10T09:00","TAKEN","2026-12-10T09:20","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-11T09:00","SKIPPED","2026-12-11T09:20","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-12T09:00","TAKEN","2026-12-12T09:20","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-13T09:00","PLANNED","","false","","1","tablet","Persona Dos"
+"Placebina","20 mg","2026-12-14T09:00","TAKEN","2026-12-14T09:20","false","","1","tablet","Persona Dos"
+
+=== vitals csv
+﻿time,temperature_c,systolic,diastolic,pulse,spo2,weight_kg,after_antipyretic,note,person
+"2026-12-11T07:00","39.2","","","","","","false","","Persona Dos"
+"2026-12-12T07:00","","132","84","90","","","false","","Persona Dos"

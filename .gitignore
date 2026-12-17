@@ -1,0 +1,35 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+# Signing material: keys live outside the repo (docs/release.md)
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.properties
+google-services.json
+# Personal health data — never commit
+/private/
+*.receta.json
+# photos or scans of prescriptions dropped at the project root
+/*.jpg
+/*.jpeg
+/*.png
+/*.heic
+/*.webp
+/*.pdf
+dist/
+
+# Sync server tokens (compose/podman examples)
+tokens.txt
+server/tokens.txt
+
+# Local planning notes and worker notes (never published)
+.claude/
+NOTES-*.md

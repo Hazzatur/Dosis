@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "vitals" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="fever">fever</string>
+    <string name="vitals_after_antipyretic">Within 4 h of a fever reducer (e.g. paracetamol)</string>
+    <string name="vitals_after_antipyretic_short">after fever reducer</string>
+    <string name="vitals_bp">BP</string>
+    <string name="vitals_diastolic">Diastolic</string>
+    <string name="vitals_history">History</string>
+    <string name="vitals_new">New reading</string>
+    <string name="vitals_pulse">Pulse</string>
+    <string name="vitals_red_flags">Seek urgent care (911) for trouble breathing, chest pain, confusion, bluish lips, fever that does not come down, or if you feel much worse.</string>
+    <string name="vitals_systolic">Systolic</string>
+    <string name="vitals_temp_chart">Temperature</string>
+    <string name="vitals_temperature">Temperature</string>
+    <!-- v0.7 multi-person (UX §4) -->
+    <string name="vitals_new_person">New reading · %1$s</string>
+</resources>

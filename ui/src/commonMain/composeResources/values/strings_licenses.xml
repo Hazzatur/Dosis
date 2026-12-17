@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "licenses" (en): Settings → About → Open-source licenses (LicensesScreen.kt).
+     Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="licenses_button">Open-source licenses</string>
+    <string name="licenses_title">Open-source licenses</string>
+    <string name="licenses_app_body">Dosis is free software under the GNU General Public License, version 3 or later: you may use, share and change it under its terms. It comes with no warranty.</string>
+    <string name="licenses_source">Source code</string>
+    <string name="licenses_third_party">Dosis includes code from these open-source projects, each under its own license. Some of them include other libraries; follow each link for their notices.</string>
+    <string name="licenses_show_text">Show license text</string>
+    <string name="licenses_hide_text">Hide license text</string>
+    <string name="licenses_version">Version %1$s</string>
+    <string name="licenses_text_error">The license text could not be loaded. It is also at %1$s</string>
+</resources>

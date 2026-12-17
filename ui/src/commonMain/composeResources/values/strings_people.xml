@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "people" (en), v0.7 multi-person (plan-final §8: UX §4 / RT copy, exact).
+     Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="person_numbered_fallback">Person %1$d</string>
+    <string name="person_unknown_hint">Unknown person. Update Dosis on every device.</string>
+
+    <string name="name_prompt_title">Who are these medicines for?</string>
+    <string name="name_prompt_body">Type this person's name. Every device synced with this one shows it, so use a name, not “me”.</string>
+    <string name="name_prompt_move_hint">If some of them are someone else's, you can move them later in Medicines.</string>
+    <string name="name_prompt_privacy">The name or short label shows on the lock screen. Medicine names still follow your privacy settings.</string>
+    <string name="name_prompt_later">Later</string>
+    <string name="name_required_first">First, give a name to the person these medicines are for.</string>
+
+    <string name="people_title">People</string>
+    <string name="people_add">Add person</string>
+    <string name="people_name">Name</string>
+    <string name="people_name_hint">e.g. Ana</string>
+    <string name="people_name_required">Enter a name.</string>
+    <string name="people_name_taken">Another person already has this name.</string>
+    <string name="people_label">Short label</string>
+    <string name="people_label_help">Shown on reminders, the lock screen and the widget. Use an initial for more privacy.</string>
+    <string name="people_label_taken">Another person already uses this label.</string>
+    <string name="people_name_similar">Two names start the same. Pick labels that are easy to tell apart.</string>
+    <string name="people_color">Color</string>
+    <string-array name="people_color_names">
+        <item>Blue</item>
+        <item>Orange</item>
+        <item>Sky blue</item>
+        <item>Pink</item>
+        <item>Violet</item>
+        <item>Brown</item>
+        <item>Slate</item>
+        <item>Gold</item>
+    </string-array>
+    <plurals name="people_meds_count">
+        <item quantity="one">%1$d medicine</item>
+        <item quantity="other">%1$d medicines</item>
+    </plurals>
+    <string name="people_rings_here">Rings here</string>
+    <string name="people_not_ringing_here">Doesn't ring here</string>
+    <string name="people_delete">Delete person</string>
+    <string name="people_delete_title">Delete %1$s?</string>
+    <string name="people_delete_body">This person has no medicines or readings. They will be removed from every synced device.</string>
+    <string name="people_delete_blocked_title">Can't delete %1$s yet</string>
+    <string name="people_delete_blocked_body">This person still has medicines (stopped ones count), readings, questions or appointments. Move or delete them first.</string>
+    <string name="people_show_meds">Show their medicines</string>
+    <string name="people_update_first_title">Update every device first</string>
+    <string name="people_update_first_body">Older versions of Dosis (before 0.7) on a phone, computer or the server don't know whose medicine is whose. They show everyone's medicines without names, and their “Take all” logs everyone's doses at that time. Update all of them before adding a second person.</string>
+    <string name="people_update_first_ok">All updated, continue</string>
+
+
+    <string name="filter_everyone">Everyone</string>
+    <string name="filter_all_groups">All groups</string>
+    <string name="filter_row_desc">Show medicines for</string>
+    <string name="filter_hint_once">Filters only change what you see. Reminders still ring as set for this device.</string>
+
+    <string name="import_whose">Whose prescription is this?</string>
+    <string name="import_new_person">New person…</string>
+    <string name="import_confirm">Import</string>
+    <string name="import_already_same">This prescription is already in Dosis for %1$s.</string>
+    <string name="import_same_file_other">This prescription is also in Dosis for %1$s. It was added for %2$s as a separate course.</string>
+</resources>

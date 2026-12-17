@@ -1,0 +1,26 @@
+# Test-only Caddy for scripts/web-e2e/sync-e2e.sh: the web app and the Dosis server on ONE origin, with Caddy's
+# internal CA (browsers in the test ignore it; never use `tls internal` for real). Same layout as docs/web.md.
+{
+	admin off
+	auto_https disable_redirects
+	skip_install_trust
+}
+
+https://localhost:18143 {
+	tls internal
+	encode zstd gzip
+	header {
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'"
+		Referrer-Policy no-referrer
+		X-Content-Type-Options nosniff
+		-Server
+	}
+	@sync path /api/* /health
+	handle @sync {
+		reverse_proxy {$DOSIS_UPSTREAM}
+	}
+	handle {
+		root * /srv/dosis
+		file_server
+	}
+}

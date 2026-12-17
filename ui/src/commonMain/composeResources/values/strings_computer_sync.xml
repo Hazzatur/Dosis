@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "computer_sync" (en): desktop/web sync and reminder notices (package Y, v0.5).
+     Exact copy from the v0.5 red team; do not reword. Compose rules: only %1$s / %1$d placeholders. -->
+<resources>
+    <string name="computer_catch_up">Due at %1$s while this computer was asleep. Check your phone first: it may already be logged there. Never take a dose again to catch up.</string>
+    <string name="computer_stale">Last synced %1$s. Doses logged on your other devices since then don't show here yet.</string>
+    <plurals name="computer_clock_skew">
+        <item quantity="one">This computer's clock is %1$d minute off from your server. Times you log here, and as-needed limits, may be wrong. Set the date and time automatically.</item>
+        <item quantity="other">This computer's clock is %1$d minutes off from your server. Times you log here, and as-needed limits, may be wrong. Set the date and time automatically.</item>
+    </plurals>
+    <string name="computer_zone_confirm">This browser says your time zone is %1$s, but your other medicines use %2$s. If that's wrong, dose times will be wrong on every device. Some browsers use UTC for privacy.</string>
+    <string name="computer_zone_confirm_desktop">This computer says your time zone is %1$s, but your other medicines use %2$s. If that's wrong, dose times will be wrong on every device.</string>
+    <string name="computer_zone_utc">This browser says your time zone is %1$s. If you're not in that zone, dose times will be wrong on every device. Some browsers use UTC for privacy.</string>
+    <string name="computer_zone_utc_desktop">This computer says your time zone is %1$s. If you're not in that zone, dose times will be wrong on every device. Set the computer's time zone first.</string>
+    <string name="computer_never_synced">Not synced with your server yet. Doses logged on your other devices don't show here yet.</string>
+</resources>

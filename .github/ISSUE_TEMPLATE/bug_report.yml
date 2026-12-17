@@ -1,0 +1,80 @@
+name: Bug report
+description: Something in Dosis doesn't work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Use made-up data only.** Don't include real medicine names, doses, notes, people's names, server addresses or tokens, or backup/CSV/report files. Puedes escribir en español.
+
+        Security problems: don't open an issue; see [SECURITY.md](https://github.com/Hazzatur/Dosis/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "Android: phone Settings → Apps → Dosis shows it. Linux and web: the name of the file you downloaded. Sync server: `dosis-server --version`."
+      placeholder: "0.8.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android foss
+        - Android gms
+        - Linux AppImage
+        - Web
+        - Sync server
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone maker and Android version
+      description: For Android only. The maker is enough; for example "Xiaomi, Android 15".
+    validations:
+      required: false
+  - type: dropdown
+    id: no_ring
+    attributes:
+      label: Did a reminder fail to ring?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: textarea
+    id: reliability
+    attributes:
+      label: If yes, the results of Settings → "Will reminders ring?"
+      description: Copy what each check says. Leave out medicine names.
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected and actual
+      description: What you did, what you expected, and what happened instead.
+      placeholder: |
+        1. Add a made-up medicine "Testamol" every 8 hours.
+        2. …
+        Expected: …
+        Actual: …
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Dosis logs never contain medicine names, but check before pasting and remove addresses and tokens.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: made_up_data
+    attributes:
+      label: Data
+      options:
+        - label: "I used made-up data: no real medicines, doses, notes, people's names, server addresses or tokens."
+          required: true

@@ -1,0 +1,43 @@
+=== text
+Resumen de Dosis, 01/11/2026 al 03/11/2026
+
+Preguntas para el médico:
+1. Can I take Testamol with milk?
+2. ¿Cuándo vuelvo a trabajar?
+
+Registrado por el paciente en la app Dosis; no verificado por personal médico.
+=== doc
+Title(text=Dosis: resumen de medicamentos y síntomas)
+Para(text=Fechas: 01/11/2026 al 03/11/2026, small=false, bold=false, large=false)
+Para(text=Creado el 14/12/2026 09:00 (zona horaria America/Mexico_City), small=true, bold=false, large=false)
+Para(text=Registrado por el paciente en la app Dosis; no verificado por personal médico., small=true, bold=false, large=false)
+Gap(points=6.0)
+Heading(text=Medicamentos)
+Table(weights=[3.0, 2.2, 2.6, 2.6], header=[Medicamento, Cantidad, Horario, Tratamiento], rows=[[Ejemplina 5 mg, 1 tableta, según necesidad, máximo 3 en 24 h, en curso], [Placebina gotas, 20 gotas, según necesidad, con al menos 6 h entre dosis, máximo 2 en 24 h, en curso]], numeric=[])
+Heading(text=Medicamentos según necesidad)
+Para(text=Ejemplina 5 mg, small=false, bold=true, large=false)
+Para(text=Reglas: máximo 3 en 24 h, small=true, bold=false, large=false)
+Para(text=No se usó en estas fechas., small=false, bold=false, large=false)
+Para(text=Placebina gotas, small=false, bold=true, large=false)
+Para(text=Reglas: con al menos 6 h entre dosis, máximo 2 en 24 h, small=true, bold=false, large=false)
+Para(text=No se usó en estas fechas., small=false, bold=false, large=false)
+Heading(text=Preguntas para el médico)
+Para(text=1. Can I take Testamol with milk?, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=2. ¿Cuándo vuelvo a trabajar?, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=Ya respondidas, small=false, bold=true, large=false)
+Para(text=• Is the rash normal?
+  Respuesta: Yes, it fades in a week, small=false, bold=false, large=false)
+Para(text=• Shower allowed?, small=false, bold=false, large=false)
+Heading(text=Indicaciones)
+Para(text=• Soft diet, plenty of fluids (08/12/2026 – 20/12/2026), small=false, bold=false, large=false)
+Para(text=• Rest at home, small=false, bold=false, large=false)
+Para(text=Citas, small=false, bold=true, large=false)
+Para(text=• 05/12/2026 10:30 · Check-up · Clinic 3, small=false, bold=false, large=false)
+Para(text=• 18/12/2026 · Lab tests, small=false, bold=false, large=false)
+=== pdf
+Generado por Dosis el 14/12/2026 09:00. No es consejo médico.
+Página 1 de 3
+=== csv
+﻿medication,strength,planned,status,actual,as_needed,note,amount,unit

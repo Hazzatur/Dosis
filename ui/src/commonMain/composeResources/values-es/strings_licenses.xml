@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "licenses" (es): Ajustes → Acerca de → Licencias de código abierto (LicensesScreen.kt).
+     Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="licenses_button">Licencias de código abierto</string>
+    <string name="licenses_title">Licencias de código abierto</string>
+    <string name="licenses_app_body">Dosis es software libre bajo la Licencia Pública General de GNU, versión 3 o posterior: puedes usarla, compartirla y modificarla según sus términos. Se ofrece sin ninguna garantía.</string>
+    <string name="licenses_source">Código fuente</string>
+    <string name="licenses_third_party">Dosis incluye código de estos proyectos de código abierto, cada uno con su propia licencia. Algunos incluyen otras bibliotecas; sigue cada enlace para ver sus avisos.</string>
+    <string name="licenses_show_text">Ver el texto de la licencia</string>
+    <string name="licenses_hide_text">Ocultar el texto de la licencia</string>
+    <string name="licenses_version">Versión %1$s</string>
+    <string name="licenses_text_error">No se pudo cargar el texto de la licencia. También está en %1$s</string>
+</resources>

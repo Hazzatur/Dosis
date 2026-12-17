@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarm_channel">Alarma sonando</string>
+    <string name="alarm_channel_desc">Se muestra mientras suena una alarma de medicina. La app reproduce el sonido con el volumen de alarma.</string>
+    <string name="alarm_title">Hora de tu medicina</string>
+    <string name="alarm_notif_title">Alarma de medicina · %1$s</string>
+    <string name="alarm_notif_text">Toca para abrir</string>
+    <string name="alarm_test_title">Alarma de prueba</string>
+    <string name="alarm_test_body">Si escuchas esto con el volumen de alarma, las alarmas de medicina funcionan.</string>
+    <string name="alarm_silence">Silenciar</string>
+    <string name="alarm_stop">Detener</string>
+    <string name="alarm_silence_hint">Silenciar deja el recordatorio en tus notificaciones. Volverá a sonar más tarde si no registras nada.</string>
+    <string name="rel_fullscreen">Alarma a pantalla completa permitida</string>
+    <string name="rel_alarm_volume">Volumen de alarma suficiente</string>
+</resources>

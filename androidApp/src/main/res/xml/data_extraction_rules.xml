@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Health data is not sent to cloud backup; use the in-app export instead. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="file" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" />
+        <include domain="file" />
+        <!-- Sync identity/state must not be copied to another phone (it would pose as this one). -->
+        <exclude domain="file" path="datastore/sync.preferences_pb" />
+        <!-- Safety backups stay on the phone that made them. -->
+        <exclude domain="file" path="auto-backups/" />
+    </device-transfer>
+</data-extraction-rules>

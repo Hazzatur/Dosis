@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package backup (v0.3). -->
+<resources>
+    <!-- Safety copy before a restore -->
+
+    <!-- Undo last restore -->
+
+    <!-- Safety copies list -->
+
+    <!-- Automatic backup to a folder -->
+    <string name="autobackup_title">Automatic backup to a folder</string>
+    <string name="autobackup_off_summary">Off. When on, Dosis saves a copy of your data every day in a folder you choose.</string>
+    <string name="autobackup_folder">Folder: %1$s</string>
+    <string name="autobackup_folder_unknown">Folder: (name not available)</string>
+    <string name="autobackup_last">Last backup: %1$s</string>
+    <string name="autobackup_pending">First backup pending…</string>
+    <string name="autobackup_err_no_access">The last backup failed: Dosis can no longer write to this folder. Choose the folder again.</string>
+    <string name="autobackup_err_missing">The last backup failed: the folder was not found. Choose a folder again.</string>
+    <string name="autobackup_err_failed">The last backup failed. Dosis will try again later.</string>
+    <string name="autobackup_change">Change folder</string>
+    <string name="autobackup_now">Back up now</string>
+    <string name="autobackup_warn_title">Backups are plain files</string>
+    <plurals name="autobackup_warn_body">
+        <item quantity="one">Every day Dosis saves a full copy of your medicines, doses, readings and notes as a plain file in the folder you choose. Any person or app that can open that folder can read it, so choose a folder only you use. Only %1$d copy is kept there, the newest; other files are never touched.</item>
+        <item quantity="other">Every day Dosis saves a full copy of your medicines, doses, readings and notes as a plain file in the folder you choose. Any person or app that can open that folder can read it, so choose a folder only you use. The %1$d newest copies are kept there; other files are never touched.</item>
+    </plurals>
+    <string name="autobackup_pick">Choose folder</string>
+    <string name="autobackup_pick_failed">Dosis could not get lasting access to that folder. Try another folder.</string>
+    <string name="autobackup_turned_off">Automatic backup is off. Copies already in the folder were not deleted.</string>
+
+    <!-- Replace all data (restore preview, v0.4) -->
+</resources>

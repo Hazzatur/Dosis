@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "meds" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="as_needed">as needed</string>
+    <string name="course_ends">ends %1$s</string>
+    <plurals name="course_progress">
+        <item quantity="one">%1$d of %2$d dose taken</item>
+        <item quantity="other">%1$d of %2$d doses taken</item>
+    </plurals>
+    <string name="course_stopped">Stopped %1$s</string>
+    <string name="ed_add_time">Add time</string>
+    <string name="ed_amount">Amount per dose</string>
+    <string name="ed_amount_changed_body">Past doses keep the amount they were logged with. New doses will use %1$s. If your doctor prescribed a new treatment, use “Start a new course” instead.</string>
+    <string name="ed_amount_changed_title">Change the amount?</string>
+    <string name="ed_apply">Apply</string>
+    <string name="ed_backfill">Generate past doses to log them?</string>
+    <string name="ed_backfill_off">Only doses from now on are planned.</string>
+    <string name="ed_backfill_on">Earlier doses appear as “not logged” so you can record them. They never ring.</string>
+    <string name="ed_change_anyway">Change amount</string>
+    <string name="ed_change_schedule_title">Change the schedule?</string>
+    <string name="ed_choose">Choose…</string>
+    <string name="ed_color">Color</string>
+    <string-array name="ed_colors">
+        <item>Teal</item>
+        <item>Indigo</item>
+        <item>Purple</item>
+        <item>Pink</item>
+        <item>Orange</item>
+        <item>Amber</item>
+        <item>Cyan</item>
+        <item>Brown</item>
+        <item>Grey</item>
+        <item>Olive</item>
+    </string-array>
+    <string name="ed_count_label">Doses</string>
+    <string name="ed_days_label">Days</string>
+    <string name="ed_delete_body">This can't be undone. To end treatment but keep the record, use Stop treatment.</string>
+    <plurals name="ed_delete_logged">
+        <item quantity="one">Its %1$d logged dose will no longer be shown.</item>
+        <item quantity="other">Its %1$d logged doses will no longer be shown.</item>
+    </plurals>
+    <string name="ed_delete_med">Delete medicine</string>
+    <string name="ed_delete_title">Delete %1$s?</string>
+    <string name="ed_deleted_msg">%1$s deleted</string>
+    <string name="ed_end_count">A number of doses</string>
+    <string name="ed_end_days">For a number of days</string>
+    <string name="ed_end_ongoing">Ongoing (no end date)</string>
+    <string name="ed_end_until">Until a date</string>
+    <string name="ed_err_amount">Enter an amount greater than 0</string>
+    <string name="ed_err_count">Enter a number of doses from 1 to 500</string>
+    <string name="ed_err_days">Enter the number of days</string>
+    <string name="ed_err_end">Choose how long to take it</string>
+    <string name="ed_err_first">Choose when the first dose is</string>
+    <string name="ed_err_interval">Choose how many hours between doses</string>
+    <string name="ed_err_name">Enter the medicine name</string>
+    <string name="ed_err_next">Choose when the next dose is</string>
+    <string name="ed_err_prn">Use whole positive numbers, or leave empty</string>
+    <string name="ed_err_rule">Choose how it is taken</string>
+    <string name="ed_err_times">Add at least one time</string>
+    <string name="ed_every_h">Every %1$d h</string>
+    <string name="ed_first_dose">First dose</string>
+    <string name="ed_first_just_took">I just took it</string>
+    <string name="ed_first_just_took_help">The first dose will be logged as taken at %1$s.</string>
+    <string name="ed_first_pick">Pick date &amp; time</string>
+    <string name="ed_form">Form</string>
+    <string-array name="ed_forms">
+        <item>Tablet</item>
+        <item>Capsule</item>
+        <item>Suspension</item>
+        <item>Syrup</item>
+        <item>Inhaler</item>
+        <item>Drops</item>
+        <item>Injection</item>
+        <item>Cream</item>
+        <item>Other</item>
+    </string-array>
+    <string name="ed_hours">Hours</string>
+    <string name="ed_how_often">How often</string>
+    <plurals name="ed_impact_added">
+        <item quantity="one">by %1$d new dose.</item>
+        <item quantity="other">by %1$d new doses.</item>
+    </plurals>
+    <string name="ed_impact_from">From %1$s.</string>
+    <string name="ed_impact_kept">Past doses are kept as they are.</string>
+    <string name="ed_impact_recalc">Upcoming doses are recalculated.</string>
+    <plurals name="ed_impact_replaced">
+        <item quantity="one">%1$d upcoming dose is replaced</item>
+        <item quantity="other">%1$d upcoming doses are replaced</item>
+    </plurals>
+    <string name="ed_instructions">Instructions</string>
+    <string name="ed_instructions_hint">e.g. with food</string>
+    <string name="ed_meds_empty">No medicines yet. Add one, or import a prescription from Settings.</string>
+    <string name="ed_midday">Afternoon %1$s</string>
+    <string name="ed_minutes">Minutes</string>
+    <string name="ed_more">More options</string>
+    <string name="ed_morning">Morning %1$s</string>
+    <string name="ed_name">Name</string>
+    <string name="ed_new_course">Start a new course</string>
+    <string name="ed_new_course_banner">The previous course was stopped. Check the details and save to start the new course.</string>
+    <string name="ed_next_dose">Changes start from</string>
+    <string name="ed_next_dose_date">Next dose date</string>
+    <string name="ed_next_dose_help">Doses before this are kept as they are.</string>
+    <string name="ed_next_dose_time">Next dose time</string>
+    <string name="ed_night">Night %1$s</string>
+    <string name="ed_ongoing_warning">No end date: reminders continue until you stop this medicine.</string>
+    <string name="ed_optional">Optional</string>
+    <string name="ed_other">Other</string>
+    <string name="ed_preview_first">first %1$s</string>
+    <string name="ed_preview_incomplete">Fill in the schedule to see the doses.</string>
+    <string name="ed_preview_last">last %1$s</string>
+    <string name="ed_preview_next_times">Next:</string>
+    <string name="ed_preview_none">No doses with these settings.</string>
+    <string name="ed_preview_ongoing">Ongoing</string>
+    <string name="ed_preview_prn">As needed: no reminders. Log each dose with “Take now”.</string>
+    <plurals name="ed_preview_total">
+        <item quantity="one">%1$d dose</item>
+        <item quantity="other">%1$d doses</item>
+    </plurals>
+    <string name="ed_prn_ingredient_hint">Check that this does not share an ingredient with another medicine you take (for example paracetamol in cold or combination products).</string>
+    <string name="ed_prn_last_uses">Last uses:</string>
+    <plurals name="ed_prn_limit_max">
+        <item quantity="one">max %1$d per 24 h</item>
+        <item quantity="other">max %1$d per 24 h</item>
+    </plurals>
+    <string name="ed_prn_limit_min">At least %1$s apart</string>
+    <string name="ed_prn_max">No more than … per 24 h</string>
+    <string name="ed_prn_min">At least … hours between doses</string>
+    <string name="ed_remove">remove</string>
+    <string name="ed_resume">Resume</string>
+    <string name="ed_resume_body">When is the next dose? Doses between the stop and then are not added.</string>
+    <string name="ed_resume_title">Resume %1$s?</string>
+    <string name="ed_resumed_msg">%1$s resumed</string>
+    <string name="ed_rule_interval">Every few hours</string>
+    <string name="ed_rule_prn">As needed</string>
+    <string name="ed_rule_times">At set times</string>
+    <string name="ed_section_how_long">For how long</string>
+    <string name="ed_section_preview">Preview</string>
+    <string name="ed_section_stopped">Stopped</string>
+    <string name="ed_section_what">What</string>
+    <string name="ed_section_when">When</string>
+    <string name="ed_seg_care_plan">Care plan</string>
+    <string name="ed_seg_medicines">Medicines</string>
+    <string name="ed_selected">selected</string>
+    <string name="ed_start_date">Start date</string>
+    <string name="ed_stop">Stop treatment</string>
+    <string name="ed_stopped_msg">%1$s stopped</string>
+    <string name="ed_strength">Strength</string>
+    <string name="ed_strength_hint">e.g. 500 mg</string>
+    <string name="ed_times">Times</string>
+    <string name="ed_title_edit">Edit medicine</string>
+    <string name="ed_title_new">Add medicine</string>
+    <string name="ed_unit">Unit</string>
+    <string-array name="ed_units">
+        <item>tablet</item>
+        <item>capsule</item>
+        <item>mL</item>
+        <item>drops</item>
+        <item>puff</item>
+        <item>sachet</item>
+        <item>application</item>
+        <item>unit</item>
+    </string-array>
+    <string name="ed_warn_long_course">Very long course: check the end condition.</string>
+    <string name="ed_warn_many_times">Many doses a day: check your prescription.</string>
+    <string name="ed_warn_short_interval">Very short interval: check your prescription.</string>
+    <string name="ed_warn_start_past">The first dose is in the past.</string>
+    <string name="every_n_hours">every %1$d h</string>
+    <string name="next_dose">Next: %1$s</string>
+    <string name="stop_course">Stop course</string>
+    <string name="stop_course_body">Future doses will be removed. Only do this if your doctor told you to stop. History is kept.</string>
+    <string name="stop_course_title">Stop %1$s?</string>
+    <!-- v0.7 multi-person (plan-final §6/§8) -->
+    <string name="ed_person">Person</string>
+    <string name="ed_title_new_person">Add medicine · %1$s</string>
+    <string name="ed_title_edit_person">Edit medicine · %1$s</string>
+    <string name="ed_group">Group (optional)</string>
+    <string name="ed_group_supplements">Supplements</string>
+    <string name="ed_group_prescription">Prescription</string>
+    <string name="ed_move_to_person">Move to another person…</string>
+    <string name="ed_move_title">Move to %1$s?</string>
+    <string name="ed_move_body">Its dose history moves too. From now on its reminders show %1$s.</string>
+    <string name="meds_empty_person">No medicines yet · %1$s</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "care" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="ed_cp_add_appointment">Add appointment</string>
+    <string name="ed_cp_add_instruction">Add instruction</string>
+    <string name="ed_cp_all_day">All day</string>
+    <string name="ed_cp_answer">Answer</string>
+    <string name="ed_cp_appointments">Appointments</string>
+    <string name="ed_cp_asked">Asked / answered</string>
+    <string name="ed_cp_delete_title">Delete this item?</string>
+    <string name="ed_cp_edit_appointment">Edit appointment</string>
+    <string name="ed_cp_edit_instruction">Edit instruction</string>
+    <string name="ed_cp_from">From</string>
+    <string name="ed_cp_instructions">Instructions</string>
+    <string name="ed_cp_new_appointment">New appointment</string>
+    <string name="ed_cp_new_instruction">New instruction</string>
+    <string name="ed_cp_no_appointments">No upcoming appointments.</string>
+    <string name="ed_cp_no_instructions">No instructions.</string>
+    <string name="ed_cp_notes">Notes</string>
+    <string name="ed_cp_past_appointments">Past appointments</string>
+    <string name="ed_cp_place">Place</string>
+    <string name="ed_cp_show_doctor">Show to doctor</string>
+    <string name="ed_cp_text">Instruction</string>
+    <string name="ed_cp_title">Title</string>
+    <string name="ed_cp_title_hint">e.g. Follow-up visit</string>
+    <string name="ed_err_text">Enter the text</string>
+    <string name="ed_err_title">Enter a title</string>
+    <string name="ed_kind_diet">Diet</string>
+    <string name="ed_kind_isolation">Isolation</string>
+    <string name="ed_kind_other">Other</string>
+    <string name="ed_kind_question">Question</string>
+</resources>

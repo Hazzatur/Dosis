@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Dosis
+GenericName=Medication reminder
+GenericName[es]=Recordatorio de medicinas
+Comment=Medication reminders and dose log, private and offline
+Comment[es]=Recordatorios de medicinas y registro de dosis, privado y sin conexión
+Exec=Dosis %f
+Icon=dosis
+Terminal=false
+Categories=Utility;
+Keywords=medicine;medication;pill;dose;reminder;medicina;pastilla;recordatorio;
+StartupWMClass=dosis
+StartupNotify=true

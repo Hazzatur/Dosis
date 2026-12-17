@@ -1,0 +1,3 @@
+• Optional Take button on the widget (off by default: Settings → Widget). It logs the doses due now only when nothing needs checking.
+• Connect sync by scanning the QR code your server prints.
+• Clearer wording in Spanish and English.

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "data" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="backup_pre_restore_failed">Could not save a safety copy of your current data, so nothing was restored. Free up some space and try again.</string>
+    <string name="backup_restore_done_safety">A safety copy of your earlier data was saved.</string>
+    <string name="backup_safety_note">A safety copy of your current data is saved on this device first. If the result is not what you expected, you can undo the restore.</string>
+    <string name="copies_empty">No safety copies yet.</string>
+    <plurals name="copies_help">
+        <item quantity="one">Saved automatically on this device before a restore or another big change. Only %1$d is kept, the newest. They are not copied to other devices.</item>
+        <item quantity="other">Saved automatically on this device before a restore or another big change. Only the %1$d newest are kept. They are not copied to other devices.</item>
+    </plurals>
+    <string name="copies_hide">Hide safety copies</string>
+    <plurals name="copies_show">
+        <item quantity="one">Safety copies (%1$d)</item>
+        <item quantity="other">Safety copies (%1$d)</item>
+    </plurals>
+    <string name="copy_reason_other">Automatic copy</string>
+    <string name="copy_reason_pre_replace">Before replacing all data</string>
+    <string name="copy_reason_pre_restore">Before a restore</string>
+    <string name="copy_reason_pre_sync">Before the first sync</string>
+    <string name="copy_reason_pre_undo">Before undoing a restore</string>
+    <string name="copy_restore">Restore this copy</string>
+    <string name="csv_failed">Could not save the CSV (%1$s).</string>
+    <plurals name="csv_saved">
+        <item quantity="one">CSV saved (%1$d row)</item>
+        <item quantity="other">CSV saved (%1$d rows)</item>
+    </plurals>
+    <string name="csv_warning_body">This file contains health information. Share it only with people you trust.</string>
+    <string name="csv_warning_continue">Continue</string>
+    <string name="csv_warning_title">Health information</string>
+    <string name="data_working">Working…</string>
+    <string name="export_doses_csv">Export dose history (CSV)</string>
+    <string name="export_vitals_csv">Export vitals (CSV)</string>
+    <string name="replace_blocked_ringing">Replace isn't available while a reminder is ringing. Handle the reminder first.</string>
+    <string name="replace_blocked_sync">Replace isn't available while sync is on: the server would bring back what you remove. Disconnect first.</string>
+    <string name="replace_body">Everything here is replaced by the backup. Doses you logged after %1$s will show as Not logged: if you took them, mark them as taken. Never take a dose again to catch up.</string>
+    <string name="replace_confirm">Replace</string>
+    <string name="replace_confirm_title">Replace all data?</string>
+    <string name="replace_counts">Now on this device: %1$s. After replacing: %2$s (backup of %3$s).</string>
+    <string name="replace_done">Data replaced with the backup of %1$s. Reminders recalculated.</string>
+    <string name="replace_failed">Could not replace the data (%1$s).</string>
+    <string name="replace_no_meds">This backup has no medicines. After replacing, no reminder will ring.</string>
+    <string name="replace_open">Replace all data…</string>
+    <string name="replace_pre_failed">Could not save a safety copy of your current data, so nothing was replaced. Free up some space and try again.</string>
+    <string name="replace_stops_label">Reminders stop for these medicines (not active in the backup):</string>
+    <string name="replace_synced_warning">This data was synced with a server before. If you connect sync again, the server's data is merged back in.</string>
+    <string name="restore_backup">Restore from backup…</string>
+    <string name="restore_backup_from">Backup from %1$s</string>
+    <string name="restore_confirm_title">Merge this backup?</string>
+    <plurals name="restore_count_readings">
+        <item quantity="one">%1$d reading</item>
+        <item quantity="other">%1$d readings</item>
+    </plurals>
+    <string name="restore_error_newer">This backup was made by a newer version of Dosis. Update the app first.</string>
+    <string name="restore_error_not_backup">That file is not a Dosis backup.</string>
+    <string name="restore_error_read">Could not read that file.</string>
+    <string name="restore_error_too_large">That file is too large to be a Dosis backup.</string>
+    <string name="restore_explain">Taken/skipped history is merged; reminders are recalculated; nothing is deleted. Medicines stopped or deleted on this device stay that way.</string>
+    <string name="restore_failed">Could not restore (%1$s).</string>
+    <string name="restore_med_names_label">Medicines in this backup</string>
+    <string name="restore_merge">Merge</string>
+    <plurals name="restore_old_warning">
+        <item quantity="one">This backup is %1$d day old. Doses logged after that date are not in it.</item>
+        <item quantity="other">This backup is %1$d days old. Doses logged after that date are not in it.</item>
+    </plurals>
+    <plurals name="restore_result_applied">
+        <item quantity="one">%1$d item restored</item>
+        <item quantity="other">%1$d items restored</item>
+    </plurals>
+    <plurals name="restore_result_kept">
+        <item quantity="one">%1$d kept as on this device</item>
+        <item quantity="other">%1$d kept as on this device</item>
+    </plurals>
+    <string name="restore_result_reminders">Reminders recalculated.</string>
+    <plurals name="restore_result_skipped">
+        <item quantity="one">%1$d not applied</item>
+        <item quantity="other">%1$d not applied</item>
+    </plurals>
+    <string name="undo_confirm_body">Your data goes back to exactly how it was on %1$s, just before the restore.\n\n• Medicines, dose history, readings, notes, questions and appointments are replaced by that copy.\n• Anything added or changed after that moment is removed, including doses you logged after the restore.\n• A safety copy of your current data is saved first, so you can still find it under Safety copies.\n• Reminders are recalculated. Doses whose time has already passed will not ring; log them on Today if you took them.</string>
+    <string name="undo_confirm_title">Undo the last restore?</string>
+    <string name="undo_done">Your data is back to how it was on %1$s. Reminders recalculated.</string>
+    <string name="undo_failed">Could not undo the restore (%1$s).</string>
+    <string name="undo_missing">The safety copy for the last restore is gone, so it can no longer be undone.</string>
+    <string name="undo_pre_failed">Could not save a safety copy of your current data, so nothing was changed. Free up some space and try again.</string>
+    <string name="undo_read_failed">Could not read the safety copy (%1$s).</string>
+    <string name="undo_restore">Undo last restore</string>
+    <string name="undo_restore_button">Undo restore</string>
+    <string name="undo_restore_row">Restored on %1$s. Puts your data back the way it was before that restore.</string>
+    <string name="undo_unavailable_sync">Undo is not available while sync is on.</string>
+    <string name="undo_unavailable_synced">Undo is not available because this data has been synced with a server. You can still merge a safety copy below.</string>
+    <!-- v0.7 multi-person (plan §3/§8, UX §4, RT copy 5, 6, 6b, 8, 13) -->
+    <string name="csv_whose">Whose data do you want to export?</string>
+    <string name="restore_whose_title">Whose data is in this backup?</string>
+    <string name="restore_whose_body">Backups from before version 0.7 don't say whose medicines they are.</string>
+    <string name="restore_collision">This backup has medicines that already belong to %1$s. Restore it into %1$s, or cancel.</string>
+    <string name="restore_into">Restore into %1$s</string>
+    <string name="restore_collision_mixed">This backup has medicines that now belong to different people. Use “Replace all data…” or cancel.</string>
+    <string name="restore_new_people">This backup has people that aren't on this device: %1$s. They'll be added as new people.</string>
+    <string name="replace_removes_person">This also removes everything for %1$s.</string>
+    <string name="pinned_v06_copy">Copy from before the update (v0.6)</string>
+</resources>

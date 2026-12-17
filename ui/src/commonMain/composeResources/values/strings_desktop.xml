@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Linux desktop app (package D): first-run sheet (ComputerSetup), "This computer" settings, tray, notifications.
+     Compose rules: only %1$s / %1$d placeholders, no escaped quotes. Reviewed copy: don't reword it. -->
+<resources>
+    <string name="desk_honesty">Dosis reminds you on this computer only while it's on, awake, and you're logged in. It can't wake a sleeping laptop, and Do Not Disturb can silence it. Keep your phone as your main alarm.</string>
+    <string name="desk_quit_confirm">Quit Dosis? It won't remind you on this computer until you open it again.</string>
+    <string name="desk_no_tray">Your desktop has no system tray. Keep Dosis open (minimized) to get reminders on this computer.</string>
+    <string name="desk_own_list">This computer keeps its own list. Doses you log on your phone won't show here, so this computer will remind you even if you already took the dose. Check your phone before you take it.</string>
+    <string name="desk_no_lock">There's no app lock on this computer. Anyone who can use this browser or this computer account can see your medicines. The app lock on your phone doesn't protect this computer. Don't use Dosis on a shared or public computer.</string>
+    <string name="desk_names_in_notifications">Show medicine names in notifications</string>
+    <string name="desk_names_help">Off: notifications only say how many medicines are due, so people near your screen don't see them.</string>
+    <string name="desk_start_at_login">Start at login</string>
+    <string name="desk_start_at_login_help">Dosis starts in the tray when you log in, so it can remind you.</string>
+    <string name="desk_phone_question">Do you also use Dosis on a phone?</string>
+    <string name="desk_yes">Yes</string>
+    <string name="desk_no">No</string>
+    <string name="desk_phone_yes_help">Connect this computer to the same Dosis server as your phone, so both show the same doses.</string>
+    <string name="desk_setup_title">Dosis on this computer</string>
+    <string name="desk_test_in_10s">Test reminder in 10 s</string>
+    <string name="desk_test_scheduled">A test reminder will appear in 10 seconds.</string>
+    <string name="desk_done">Done</string>
+    <string name="desk_section_title">This computer</string>
+    <string name="desk_quit">Quit</string>
+    <string name="desk_quit_dosis">Quit Dosis</string>
+    <string name="desk_tray_open">Open Dosis</string>
+    <string name="desk_tray_next">Next reminder: %1$s</string>
+    <string name="desk_tray_none">No reminder scheduled</string>
+    <string name="desk_tray_quit">Quit…</string>
+    <plurals name="desk_notif_title">
+        <item quantity="one">%2$s · %1$d medicine</item>
+        <item quantity="other">%2$s · %1$d medicines</item>
+    </plurals>
+    <string name="desk_notif_open_to_see">Open Dosis to see which medicines to take.</string>
+    <string name="desk_notif_again">Reminder</string>
+    <string name="desk_action_take_all">Take all</string>
+    <string name="desk_action_snooze">Snooze %1$d min</string>
+    <string name="desk_action_open">Open</string>
+    <string name="desk_test_title">Test reminder</string>
+    <string name="desk_test_body">If you can see and hear this, reminders work.</string>
+</resources>

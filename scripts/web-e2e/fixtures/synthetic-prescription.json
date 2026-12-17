@@ -1,0 +1,23 @@
+{
+ "format": "dosis.prescription",
+ "version": 1,
+ "prescription": { "title": "Synthetic web e2e" },
+ "medications": [
+  {
+   "name": "Testamol", "strength": "500 mg", "form": "TABLET", "doseAmount": 2, "doseUnit": "tablet",
+   "schedule": {
+    "rule": { "type": "interval", "anchor": "2026-12-15T15:00:00Z", "everyMinutes": 480 },
+    "end": { "type": "count", "count": 9 },
+    "zoneId": "America/Mexico_City"
+   }
+  },
+  {
+   "name": "Placebina", "strength": "10 mg", "form": "TABLET", "doseAmount": 1, "doseUnit": "tablet",
+   "schedule": {
+    "rule": { "type": "interval", "anchor": "2026-12-15T15:00:00Z", "everyMinutes": 480 },
+    "end": { "type": "count", "count": 9 },
+    "zoneId": "America/Mexico_City"
+   }
+  }
+ ]
+}

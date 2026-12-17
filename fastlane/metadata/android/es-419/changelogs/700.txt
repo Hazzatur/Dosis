@@ -1,0 +1,3 @@
+• Personas: las medicinas de tu familia en una sola app, con una etiqueta en cada toma y un recordatorio por persona.
+• Filtros por persona o grupo; los recordatorios siempre suenan.
+• Con sincronización: actualiza primero tu teléfono y el servidor, y luego ponte tu nombre.

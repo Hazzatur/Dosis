@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package report (v0.3). -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Settings entry and options -->
+    <string name="report_entry">Share with doctor</string>
+    <string name="report_title">Doctor report</string>
+    <string name="report_close">Close</string>
+    <string name="report_range">Dates</string>
+    <string name="report_range_course">This course</string>
+    <string name="report_range_7">Last 7 days</string>
+    <string name="report_range_30">Last 30 days</string>
+    <string name="report_range_since_appt">Since last appointment</string>
+    <string name="report_range_custom">Choose dates…</string>
+    <string name="report_range_value">%1$s to %2$s</string>
+    <string name="report_language">Report language</string>
+    <string name="report_lang_en">English</string>
+    <string name="report_lang_es">Español</string>
+    <string name="report_patient_name">Patient name (optional, not saved)</string>
+    <string name="report_include_notes">Include dose notes</string>
+    <string name="report_include_notes_hint">Notes are free text and may be private. Off by default.</string>
+    <string name="report_share_pdf">Share PDF</string>
+    <string name="report_save_pdf">Save PDF</string>
+    <string name="report_share_text">Share as text</string>
+    <string name="report_share_csv">Share doses as CSV</string>
+    <string name="report_working">Preparing the report…</string>
+    <string name="report_saved">Report saved.</string>
+    <string name="report_failed">Couldn\'t create the report (%1$s).</string>
+    <string name="report_empty_range">Nothing was recorded in these dates.</string>
+    <string name="report_privacy_hint">The report contains health information. It is only sent to the app you choose, and the file is deleted from the phone after an hour.</string>
+    <string name="report_preview">Preview of page 1</string>
+
+    <!-- The document (also used in the language chosen for the report) -->
+    <string name="report_doc_title">Dosis: medication and symptom summary</string>
+    <string name="report_doc_patient">Patient: %1$s</string>
+    <string name="report_doc_range">Dates: %1$s to %2$s</string>
+    <string name="report_doc_generated">Created %1$s (time zone %2$s)</string>
+    <string name="report_disclaimer">Recorded by the patient in the Dosis app; not verified by a clinician.</string>
+    <string name="report_doc_nothing">Nothing was recorded in these dates.</string>
+    <string name="report_sec_meds">Medicines</string>
+    <string name="report_sec_adherence">Scheduled doses</string>
+    <string name="report_sec_exceptions">Late, skipped and unlogged doses</string>
+    <string name="report_sec_prn">As-needed medicines</string>
+    <string name="report_sec_temp">Temperature</string>
+    <string name="report_sec_vitals">Blood pressure, pulse and oxygen</string>
+    <string name="report_sec_questions">Questions for the doctor</string>
+    <string name="report_sec_answered">Already answered</string>
+    <string name="report_sec_care">Care plan</string>
+    <string name="report_sec_appts">Appointments</string>
+
+    <string name="report_col_medicine">Medicine</string>
+    <string name="report_col_amount">Amount</string>
+    <string name="report_col_schedule">Schedule</string>
+    <string name="report_col_course">Course</string>
+    <string name="report_col_due">Due</string>
+    <string name="report_col_on_time">On time</string>
+    <string name="report_col_late">Late</string>
+    <string name="report_col_skipped">Skipped</string>
+    <string name="report_col_unsure">Not sure</string>
+    <string name="report_col_not_logged">Not logged</string>
+    <string name="report_col_planned">Planned</string>
+    <string name="report_col_what">What happened</string>
+    <string name="report_col_actual">Taken at</string>
+    <string name="report_col_delay">Delay</string>
+    <string name="report_col_note">Note</string>
+    <string name="report_col_date">Date</string>
+    <string name="report_col_lowest">Lowest</string>
+    <string name="report_col_highest">Highest</string>
+    <string name="report_col_readings">Readings</string>
+    <string name="report_col_time">Time</string>
+    <string name="report_col_bp">BP (mmHg)</string>
+    <string name="report_col_pulse">Pulse</string>
+    <string name="report_col_spo2">SpO₂</string>
+
+    <string name="report_kind_late">Taken late</string>
+    <string name="report_kind_skipped">Skipped</string>
+    <string name="report_kind_unknown">Not sure</string>
+    <string name="report_kind_not_logged">Not logged</string>
+
+    <string name="report_status_active">active</string>
+    <string name="report_status_completed">completed</string>
+    <string name="report_status_stopped">stopped on %1$s</string>
+    <string name="report_status_removed">removed from the app</string>
+    <string name="report_course_dates">%1$s to %2$s</string>
+
+    <string name="report_sched_every_h">every %1$d h</string>
+    <string name="report_sched_every_min">every %1$d min</string>
+    <string name="report_sched_times">daily at %1$s</string>
+    <string name="report_sched_prn">as needed</string>
+    <string name="report_sched_prn_min">at least %1$s apart</string>
+    <string name="report_sched_prn_max">max %1$d in 24 h</string>
+    <string name="report_amount_from">%1$s from %2$s</string>
+
+    <string name="report_counts_note">On time = taken within %1$d min of the planned time. Only doses planned up to the time of this report are counted. These are counts as recorded by the patient, not scores.</string>
+    <string name="report_more" tools:ignore="PluralsCandidate">…and %1$d more</string>
+
+    <string name="report_prn_summary">Doses: %1$d · days used: %2$d · most in any 24 h: %3$d</string>
+    <string name="report_prn_rules">Rules: %1$s</string>
+    <string name="report_prn_none">Not used in these dates.</string>
+    <string name="report_prn_per_day">Per day: %1$s</string>
+    <string name="report_prn_doses">Doses: %1$s</string>
+    <string name="report_prn_override_soon">! %1$s: %2$s after the previous dose (minimum %3$s)</string>
+    <string name="report_prn_override_max">! %1$s: %2$d in 24 h (maximum %3$d)</string>
+    <string name="report_prn_footnote">Lines marked ! were worked out from the recorded times. They include doses the patient logged despite a warning.</string>
+
+    <string name="report_temp_summary">Readings: %1$d · lowest %2$s · highest %3$s</string>
+    <string name="report_fever_title">Fever episodes (≥ %1$s)</string>
+    <string name="report_fever_none">No reading at or above %1$s.</string>
+    <string name="report_fever_line">%1$s: peak %2$s, readings above the threshold: %3$d, after a fever reducer: %4$d; %5$s</string>
+    <string name="report_fever_ended">first lower reading %1$s</string>
+    <string name="report_fever_ongoing">no lower reading yet</string>
+    <string name="report_fever_last">Last reading at or above %1$s: %2$s</string>
+    <string name="report_temp_note">Temperatures are shown in °C; readings typed in °F are also shown as typed, in brackets. Readings less than %1$d h apart belong to the same episode.</string>
+
+    <string name="report_vitals_truncated">Readings: %1$d. Listed: the 5 highest and 5 lowest blood pressures (and any low SpO₂).</string>
+    <string name="report_vitals_stats">Systolic %1$s · diastolic %2$s · pulse %3$s · SpO₂ %4$s (lowest / median / highest)</string>
+    <string name="report_vitals_legend">▲ blood pressure at or above %1$d/%2$d mmHg · ▼ below %3$d/%4$d mmHg · SpO₂ ▼ below %5$d%%. Simple reference marks only, not a diagnosis.</string>
+
+    <string name="report_answer">Answer: %1$s</string>
+    <string name="report_footer">Generated by Dosis on %1$s. Not medical advice.</string>
+    <string name="report_page">Page %1$d of %2$d</string>
+
+    <!-- Plain-text summary -->
+    <string name="report_text_header">Dosis summary, %1$s to %2$s</string>
+    <string name="report_text_med">%1$s: due %2$d · on time %3$d · late %4$d · skipped %5$d · not sure %6$d · not logged %7$d</string>
+    <string name="report_text_prn">%1$s (as needed): doses %2$d, days used %3$d, outside the rules %4$d</string>
+    <string name="report_text_fever">Fever ≥ %1$s: episodes %2$d · highest %3$s</string>
+    <string name="report_text_no_fever">No fever ≥ %1$s recorded (highest %2$s).</string>
+    <string name="report_text_bp">Blood pressure: readings %1$d · ▲ %2$d · ▼ %3$d</string>
+    <plurals name="report_text_more_questions">
+        <item quantity="one">(%1$d more question in the PDF)</item>
+        <item quantity="other">(%1$d more questions in the PDF)</item>
+    </plurals>
+</resources>

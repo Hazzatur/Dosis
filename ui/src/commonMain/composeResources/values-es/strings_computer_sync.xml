@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "computer_sync" (es-MX, tú). Exact copy from the v0.5 red team; do not reword. -->
+<resources>
+    <string name="computer_catch_up">Hora de la dosis: %1$s. La computadora estaba suspendida. Revisa primero tu teléfono; tal vez ya está registrada ahí. Nunca tomes una dosis de nuevo para reponerla.</string>
+    <string name="computer_stale">Última sincronización: %1$s. Lo que registraste en tus otros dispositivos desde entonces todavía no aparece aquí.</string>
+    <plurals name="computer_clock_skew">
+        <item quantity="one">El reloj de esta computadora tiene %1$d minuto de diferencia con tu servidor. Las horas que registres aquí y los límites de las medicinas “si es necesario” pueden estar mal. Activa la fecha y hora automáticas.</item>
+        <item quantity="many">El reloj de esta computadora tiene %1$d minutos de diferencia con tu servidor. Las horas que registres aquí y los límites de las medicinas “si es necesario” pueden estar mal. Activa la fecha y hora automáticas.</item>
+        <item quantity="other">El reloj de esta computadora tiene %1$d minutos de diferencia con tu servidor. Las horas que registres aquí y los límites de las medicinas “si es necesario” pueden estar mal. Activa la fecha y hora automáticas.</item>
+    </plurals>
+    <string name="computer_zone_confirm">Este navegador dice que tu zona horaria es %1$s, pero tus otras medicinas usan %2$s. Si no es correcta, las horas de las dosis estarán mal en todos tus dispositivos. Algunos navegadores usan UTC por privacidad.</string>
+    <string name="computer_zone_confirm_desktop">Esta computadora dice que tu zona horaria es %1$s, pero tus otras medicinas usan %2$s. Si no es correcta, las horas de las dosis estarán mal en todos tus dispositivos.</string>
+    <string name="computer_zone_utc">Este navegador dice que tu zona horaria es %1$s. Si no estás en esa zona, las horas de las dosis estarán mal en todos tus dispositivos. Algunos navegadores usan UTC por privacidad.</string>
+    <string name="computer_zone_utc_desktop">Esta computadora dice que tu zona horaria es %1$s. Si no estás en esa zona, las horas de las dosis estarán mal en todos tus dispositivos. Primero configura la zona horaria de la computadora.</string>
+    <string name="computer_never_synced">Todavía no se sincroniza con tu servidor. Lo que registraste en tus otros dispositivos todavía no aparece aquí.</string>
+</resources>

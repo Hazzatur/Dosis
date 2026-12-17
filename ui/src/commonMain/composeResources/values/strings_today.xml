@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "today" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="action_skip">Skip</string>
+    <string name="action_take">Take</string>
+    <string name="action_take_all">Take all</string>
+    <string name="backfill_all_on_time">All on time</string>
+    <string name="backfill_not_taken">Not taken</string>
+    <string name="backfill_took_at">Took it at…</string>
+    <string name="backfill_unsure">Not sure</string>
+    <string name="ed_prn_available_at">Available from %1$s</string>
+    <string name="ed_prn_count_of">%1$d of %2$d in 24 h</string>
+    <string name="ed_prn_last">Last: %1$s (%2$s ago)</string>
+    <string name="ed_prn_none_24h">None in the last 24 h</string>
+    <string name="ed_prn_section">As needed</string>
+    <string name="empty_body">Import a prescription to get reminders.</string>
+    <string name="empty_title">No medicines yet</string>
+    <string name="follow_up_chip">Follow-up %1$s (%2$s)</string>
+    <plurals name="in_days">
+        <item quantity="one">in %1$d day</item>
+        <item quantity="other">in %1$d days</item>
+    </plurals>
+    <string name="isolation_day_of">Isolation: day %1$d of %2$d</string>
+    <string name="isolation_until">Isolation until %1$s</string>
+    <string name="not_logged_help">The next dose is already due, so these can only be recorded, not taken now. Never take two doses to catch up.</string>
+    <string name="question_done">Done</string>
+    <string name="section_due_now">Due now</string>
+    <string name="section_next">Next</string>
+    <string name="section_not_logged">Earlier doses not logged</string>
+    <string name="section_today">Today</string>
+    <string name="taken_at">Taken %1$s</string>
+    <string name="today">today</string>
+    <string name="tomorrow">tomorrow</string>
+    <plurals name="too_close_body">
+        <item quantity="one">The next dose of %1$s is due in %2$d minute. Taking this one now would put them close together. If unsure, check the leaflet or ask your pharmacist, or skip this one and take the next on time.</item>
+        <item quantity="other">The next dose of %1$s is due in %2$d minutes. Taking this one now would put them close together. If unsure, check the leaflet or ask your pharmacist, or skip this one and take the next on time.</item>
+    </plurals>
+    <string name="too_close_skip">Skip this one</string>
+    <string name="too_close_take_anyway">Take anyway</string>
+    <string name="too_close_title">Next dose is soon</string>
+    <!-- v0.7 multi-person (plan-final §6/§8, UX §4). A label is a tag ("Uno · Testamol"), never a verb subject. -->
+    <string name="today_take_all_person">Take all · %1$s</string>
+    <string name="today_logged_person">Logged · %1$s</string>
+    <string name="today_not_ringing_here">Doesn't ring here</string>
+    <string name="today_banner_muted">This device doesn't ring for: %1$s</string>
+    <string name="backfill_all_on_time_desc">All on time · %1$s</string>
+    <string name="backfill_when_title_person">%2$s: when was %1$s taken?</string>
+    <string name="too_close_title_person">Next dose is soon · %1$s</string>
+    <plurals name="filter_hidden_due">
+        <item quantity="one">%1$d dose due for other people is hidden</item>
+        <item quantity="other">%1$d doses due for other people are hidden</item>
+    </plurals>
+    <string name="filter_show_everyone">Show everyone</string>
+</resources>

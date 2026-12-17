@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_step_of">Paso %1$d de %2$d</string>
+    <string name="setup_skip_all">Omitir configuración</string>
+    <string name="setup_close">Cerrar</string>
+    <string name="setup_back">Atrás</string>
+    <string name="setup_next">Siguiente</string>
+    <string name="setup_skip_step">Omitir por ahora</string>
+    <string name="setup_finish">Terminar</string>
+    <string name="setup_all_set">Listo</string>
+    <string name="setup_not_yet">Pendiente</string>
+    <string name="setup_unknown">Este teléfono no permite que la app lo revise; revísalo tú.</string>
+    <string name="setup_confirm">Ya lo activé</string>
+    <string name="setup_open">Abrir</string>
+    <string name="setup_allow">Permitir</string>
+    <string name="setup_open_setting">Abrir configuración</string>
+    <string name="setup_recommended">Recomendado</string>
+
+    <string name="setup_welcome_title">Asegurémonos de que tus recordatorios suenen</string>
+    <string name="setup_welcome_body">Para ahorrar batería, los teléfonos pueden retrasar, silenciar o cerrar apps, y podrías perderte una dosis. Esto toma como un minuto. Cada paso explica qué hace falta y abre el ajuste correcto.\n\nPuedes repetirlo cuando quieras desde Ajustes.</string>
+    <string name="setup_notif_title">Permite las notificaciones</string>
+    <string name="setup_notif_body">Los recordatorios, la lista de medicinas pendientes y los botones Tomé todas / Posponer aparecen como notificaciones.</string>
+    <string name="setup_style_title">¿Cómo deben sonar los recordatorios?</string>
+    <string name="setup_style_body">Puedes cambiarlo después en Ajustes.</string>
+    <string name="setup_exact_title">Permite alarmas exactas</string>
+    <string name="setup_exact_body">Para que cada recordatorio suene en el minuto exacto, y no cuando Android lo decida.</string>
+    <string name="setup_battery_title">Que el ahorro de batería no detenga los recordatorios</string>
+    <string name="setup_battery_body">Elige Permitir (o “Sin restricciones”) para que Android no suspenda la app antes de una dosis. Entre recordatorios la app no hace nada, así que casi no gasta batería.</string>
+    <string name="setup_fullscreen_title">Muestra la alarma en la pantalla de bloqueo</string>
+    <string name="setup_fullscreen_body">Permite que la alarma ocupe toda la pantalla, como la de un reloj, aunque el teléfono esté bloqueado.</string>
+    <string name="setup_volume_title">Revisa el volumen de alarma</string>
+    <string name="setup_volume_body">Las alarmas de medicinas suenan al volumen de alarma, el mismo que usa tu app de reloj. El volumen de tono, llamada o multimedia no lo cambia.</string>
+    <string name="setup_volume_label">Volumen de alarma</string>
+    <string name="setup_volume_low">Está bastante bajo. Quizá no lo oigas desde otro cuarto.</string>
+    <string name="setup_autostart_title">Activa el Inicio automático</string>
+    <string name="setup_autostart_body">Los teléfonos Xiaomi, Redmi y POCO no dejan que las apps se inicien en segundo plano si el Inicio automático está apagado. Sin él, los recordatorios pueden perderse al reiniciar o al cerrar las apps recientes.</string>
+    <string name="setup_autostart_open">Abrir Inicio automático</string>
+    <string name="setup_lock_title">Deja que la alarma aparezca sobre otras pantallas</string>
+    <string name="setup_lock_body">En Otros permisos, permite:\n• Mostrar en pantalla de bloqueo\n• Mostrar ventanas emergentes mientras se ejecuta en segundo plano\n\nSin estos, el teléfono podría mostrar solo una notificación.</string>
+    <string name="setup_lock_open">Abrir permisos</string>
+    <string name="setup_test_title">Pruébalo</string>
+    <string name="setup_test_body_alarm">Haz sonar una alarma de prueba. Deberías oírla y ver la pantalla de alarma. Toca Detener para volver.\n\nPara probar también la pantalla de bloqueo, toca “Probar en 10 s” y bloquea el teléfono de inmediato.</string>
+    <string name="setup_test_body_notif">Envía un recordatorio de prueba. Para probarlo también con la pantalla apagada, toca “Probar en 10 s” y bloquea el teléfono de inmediato.</string>
+    <string name="setup_test_now">Probar ahora</string>
+    <string name="setup_test_later">Probar en 10 s</string>
+    <string name="setup_test_scheduled">Bloquea el teléfono ahora. Sonará en 10 segundos.</string>
+    <string name="setup_test_help">¿No sonó, o no apareció la pantalla de alarma? Revisa los pasos de nuevo o lee los consejos para tu teléfono.</string>
+    <string name="setup_done_title">Todo listo</string>
+    <string name="setup_done_title_pending">Ya casi</string>
+    <string name="setup_done_body">Puedes revisarlo de nuevo cuando quieras en Ajustes → ¿Sonarán los recordatorios?</string>
+    <string name="setup_done_pending">Por los puntos con advertencia aún podrías perderte un recordatorio. Puedes corregirlos aquí o después en Ajustes.</string>
+
+    <string name="rel_xiaomi_autostart">Inicio automático activado</string>
+    <string name="rel_xiaomi_lock">Permisos de pantalla de bloqueo y ventanas emergentes</string>
+</resources>

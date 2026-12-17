@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Re-arming alarms on any of these broadcasts is idempotent, and filtering actions risks a missed re-arm
+         after boot/update on a patient's phone. Reviewed for v0.4; keep as is. -->
+    <issue id="UnsafeProtectedBroadcastReceiver" severity="ignore" />
+    <!-- Every Spanish <plurals> needs one/many/other; every English one needs one/other. -->
+    <issue id="MissingQuantity" severity="error" />
+</lint>

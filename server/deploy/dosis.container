@@ -1,0 +1,48 @@
+# Podman Quadlet unit for the Dosis sync server (rootless). See docs/sync-server.md#podman.
+#
+#   cp server/deploy/dosis.container ~/.config/containers/systemd/
+#   systemctl --user daemon-reload
+#   systemctl --user start dosis.service
+#   loginctl enable-linger "$USER"     # keep it running after you log out and start it at boot
+#
+# Needs: the image (podman build --format docker -f server/Dockerfile -t localhost/dosis-server:0.8.0 .)
+# and the tokens secret (podman secret create dosis_tokens tokens.txt).
+
+[Unit]
+Description=Dosis sync server
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+ContainerName=dosis
+Image=localhost/dosis-server:0.8.0
+# Named volume: created on first start; it copies the image's /data, owned by uid 10001.
+Volume=dosis-data:/data
+# The hashed tokens file as a podman secret (its content is not shown by `podman inspect`).
+# The server runs as uid 10001, so the secret must be readable by it. With ReadOnly=true a
+# uid/gid/mode secret cannot go to the default /run/secrets, hence the explicit target.
+Secret=dosis_tokens,uid=10001,gid=10001,mode=0400,target=/etc/dosis/tokens
+Environment=DOSIS_TOKENS_FILE=/etc/dosis/tokens
+# Only reachable from this host: put Caddy (or another TLS proxy) in front.
+# If the proxy runs on the same host, also set Environment=DOSIS_TRUST_PROXY=true.
+PublishPort=127.0.0.1:8080:8080
+# Quadlet does not read HEALTHCHECK from the image, so declare it here.
+HealthCmd=curl -fsS -o /dev/null http://127.0.0.1:8080/health
+HealthInterval=30s
+HealthTimeout=3s
+HealthStartPeriod=20s
+HealthRetries=3
+HealthOnFailure=kill
+# Hardening. The SQLite driver unpacks a native library into /tmp, so /tmp needs a writable,
+# exec-allowed tmpfs.
+ReadOnly=true
+Tmpfs=/tmp:rw,exec,nosuid,nodev,size=64m
+DropCapability=ALL
+NoNewPrivileges=true
+
+[Service]
+Restart=always
+TimeoutStartSec=120
+
+[Install]
+WantedBy=default.target

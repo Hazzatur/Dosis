@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "report_ui" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="report_close">Cerrar</string>
+    <string name="report_empty_range">No hay nada registrado en estas fechas.</string>
+    <string name="report_entry">Compartir con el médico</string>
+    <string name="report_failed">No se pudo crear el reporte (%1$s).</string>
+    <string name="report_include_notes">Incluir notas de las dosis</string>
+    <string name="report_include_notes_hint">Las notas son texto libre y pueden ser privadas. Desactivado de forma predeterminada.</string>
+    <string name="report_lang_en">English</string>
+    <string name="report_lang_es">Español</string>
+    <string name="report_language">Idioma del reporte</string>
+    <string name="report_patient_name">Nombre del paciente (opcional, no se guarda)</string>
+    <string name="report_preview">Vista previa de la página 1</string>
+    <string name="report_privacy_hint">El reporte contiene información de salud. Solo se envía a la app que elijas, y el archivo se borra del teléfono después de una hora.</string>
+    <string name="report_privacy_hint_computer">El reporte contiene información de salud. Guárdalo solo en una carpeta de confianza y bórralo cuando ya no lo necesites.</string>
+    <string name="report_range">Fechas</string>
+    <string name="report_range_30">Últimos 30 días</string>
+    <string name="report_range_7">Últimos 7 días</string>
+    <string name="report_range_course">Este tratamiento</string>
+    <string name="report_range_custom">Elegir fechas…</string>
+    <string name="report_range_since_appt">Desde la última cita</string>
+    <string name="report_range_value">%1$s al %2$s</string>
+    <string name="report_save_csv">Guardar dosis en CSV</string>
+    <string name="report_save_pdf">Guardar PDF</string>
+    <string name="report_save_text">Guardar como texto</string>
+    <string name="report_saved">Reporte guardado.</string>
+    <string name="report_share_csv">Compartir dosis en CSV</string>
+    <string name="report_share_pdf">Compartir PDF</string>
+    <string name="report_share_text">Compartir como texto</string>
+    <string name="report_title">Reporte para el médico</string>
+    <string name="report_working">Preparando el reporte…</string>
+    <!-- v0.7 multi-person (plan §6, UX §4, RT copy 9) -->
+    <string name="report_person">Persona</string>
+    <string name="report_person_only">Solo incluye las medicinas, dosis, mediciones, preguntas y citas de esta persona.</string>
+    <plurals name="report_unassigned">
+        <item quantity="one">%1$d registro no tiene persona y no se incluye.</item>
+        <item quantity="many">%1$d registros no tienen persona y no se incluyen.</item>
+        <item quantity="other">%1$d registros no tienen persona y no se incluyen.</item>
+    </plurals>
+    <string name="report_unassigned_whose">¿De quién es?</string>
+    <string name="report_unassigned_hint">Persona desconocida. Actualiza Dosis en todos los dispositivos.</string>
+</resources>

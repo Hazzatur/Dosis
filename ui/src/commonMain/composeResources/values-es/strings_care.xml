@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "care" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="ed_cp_add_appointment">Agregar cita</string>
+    <string name="ed_cp_add_instruction">Agregar indicación</string>
+    <string name="ed_cp_all_day">Todo el día</string>
+    <string name="ed_cp_answer">Respuesta</string>
+    <string name="ed_cp_appointments">Citas</string>
+    <string name="ed_cp_asked">Preguntada / respondida</string>
+    <string name="ed_cp_delete_title">¿Eliminar este elemento?</string>
+    <string name="ed_cp_edit_appointment">Editar cita</string>
+    <string name="ed_cp_edit_instruction">Editar indicación</string>
+    <string name="ed_cp_from">Desde</string>
+    <string name="ed_cp_instructions">Indicaciones</string>
+    <string name="ed_cp_new_appointment">Nueva cita</string>
+    <string name="ed_cp_new_instruction">Nueva indicación</string>
+    <string name="ed_cp_no_appointments">No hay citas próximas.</string>
+    <string name="ed_cp_no_instructions">Sin indicaciones.</string>
+    <string name="ed_cp_notes">Notas</string>
+    <string name="ed_cp_past_appointments">Citas pasadas</string>
+    <string name="ed_cp_place">Lugar</string>
+    <string name="ed_cp_show_doctor">Mostrar al médico</string>
+    <string name="ed_cp_text">Indicación</string>
+    <string name="ed_cp_title">Título</string>
+    <string name="ed_cp_title_hint">p. ej. Consulta de seguimiento</string>
+    <string name="ed_err_text">Escribe el texto</string>
+    <string name="ed_err_title">Escribe un título</string>
+    <string name="ed_kind_diet">Dieta</string>
+    <string name="ed_kind_isolation">Aislamiento</string>
+    <string name="ed_kind_other">Otra</string>
+    <string name="ed_kind_question">Pregunta</string>
+</resources>

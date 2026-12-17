@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarm_channel">Ringing alarm</string>
+    <string name="alarm_channel_desc">Shown while a medicine alarm rings. The app plays the sound itself on the alarm volume.</string>
+    <string name="alarm_title">Time for your medicine</string>
+    <string name="alarm_notif_title">Medicine alarm · %1$s</string>
+    <string name="alarm_notif_text">Tap to open</string>
+    <string name="alarm_test_title">Test alarm</string>
+    <string name="alarm_test_body">If you can hear this on your alarm volume, medicine alarms work.</string>
+    <string name="alarm_silence">Silence</string>
+    <string name="alarm_stop">Stop</string>
+    <string name="alarm_silence_hint">Silence keeps the reminder in your notifications. It will ring again later if nothing is logged.</string>
+    <string name="rel_fullscreen">Full-screen alarm allowed</string>
+    <string name="rel_alarm_volume">Alarm volume is loud enough</string>
+</resources>

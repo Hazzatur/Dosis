@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Dosis</string>
+
+
+    <string name="channel_group_reminders">Reminders</string>
+    <string name="channel_doses">Dose reminders</string>
+    <string name="channel_doses_desc">Rings when it is time to take your medicine</string>
+    <string name="channel_general">General</string>
+    <plurals name="notif_slot_title">
+        <item quantity="one">%2$s · %1$d medicine</item>
+        <item quantity="other">%2$s · %1$d medicines</item>
+    </plurals>
+    <string name="notif_see_instructions">Open to see instructions</string>
+    <string name="notif_public_title">Medicine reminder</string>
+    <string name="notif_reminder_again">Reminder</string>
+    <string name="notif_test_title">Test reminder</string>
+    <string name="notif_test_body">If you can see and hear this, reminders work.</string>
+
+    <string name="action_take_all">Take all</string>
+    <string name="action_snooze_n">Snooze %1$d min</string>
+    <string name="action_open">Open</string>
+
+
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="change">Change</string>
+    <string name="fix">Fix</string>
+    <string name="needs_attention">Needs attention</string>
+
+
+
+
+
+    <!-- Chosen by the total (%2$d). -->
+
+
+    <string name="style_alarm">Alarm</string>
+    <string name="style_notification">Notification</string>
+    <string name="style_alarm_help">Rings on the alarm volume, like a clock alarm. Best for night or early doses.</string>
+    <string name="style_notification_help">Normal notification sound. May be delayed a few minutes by battery saving.</string>
+    <string name="settings_sound">Sound</string>
+    <string name="sound_default">Default</string>
+    <string name="test_notification">Send test reminder</string>
+
+    <string name="rel_notifications">Notifications allowed</string>
+    <string name="rel_exact">Exact alarms allowed</string>
+    <string name="rel_battery">Not restricted by battery saving</string>
+    <string name="rel_dontkill">Phone-specific tips (dontkillmyapp.com)</string>
+    <!-- TalkBack; chosen by the total (%3$d). -->
+</resources>

@@ -1,0 +1,5 @@
+• Sturdier reminders: if a notification can't be built, a plain one rings instead and the next reminder is always set.
+• Old notifications for doses already replaced by the next one are removed.
+• "2 tablets": dose units are pluralized and translated.
+• Replace all data from a backup, with a safety copy and Undo.
+• Sync: paste a connect code; clearer certificate errors; the other phone stops ringing once you take your doses.

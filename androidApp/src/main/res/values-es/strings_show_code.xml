@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.8 Mostrar código de conexión (paquete CODE): el bloqueo de pantalla antes de mostrar el código. Texto: plan-final.md §6. -->
+<resources>
+    <string name="show_code_auth_title">Confirma que eres tú</string>
+    <string name="show_code_auth_subtitle">Para mostrar el código de conexión</string>
+</resources>

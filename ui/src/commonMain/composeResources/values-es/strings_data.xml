@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "data" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="backup_pre_restore_failed">No se pudo guardar una copia de protección de tus datos actuales, así que no se restauró nada. Libera algo de espacio e inténtalo de nuevo.</string>
+    <string name="backup_restore_done_safety">Se guardó una copia de protección de tus datos anteriores.</string>
+    <string name="backup_safety_note">Antes se guarda en este dispositivo una copia de protección de tus datos actuales. Si el resultado no es el que esperabas, puedes deshacer la restauración.</string>
+    <string name="copies_empty">Todavía no hay copias de protección.</string>
+    <plurals name="copies_help">
+        <item quantity="one">Se guardan automáticamente en este dispositivo antes de una restauración u otro cambio grande. Solo se conserva %1$d, la más reciente. No se copian a otros dispositivos.</item>
+        <item quantity="many">Se guardan automáticamente en este dispositivo antes de una restauración u otro cambio grande. Solo se conservan las %1$d más recientes. No se copian a otros dispositivos.</item>
+        <item quantity="other">Se guardan automáticamente en este dispositivo antes de una restauración u otro cambio grande. Solo se conservan las %1$d más recientes. No se copian a otros dispositivos.</item>
+    </plurals>
+    <string name="copies_hide">Ocultar copias de protección</string>
+    <plurals name="copies_show">
+        <item quantity="one">Copias de protección (%1$d)</item>
+        <item quantity="many">Copias de protección (%1$d)</item>
+        <item quantity="other">Copias de protección (%1$d)</item>
+    </plurals>
+    <string name="copy_reason_other">Copia automática</string>
+    <string name="copy_reason_pre_replace">Antes de reemplazar todos los datos</string>
+    <string name="copy_reason_pre_restore">Antes de una restauración</string>
+    <string name="copy_reason_pre_sync">Antes de la primera sincronización</string>
+    <string name="copy_reason_pre_undo">Antes de deshacer una restauración</string>
+    <string name="copy_restore">Restaurar esta copia</string>
+    <string name="csv_failed">No se pudo guardar el CSV (%1$s).</string>
+    <plurals name="csv_saved">
+        <item quantity="one">CSV guardado (%1$d fila)</item>
+        <item quantity="many">CSV guardado (%1$d filas)</item>
+        <item quantity="other">CSV guardado (%1$d filas)</item>
+    </plurals>
+    <string name="csv_warning_body">Este archivo contiene información de salud. Compártelo solo con personas de confianza.</string>
+    <string name="csv_warning_continue">Continuar</string>
+    <string name="csv_warning_title">Información de salud</string>
+    <string name="data_working">Procesando…</string>
+    <string name="export_doses_csv">Exportar historial de dosis (CSV)</string>
+    <string name="export_vitals_csv">Exportar signos vitales (CSV)</string>
+    <string name="replace_blocked_ringing">No puedes reemplazar mientras suena un recordatorio. Atiende primero el recordatorio.</string>
+    <string name="replace_blocked_sync">No puedes reemplazar mientras la sincronización está activada: el servidor traería de vuelta lo que quites. Desconéctala primero.</string>
+    <string name="replace_body">Todo lo de aquí se reemplaza por el respaldo. Las dosis que registraste después del %1$s aparecerán como Sin registrar: si las tomaste, márcalas como tomadas. Nunca tomes una dosis de nuevo para reponerla.</string>
+    <string name="replace_confirm">Reemplazar</string>
+    <string name="replace_confirm_title">¿Reemplazar todos los datos?</string>
+    <string name="replace_counts">Ahora en este dispositivo: %1$s. Después de reemplazar: %2$s (respaldo del %3$s).</string>
+    <string name="replace_done">Datos reemplazados con el respaldo del %1$s. Recordatorios recalculados.</string>
+    <string name="replace_failed">No se pudieron reemplazar los datos (%1$s).</string>
+    <string name="replace_no_meds">Este respaldo no tiene medicinas. Después de reemplazar, no sonará ningún recordatorio.</string>
+    <string name="replace_open">Reemplazar todos los datos…</string>
+    <string name="replace_pre_failed">No se pudo guardar una copia de protección de tus datos actuales, así que no se reemplazó nada. Libera algo de espacio e inténtalo de nuevo.</string>
+    <string name="replace_stops_label">Los recordatorios se detienen para estas medicinas (no están activas en el respaldo):</string>
+    <string name="replace_synced_warning">Estos datos ya se sincronizaron con un servidor. Si vuelves a conectar la sincronización, los datos del servidor se combinan de nuevo.</string>
+    <string name="restore_backup">Restaurar desde respaldo…</string>
+    <string name="restore_backup_from">Respaldo del %1$s</string>
+    <string name="restore_confirm_title">¿Combinar este respaldo?</string>
+    <plurals name="restore_count_readings">
+        <item quantity="one">%1$d medición</item>
+        <item quantity="many">%1$d mediciones</item>
+        <item quantity="other">%1$d mediciones</item>
+    </plurals>
+    <string name="restore_error_newer">Este respaldo se hizo con una versión más nueva de Dosis. Actualiza la app primero.</string>
+    <string name="restore_error_not_backup">Ese archivo no es un respaldo de Dosis.</string>
+    <string name="restore_error_read">No se pudo leer ese archivo.</string>
+    <string name="restore_error_too_large">Ese archivo es demasiado grande para ser un respaldo de Dosis.</string>
+    <string name="restore_explain">El historial de dosis tomadas u omitidas se combina; los recordatorios se recalculan; no se borra nada. Las medicinas suspendidas o eliminadas en este dispositivo se quedan así.</string>
+    <string name="restore_failed">No se pudo restaurar (%1$s).</string>
+    <string name="restore_med_names_label">Medicinas en este respaldo</string>
+    <string name="restore_merge">Combinar</string>
+    <plurals name="restore_old_warning">
+        <item quantity="one">Este respaldo tiene %1$d día. Las dosis registradas después de esa fecha no están en él.</item>
+        <item quantity="many">Este respaldo tiene %1$d días. Las dosis registradas después de esa fecha no están en él.</item>
+        <item quantity="other">Este respaldo tiene %1$d días. Las dosis registradas después de esa fecha no están en él.</item>
+    </plurals>
+    <plurals name="restore_result_applied">
+        <item quantity="one">%1$d elemento restaurado</item>
+        <item quantity="many">%1$d elementos restaurados</item>
+        <item quantity="other">%1$d elementos restaurados</item>
+    </plurals>
+    <plurals name="restore_result_kept">
+        <item quantity="one">%1$d se conservó como en este dispositivo</item>
+        <item quantity="many">%1$d se conservaron como en este dispositivo</item>
+        <item quantity="other">%1$d se conservaron como en este dispositivo</item>
+    </plurals>
+    <string name="restore_result_reminders">Recordatorios recalculados.</string>
+    <plurals name="restore_result_skipped">
+        <item quantity="one">%1$d no se aplicó</item>
+        <item quantity="many">%1$d no se aplicaron</item>
+        <item quantity="other">%1$d no se aplicaron</item>
+    </plurals>
+    <string name="undo_confirm_body">Tus datos vuelven exactamente a como estaban el %1$s, justo antes de la restauración.\n\n• Las medicinas, el historial de dosis, las mediciones, las notas, las preguntas y las citas se reemplazan por esa copia.\n• Todo lo que agregaste o cambiaste después de ese momento se elimina, incluidas las dosis que registraste después de la restauración.\n• Antes se guarda una copia de protección de tus datos actuales, así que la seguirás encontrando en Copias de protección.\n• Los recordatorios se recalculan. Las dosis cuya hora ya pasó no sonarán; regístralas en Hoy si las tomaste.</string>
+    <string name="undo_confirm_title">¿Deshacer la última restauración?</string>
+    <string name="undo_done">Tus datos volvieron a como estaban el %1$s. Recordatorios recalculados.</string>
+    <string name="undo_failed">No se pudo deshacer la restauración (%1$s).</string>
+    <string name="undo_missing">La copia de protección de la última restauración ya no existe, así que ya no se puede deshacer.</string>
+    <string name="undo_pre_failed">No se pudo guardar una copia de protección de tus datos actuales, así que no se cambió nada. Libera algo de espacio e inténtalo de nuevo.</string>
+    <string name="undo_read_failed">No se pudo leer la copia de protección (%1$s).</string>
+    <string name="undo_restore">Deshacer la última restauración</string>
+    <string name="undo_restore_button">Deshacer restauración</string>
+    <string name="undo_restore_row">Restaurado el %1$s. Deja tus datos como estaban antes de esa restauración.</string>
+    <string name="undo_unavailable_sync">No se puede deshacer mientras la sincronización está activada.</string>
+    <string name="undo_unavailable_synced">No se puede deshacer porque estos datos ya se sincronizaron con un servidor. Todavía puedes combinar una copia de protección de abajo.</string>
+    <!-- v0.7 multi-person (plan §3/§8, UX §4, RT copy 5, 6, 6b, 8, 13) -->
+    <string name="csv_whose">¿De quién quieres exportar los datos?</string>
+    <string name="restore_whose_title">¿De quién son los datos de este respaldo?</string>
+    <string name="restore_whose_body">Los respaldos de antes de la versión 0.7 no dicen de quién son las medicinas.</string>
+    <string name="restore_collision">Este respaldo tiene medicinas que ya son de %1$s. Restáuralo en %1$s o cancela.</string>
+    <string name="restore_into">Restaurar en %1$s</string>
+    <string name="restore_collision_mixed">Este respaldo tiene medicinas que ahora son de distintas personas. Usa “Reemplazar todos los datos…” o cancela.</string>
+    <string name="restore_new_people">Este respaldo tiene personas que no están en este dispositivo: %1$s. Se van a agregar como personas nuevas.</string>
+    <string name="replace_removes_person">Esto también borra todo lo de %1$s.</string>
+    <string name="pinned_v06_copy">Copia de antes de la actualización (v0.6)</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.7 multi-person, web alarm cards and notifications (package C). Same texts as Android's strings_people_alarm.xml
+     (plan-final §8: notif_people_title, today_take_all_person, notif_take_refused, person_numbered_fallback). -->
+<resources>
+    <plurals name="web_notif_person_title">
+        <item quantity="one">%3$s · %2$s · %1$d medicine</item>
+        <item quantity="other">%3$s · %2$s · %1$d medicines</item>
+    </plurals>
+    <string name="web_take_all_person">Take all · %1$s</string>
+    <string name="web_take_refused">Not logged. Open Dosis to choose whose dose it is.</string>
+    <string name="web_person_numbered">Person %1$d</string>
+</resources>

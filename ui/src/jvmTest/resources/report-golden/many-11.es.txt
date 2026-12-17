@@ -1,0 +1,147 @@
+=== text
+Resumen de Dosis, 01/12/2026 al 14/12/2026
+Testamol: programadas 80 · a tiempo 0 · tarde 0 · omitidas 0 · sin certeza 0 · sin registrar 80
+Presión arterial: mediciones 24 · ▲ 10 · ▼ 0
+
+Preguntas para el médico:
+1. Question number 1 about the treatment, the dose, the diet and the next visit, written out in full
+2. Question number 2 about the treatment, the dose, the diet and the next visit, written out in full
+3. Question number 3 about the treatment, the dose, the diet and the next visit, written out in full
+4. Question number 4 about the treatment, the dose, the diet and the next visit, written out in full
+5. Question number 5 about the treatment, the dose, the diet and the next visit, written out in full
+6. Question number 6 about the treatment, the dose, the diet and the next visit, written out in full
+7. Question number 7 about the treatment, the dose, the diet and the next visit, written out in full
+8. Question number 8 about the treatment, the dose, the diet and the next visit, written out in full
+9. Question number 9 about the treatment, the dose, the diet and the next visit, written out in full
+10. Question number 10 about the treatment, the dose, the diet and the next visit, written out in full
+(1 pregunta más en el PDF)
+
+Registrado por el paciente en la app Dosis; no verificado por personal médico.
+=== doc
+Title(text=Dosis: resumen de medicamentos y síntomas)
+Para(text=Fechas: 01/12/2026 al 14/12/2026, small=false, bold=false, large=false)
+Para(text=Creado el 14/12/2026 09:00 (zona horaria America/Mexico_City), small=true, bold=false, large=false)
+Para(text=Registrado por el paciente en la app Dosis; no verificado por personal médico., small=true, bold=false, large=false)
+Gap(points=6.0)
+Heading(text=Medicamentos)
+Table(weights=[3.0, 2.2, 2.6, 2.6], header=[Medicamento, Cantidad, Horario, Tratamiento], rows=[[Testamol, 1 tableta, cada 1 h, 10/12/2026 al 13/12/2026
+terminado]], numeric=[])
+Heading(text=Dosis programadas)
+Table(weights=[3.0, 1.2, 1.2, 1.2, 1.2, 1.2, 1.3], header=[Medicamento, Programadas, A tiempo, Tarde, Omitida, Sin certeza, Sin registrar], rows=[[Testamol, 80, 0, 0, 0, 0, 80]], numeric=[1, 2, 3, 4, 5, 6])
+Para(text=A tiempo = tomada dentro de los 60 min siguientes a la hora programada. Solo se cuentan las dosis programadas hasta la hora de este reporte. Son conteos registrados por el paciente, no calificaciones., small=true, bold=false, large=false)
+Heading(text=Dosis tarde, omitidas o sin registrar)
+Table(weights=[2.2, 3.0, 2.0, 1.8, 1.6], header=[Programada, Medicamento, Qué pasó, Tomada a las, Retraso], rows=[[10/12/2026 00:00, Testamol, Sin registrar, —, —], [10/12/2026 01:00, Testamol, Sin registrar, —, —], [10/12/2026 02:00, Testamol, Sin registrar, —, —], [10/12/2026 03:00, Testamol, Sin registrar, —, —], [10/12/2026 04:00, Testamol, Sin registrar, —, —], [10/12/2026 05:00, Testamol, Sin registrar, —, —], [10/12/2026 06:00, Testamol, Sin registrar, —, —], [10/12/2026 07:00, Testamol, Sin registrar, —, —], [10/12/2026 08:00, Testamol, Sin registrar, —, —], [10/12/2026 09:00, Testamol, Sin registrar, —, —], [10/12/2026 10:00, Testamol, Sin registrar, —, —], [10/12/2026 11:00, Testamol, Sin registrar, —, —], [10/12/2026 12:00, Testamol, Sin registrar, —, —], [10/12/2026 13:00, Testamol, Sin registrar, —, —], [10/12/2026 14:00, Testamol, Sin registrar, —, —], [10/12/2026 15:00, Testamol, Sin registrar, —, —], [10/12/2026 16:00, Testamol, Sin registrar, —, —], [10/12/2026 17:00, Testamol, Sin registrar, —, —], [10/12/2026 18:00, Testamol, Sin registrar, —, —], [10/12/2026 19:00, Testamol, Sin registrar, —, —], [10/12/2026 20:00, Testamol, Sin registrar, —, —], [10/12/2026 21:00, Testamol, Sin registrar, —, —], [10/12/2026 22:00, Testamol, Sin registrar, —, —], [10/12/2026 23:00, Testamol, Sin registrar, —, —], [11/12/2026 00:00, Testamol, Sin registrar, —, —], [11/12/2026 01:00, Testamol, Sin registrar, —, —], [11/12/2026 02:00, Testamol, Sin registrar, —, —], [11/12/2026 03:00, Testamol, Sin registrar, —, —], [11/12/2026 04:00, Testamol, Sin registrar, —, —], [11/12/2026 05:00, Testamol, Sin registrar, —, —], [11/12/2026 06:00, Testamol, Sin registrar, —, —], [11/12/2026 07:00, Testamol, Sin registrar, —, —], [11/12/2026 08:00, Testamol, Sin registrar, —, —], [11/12/2026 09:00, Testamol, Sin registrar, —, —], [11/12/2026 10:00, Testamol, Sin registrar, —, —], [11/12/2026 11:00, Testamol, Sin registrar, —, —], [11/12/2026 12:00, Testamol, Sin registrar, —, —], [11/12/2026 13:00, Testamol, Sin registrar, —, —], [11/12/2026 14:00, Testamol, Sin registrar, —, —], [11/12/2026 15:00, Testamol, Sin registrar, —, —], [11/12/2026 16:00, Testamol, Sin registrar, —, —], [11/12/2026 17:00, Testamol, Sin registrar, —, —], [11/12/2026 18:00, Testamol, Sin registrar, —, —], [11/12/2026 19:00, Testamol, Sin registrar, —, —], [11/12/2026 20:00, Testamol, Sin registrar, —, —], [11/12/2026 21:00, Testamol, Sin registrar, —, —], [11/12/2026 22:00, Testamol, Sin registrar, —, —], [11/12/2026 23:00, Testamol, Sin registrar, —, —], [12/12/2026 00:00, Testamol, Sin registrar, —, —], [12/12/2026 01:00, Testamol, Sin registrar, —, —], [12/12/2026 02:00, Testamol, Sin registrar, —, —], [12/12/2026 03:00, Testamol, Sin registrar, —, —], [12/12/2026 04:00, Testamol, Sin registrar, —, —], [12/12/2026 05:00, Testamol, Sin registrar, —, —], [12/12/2026 06:00, Testamol, Sin registrar, —, —], [12/12/2026 07:00, Testamol, Sin registrar, —, —], [12/12/2026 08:00, Testamol, Sin registrar, —, —], [12/12/2026 09:00, Testamol, Sin registrar, —, —], [12/12/2026 10:00, Testamol, Sin registrar, —, —], [12/12/2026 11:00, Testamol, Sin registrar, —, —]], numeric=[])
+Para(text=…y 20 más, small=true, bold=false, large=false)
+Heading(text=Presión arterial, pulso y oxigenación)
+Para(text=Mediciones: 24. Se listan las 5 presiones más altas y las 5 más bajas (y cualquier SpO₂ baja)., small=false, bold=false, large=false)
+Para(text=Sistólica 100 / 134 / 169 · diastólica 60 / 71 / 83 · pulso 60 / 71 / 83 · SpO₂ 90 / 93 / 98 (mínima / mediana / máxima), small=true, bold=false, large=false)
+Table(weights=[2.6, 2.0, 1.2, 1.2], header=[Hora, PA (mmHg), Pulso, SpO₂], rows=[[10/12/2026 00:00, 100/60, 60, 90 % ▼], [10/12/2026 03:00, 103/61, 61, 91 % ▼], [10/12/2026 06:00, 106/62, 62, 92 % ▼], [10/12/2026 09:00, 109/63, 63, 93 % ▼], [10/12/2026 12:00, 112/64, 64, 94 %], [11/12/2026 03:00, 127/69, 69, 90 % ▼], [11/12/2026 06:00, 130/70, 70, 91 % ▼], [11/12/2026 09:00, 133/71, 71, 92 % ▼], [11/12/2026 12:00, 136/72, 72, 93 % ▼], [12/12/2026 06:00, 154/78 ▲, 78, 90 % ▼], [12/12/2026 09:00, 157/79 ▲, 79, 91 % ▼], [12/12/2026 12:00, 160/80 ▲, 80, 92 % ▼], [12/12/2026 15:00, 163/81 ▲, 81, 93 % ▼], [12/12/2026 18:00, 166/82 ▲, 82, 94 %], [12/12/2026 21:00, 169/83 ▲, 83, 95 %]], numeric=[1, 2, 3])
+Para(text=▲ presión igual o mayor a 140/90 mmHg · ▼ menor a 90/60 mmHg · SpO₂ ▼ menor a 94%. Solo son marcas de referencia, no un diagnóstico., small=true, bold=false, large=false)
+Heading(text=Preguntas para el médico)
+Para(text=1. Question number 1 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=2. Question number 2 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=3. Question number 3 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=4. Question number 4 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=5. Question number 5 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=6. Question number 6 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=7. Question number 7 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=8. Question number 8 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=9. Question number 9 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=10. Question number 10 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=11. Question number 11 about the treatment, the dose, the diet and the next visit, written out in full, small=false, bold=false, large=true)
+Lines(count=2)
+=== pdf
+Generado por Dosis el 14/12/2026 09:00. No es consejo médico.
+Página 1 de 3
+=== csv
+﻿medication,strength,planned,status,actual,as_needed,note,amount,unit
+"Testamol","","2026-12-10T00:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T01:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T02:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T03:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T04:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T05:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T06:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T07:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T08:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T09:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T10:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T11:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T12:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T13:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T14:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T15:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T16:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T17:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T18:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T19:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T20:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T21:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T22:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-10T23:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T00:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T01:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T02:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T03:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T04:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T05:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T06:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T07:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T08:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T09:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T10:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T11:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T12:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T13:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T14:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T15:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T16:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T17:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T18:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T19:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T20:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T21:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T22:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-11T23:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T00:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T01:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T02:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T03:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T04:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T05:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T06:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T07:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T08:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T09:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T10:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T11:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T12:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T13:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T14:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T15:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T16:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T17:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T18:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T19:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T20:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T21:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T22:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-12T23:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T00:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T01:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T02:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T03:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T04:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T05:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T06:00","PLANNED","","false","","1","tablet"
+"Testamol","","2026-12-13T07:00","PLANNED","","false","","1","tablet"

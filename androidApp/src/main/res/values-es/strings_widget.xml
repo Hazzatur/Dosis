@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package widget (v0.3). -->
+<resources>
+    <string name="widget_description">Las próximas medicinas de un vistazo. Tócalo para abrir Dosis.</string>
+    <string name="widget_due_now">Es hora</string>
+    <string name="widget_next">Siguiente: %1$s</string>
+    <string name="widget_tomorrow_at">mañana %1$s</string>
+    <string name="widget_yesterday_at">ayer %1$s</string>
+    <!-- %1$s = día abreviado ("lun"), %2$s = hora -->
+    <string name="widget_day_at">%1$s %2$s</string>
+    <string name="widget_nothing">Nada programado</string>
+    <string name="widget_open">Abrir Dosis</string>
+    <plurals name="widget_more">
+        <item quantity="one">+%d más</item>
+        <item quantity="many">+%d más</item>
+        <item quantity="other">+%d más</item>
+    </plurals>
+    <plurals name="widget_med_count">
+        <item quantity="one">%d medicina</item>
+        <item quantity="many">%d medicinas</item>
+        <item quantity="other">%d medicinas</item>
+    </plurals>
+    <plurals name="widget_not_logged">
+        <item quantity="one">%d sin registrar</item>
+        <item quantity="many">%d sin registrar</item>
+        <item quantity="other">%d sin registrar</item>
+    </plurals>
+    <string name="widget_preview_title">Siguiente: 20:00</string>
+    <string name="widget_preview_body">2 medicinas</string>
+
+    <string name="widget_settings_title">Widget de la pantalla de inicio</string>
+    <string name="widget_settings_desc">Muestra las próximas dosis de las personas para las que suena este dispositivo. Tócalo para abrir Dosis.</string>
+    <string name="widget_show_names">Mostrar los nombres de las medicinas en el widget</string>
+    <string name="widget_show_names_hint">Desactivado: el widget solo dice cuántas son. Cualquiera que vea tu pantalla de inicio puede leerlo.</string>
+    <string name="widget_names_hidden_lock">El bloqueo de la app está activado, así que el widget mantiene ocultos los nombres.</string>
+    <string name="widget_add">Agregar a la pantalla de inicio</string>
+
+    <!-- Botón Tomar opcional (v0.6, desactivado por defecto). -->
+    <string name="widget_take_switch">Botón Tomar en el widget</string>
+    <string name="widget_take_hint_off">Desactivado: el widget nunca registra una dosis.</string>
+    <string name="widget_take_hint_on">Activado: con un toque registras como tomadas las medicinas que tocan ahora. El botón solo aparece cuando es hora de un solo grupo de una sola persona y no hay nada que revisar (una dosis sin registrar o la siguiente dosis cerca). Si no, abre Dosis. Para deshacer, abre Dosis.</string>
+    <string name="widget_take_hint_lock">El bloqueo de la app está activado, así que el widget no muestra el botón Tomar.</string>
+    <string name="widget_take">Tomar</string>
+    <string name="widget_take_all">Tomé todas</string>
+    <!-- Descripción para lectores de pantalla (v0.7): %1$d = cuántas medicinas, %2$s = hora del grupo, %3$s = etiqueta
+         de la persona. Nunca nombres de medicinas. -->
+    <plurals name="widget_take_desc_person">
+        <item quantity="one">%3$s · Tomar: %1$d medicina, hora %2$s</item>
+        <item quantity="many">%3$s · Tomé todas: %1$d medicinas, hora %2$s</item>
+        <item quantity="other">%3$s · Tomé todas: %1$d medicinas, hora %2$s</item>
+    </plurals>
+    <string name="widget_open_to_log">Abre Dosis para registrar</string>
+    <!-- %1$s = hora en que se registró desde el widget -->
+    <string name="widget_logged_at">Registrado (%1$s)</string>
+    <string name="widget_take_refused">No se registró. Abre Dosis.</string>
+
+    <!-- v0.7 personas (plan v07 §5.3/§8). Con la sincronización activa, cuando este dispositivo no suena para nadie. -->
+    <string name="widget_ring_nobody">Este dispositivo no sonará para nadie.</string>
+    <!-- Etiqueta de una persona sin nombre (la persona predeterminada es la 1). Igual que person_numbered_fallback. -->
+    <string name="widget_person_numbered">Persona %1$d</string>
+</resources>

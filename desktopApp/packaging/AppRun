@@ -1,0 +1,9 @@
+#!/bin/sh
+# Dosis AppImage entry point. The bundled Java runtime and app live in usr/lib/dosis (jpackage layout).
+HERE="$(dirname "$(readlink -f "$0")")"
+# A JVM crash report (hs_err) is written to the working directory: run from the private state folder, never from
+# wherever Dosis was started (or /tmp). Core dumps are off (-XX:-CreateCoredumpOnCrash in the launcher config).
+STATE="${XDG_STATE_HOME:-$HOME/.local/state}/dosis"
+export DOSIS_CWD="$PWD"
+if mkdir -p "$STATE" 2>/dev/null && chmod 700 "$STATE" 2>/dev/null; then cd "$STATE" || true; fi
+exec "$HERE/usr/lib/dosis/bin/Dosis" "$@"

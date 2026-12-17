@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "today" (es). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="action_skip">Omitir</string>
+    <string name="action_take">Tomar</string>
+    <string name="action_take_all">Tomé todas</string>
+    <string name="backfill_all_on_time">Todas a tiempo</string>
+    <string name="backfill_not_taken">No la tomé</string>
+    <string name="backfill_took_at">La tomé a las…</string>
+    <string name="backfill_unsure">No sé</string>
+    <string name="ed_prn_available_at">Disponible desde: %1$s</string>
+    <string name="ed_prn_count_of">%1$d de %2$d en 24 h</string>
+    <string name="ed_prn_last">Última: %1$s (hace %2$s)</string>
+    <string name="ed_prn_none_24h">Ninguna en las últimas 24 h</string>
+    <string name="ed_prn_section">Si es necesario</string>
+    <string name="empty_body">Importa una receta para recibir recordatorios.</string>
+    <string name="empty_title">Aún no hay medicinas</string>
+    <string name="follow_up_chip">Próxima cita %1$s (%2$s)</string>
+    <plurals name="in_days">
+        <item quantity="one">en %1$d día</item>
+        <item quantity="many">en %1$d días</item>
+        <item quantity="other">en %1$d días</item>
+    </plurals>
+    <string name="isolation_day_of">Aislamiento: día %1$d de %2$d</string>
+    <string name="isolation_until">Aislamiento hasta %1$s</string>
+    <string name="not_logged_help">Ya toca la siguiente dosis, así que estas solo se pueden registrar, no tomar ahora. Nunca tomes dos dosis para reponer.</string>
+    <string name="question_done">Listo</string>
+    <string name="section_due_now">Es hora</string>
+    <string name="section_next">Siguiente</string>
+    <string name="section_not_logged">Dosis anteriores sin registrar</string>
+    <string name="section_today">Hoy</string>
+    <string name="taken_at">Tomada %1$s</string>
+    <string name="today">hoy</string>
+    <string name="tomorrow">mañana</string>
+    <plurals name="too_close_body">
+        <item quantity="one">La siguiente dosis de %1$s es en %2$d minuto. Tomar esta ahora las dejaría muy juntas. Si tienes duda, revisa el instructivo o pregunta a tu farmacéutico, o bien omite esta y toma la siguiente a su hora.</item>
+        <item quantity="many">La siguiente dosis de %1$s es en %2$d minutos. Tomar esta ahora las dejaría muy juntas. Si tienes duda, revisa el instructivo o pregunta a tu farmacéutico, o bien omite esta y toma la siguiente a su hora.</item>
+        <item quantity="other">La siguiente dosis de %1$s es en %2$d minutos. Tomar esta ahora las dejaría muy juntas. Si tienes duda, revisa el instructivo o pregunta a tu farmacéutico, o bien omite esta y toma la siguiente a su hora.</item>
+    </plurals>
+    <string name="too_close_skip">Omitir esta</string>
+    <string name="too_close_take_anyway">Tomar de todos modos</string>
+    <string name="too_close_title">Ya casi es hora de la siguiente dosis</string>
+    <!-- v0.7 multi-person (plan-final §6/§8, UX §4). Una etiqueta es una marca ("Uno · Testamol"), nunca sujeto. -->
+    <string name="today_take_all_person">Tomar todas · %1$s</string>
+    <string name="today_logged_person">Registrado · %1$s</string>
+    <string name="today_not_ringing_here">No suena aquí</string>
+    <string name="today_banner_muted">Este dispositivo no suena para: %1$s</string>
+    <string name="backfill_all_on_time_desc">Todas a tiempo · %1$s</string>
+    <string name="backfill_when_title_person">%2$s: ¿a qué hora se tomó %1$s?</string>
+    <string name="too_close_title_person">Ya casi es hora de la siguiente dosis · %1$s</string>
+    <plurals name="filter_hidden_due">
+        <item quantity="one">%1$d dosis de otras personas está oculta</item>
+        <item quantity="many">%1$d dosis de otras personas están ocultas</item>
+        <item quantity="other">%1$d dosis de otras personas están ocultas</item>
+    </plurals>
+    <string name="filter_show_everyone">Ver a todos</string>
+</resources>

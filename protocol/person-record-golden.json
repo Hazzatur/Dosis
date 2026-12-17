@@ -1,0 +1,55 @@
+{
+  "comment": "v0.7 additions to sync protocol v1 (additive only; sync-v1-golden.json is unchanged). A `person` table, and person fields (personId, personAt, personBy; groupName on medication) inside `data` of prescription, medication, vital, instruction and appointment records. A v0.6 server rejects `person` as unknown_table; a v0.6 client skips it and drops the keys. Synthetic data.",
+  "request": {
+    "protocol": 1,
+    "deviceId": "device-a",
+    "since": "42",
+    "changes": [
+      {
+        "table": "person",
+        "id": "person-0b6c3c1e-uno",
+        "updatedAt": 1797134460000,
+        "updatedBy": "device-a",
+        "deleted": false,
+        "enc": 0,
+        "data": "{\"id\":\"person-0b6c3c1e-uno\",\"name\":\"Persona Uno\",\"label\":\"Uno\",\"colorArgb\":4282339765,\"sortOrder\":1,\"createdAt\":1797134400000,\"updatedAt\":1797134460000,\"updatedBy\":\"device-a\",\"deleted\":false}"
+      },
+      {
+        "table": "medication",
+        "id": "med-1",
+        "updatedAt": 1797134470000,
+        "updatedBy": "device-a",
+        "deleted": false,
+        "enc": 0,
+        "data": "{\"id\":\"med-1\",\"prescriptionId\":null,\"name\":\"Testamol\",\"strength\":\"75 mg\",\"form\":\"TABLET\",\"doseAmount\":1.0,\"doseUnit\":\"tablet\",\"instructions\":\"\",\"colorArgb\":null,\"scheduleJson\":\"{}\",\"stoppedAt\":null,\"createdAt\":1797134400000,\"updatedAt\":1797134470000,\"updatedBy\":\"device-a\",\"deleted\":false,\"personId\":\"person-0b6c3c1e-uno\",\"personAt\":1797134470000,\"personBy\":\"device-a\",\"groupName\":\"Vitaminas\"}"
+      },
+      {
+        "table": "vital",
+        "id": "v-1",
+        "updatedAt": 1797134480000,
+        "updatedBy": "device-a",
+        "deleted": false,
+        "enc": 0,
+        "data": "{\"id\":\"v-1\",\"takenAt\":1797134480000,\"systolic\":null,\"diastolic\":null,\"pulse\":72,\"temperatureC\":null,\"temperatureEntered\":null,\"temperatureUnit\":null,\"spo2\":null,\"weightKg\":null,\"afterAntipyretic\":false,\"note\":\"\",\"updatedAt\":1797134480000,\"updatedBy\":\"device-a\",\"deleted\":false,\"personId\":\"person-0b6c3c1e-uno\",\"personAt\":1797134480000,\"personBy\":\"device-a\"}"
+      }
+    ]
+  },
+  "response": {
+    "cursor": "57",
+    "changes": [
+      {
+        "table": "person",
+        "id": "person-7f2d-dos",
+        "updatedAt": 1797134500000,
+        "updatedBy": "device-b",
+        "deleted": true,
+        "enc": 0,
+        "data": "{\"id\":\"person-7f2d-dos\",\"name\":\"Persona Dos\",\"label\":\"Dos\",\"colorArgb\":null,\"sortOrder\":2,\"createdAt\":1797134000000,\"updatedAt\":1797134500000,\"updatedBy\":\"device-b\",\"deleted\":true}"
+      }
+    ],
+    "hasMore": false,
+    "rejected": [ { "table": "person", "id": "person-0b6c3c1e-uno", "reason": "unknown_table" } ],
+    "serverTime": 1797134600000,
+    "epoch": "e1"
+  }
+}

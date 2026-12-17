@@ -1,0 +1,195 @@
+# Dosis CI: tests, debug + release builds of both flavors, APK hygiene checks, server image smoke test.
+# Needs no secrets: release APKs come out unsigned here. Signed releases are built by hand (docs/release.md).
+# Every action is pinned to a full commit SHA (the comment names its release). To update one, resolve the new tag's
+# commit with `gh api repos/<owner>/<repo>/commits/<tag> --jq .sha` and replace both.
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    name: Tests and APKs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5.7.0
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      # Accepts the SDK licenses and puts sdkmanager on PATH. Compose 1.13 needs compileSdk 37.1 (platforms;android-37.1),
+      # which the runner image may not have yet, so install it explicitly (no-op when present).
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+      - name: Android SDK packages
+        run: sdkmanager --install "platforms;android-37.1" "build-tools;36.0.0" "platform-tools"
+
+      # Gradle + dependency cache (read-only on pull requests) and Gradle wrapper validation.
+      - uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5.0.2
+
+      - name: Tests and builds
+        run: >
+          ./gradlew --stacktrace
+          :shared:jvmTest
+          :ui:jvmTest
+          :server:test
+          :androidApp:testFossDebugUnitTest
+          :androidApp:assembleFossDebug
+          :androidApp:assembleGmsDebug
+          :androidApp:assembleFossRelease
+          :androidApp:assembleGmsRelease
+
+      # Android lint for both flavors (bare `lint` checks only the default variant). Errors fail the build; warnings
+      # don't. Config: androidApp/lint.xml.
+      - name: Lint
+        run: ./gradlew --stacktrace :androidApp:lintFossDebug :androidApp:lintGmsDebug
+
+      - name: foss dependencies contain no Firebase / Google Play services
+        run: |
+          ./gradlew -q :androidApp:dependencies --configuration fossReleaseRuntimeClasspath > foss-deps.txt
+          if grep -nE 'com\.google\.(firebase|android\.gms)|play-services|googleid|credentials-play' foss-deps.txt; then
+            echo "::error::foss flavor pulls in Google Play services / Firebase"
+            exit 1
+          fi
+
+      # Release APKs carry no assets/seed (personal data is debug-only); foss APKs have no Firebase/GMS classes;
+      # no Google dependency-info signing block (F-Droid).
+      - name: APK checks
+        run: scripts/check-apk.sh
+
+      - name: License list covers every dependency
+        run: scripts/check-licenses.sh
+
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: apks-${{ github.sha }}
+          path: androidApp/build/outputs/apk/**/*.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        if: failure()
+        with:
+          name: test-reports-${{ github.sha }}
+          path: |
+            **/build/reports/tests/
+            **/build/test-results/
+            androidApp/build/reports/lint-results-*
+          retention-days: 7
+
+  computers:
+    name: Desktop (Linux) and web
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5.7.0
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      # The :ui module also has an Android target, so the SDK is needed to configure the build.
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+      - name: Android SDK packages
+        run: sdkmanager --install "platforms;android-37.1" "build-tools;36.0.0" "platform-tools"
+
+      - uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5.0.2
+
+      # dbus-daemon for the private-bus notification test; Xvfb, python3-gi, sqlite3 and appstream for the
+      # AppImage smoke run (which uses a private bus, private XDG folders and a fake notification service).
+      - name: System packages
+        run: sudo apt-get update && sudo apt-get install -y dbus xvfb python3-gi sqlite3 appstream
+
+      - name: Desktop tests and web build
+        run: ./gradlew --stacktrace -PnoSeed=true :desktopApp:test :webApp:wasmJsBrowserDistribution
+
+      - name: AppImage build + smoke run
+        env:
+          APPIMAGE_EXTRACT_AND_RUN: '1'
+        run: scripts/build-appimage.sh --smoke
+
+      - name: Web tarball
+        run: webApp/make-dist.sh
+
+      # No private files, seed, source maps or local.properties in the AppImage or the web tarball.
+      - name: Distribution checks
+        run: scripts/check-dist.sh
+
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: '22'
+      - name: Web end-to-end (Playwright, Chromium)
+        run: |
+          mkdir -p build/web-e2e && cp scripts/web-e2e/package.json build/web-e2e/
+          (cd build/web-e2e && npm install --no-audit --no-fund && npx playwright install --with-deps chromium)
+          scripts/web-e2e/run.sh
+
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: desktop-web-${{ github.sha }}
+          path: |
+            dist/*.AppImage
+            dist/*.AppImage.sha256
+            dist/dosis-web-*.tar.gz
+            dist/dosis-web-*.tar.gz.sha256
+          if-no-files-found: error
+          retention-days: 14
+
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        if: failure()
+        with:
+          name: computers-reports-${{ github.sha }}
+          path: |
+            **/build/reports/tests/
+            **/build/test-results/
+            build/web-e2e/test-results/
+          retention-days: 7
+
+  server-image:
+    name: Server image
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - name: Build image
+        run: docker build -f server/Dockerfile -t localhost/dosis-server:ci .
+
+      - name: Smoke test
+        env:
+          DOCKER: docker
+          IMAGE: localhost/dosis-server:ci
+          SKIP_BUILD: '1'
+        run: |
+          if [ -f scripts/server-smoke.sh ]; then
+            bash scripts/server-smoke.sh
+          else
+            # Minimal fallback until the full smoke test exists: the server must start and answer /health.
+            docker run -d --name dosis-ci -p 127.0.0.1:18080:8080 -e DOSIS_TOKENS=ci:ci-only-not-a-secret "$IMAGE"
+            for i in $(seq 30); do
+              if curl -fsS http://127.0.0.1:18080/health; then docker rm -f dosis-ci; exit 0; fi
+              sleep 2
+            done
+            docker logs dosis-ci
+            exit 1
+          fi

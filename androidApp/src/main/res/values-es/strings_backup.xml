@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for package backup (v0.3). -->
+<resources>
+    <!-- Safety copy before a restore -->
+
+    <!-- Undo last restore -->
+
+    <!-- Safety copies list -->
+
+    <!-- Automatic backup to a folder -->
+    <string name="autobackup_title">Respaldo automático en una carpeta</string>
+    <string name="autobackup_off_summary">Desactivado. Si lo activas, Dosis guarda cada día un respaldo de tus datos en una carpeta que tú eliges.</string>
+    <string name="autobackup_folder">Carpeta: %1$s</string>
+    <string name="autobackup_folder_unknown">Carpeta: (nombre no disponible)</string>
+    <string name="autobackup_last">Último respaldo: %1$s</string>
+    <string name="autobackup_pending">Primer respaldo pendiente…</string>
+    <string name="autobackup_err_no_access">Falló el último respaldo: Dosis ya no puede escribir en esta carpeta. Vuelve a elegir la carpeta.</string>
+    <string name="autobackup_err_missing">Falló el último respaldo: no se encontró la carpeta. Elige una carpeta de nuevo.</string>
+    <string name="autobackup_err_failed">Falló el último respaldo. Dosis lo intentará de nuevo más tarde.</string>
+    <string name="autobackup_change">Cambiar carpeta</string>
+    <string name="autobackup_now">Respaldar ahora</string>
+    <string name="autobackup_warn_title">Los respaldos son archivos sin cifrar</string>
+    <plurals name="autobackup_warn_body">
+        <item quantity="one">Cada día Dosis guarda un respaldo completo de tus medicinas, dosis, mediciones y notas como archivo sin cifrar en la carpeta que elijas. Cualquier persona o app que pueda abrir esa carpeta puede leerlo, así que elige una carpeta que solo uses tú. Ahí solo se conserva %1$d respaldo, el más reciente; los demás archivos nunca se tocan.</item>
+        <item quantity="many">Cada día Dosis guarda un respaldo completo de tus medicinas, dosis, mediciones y notas como archivo sin cifrar en la carpeta que elijas. Cualquier persona o app que pueda abrir esa carpeta puede leerlo, así que elige una carpeta que solo uses tú. Ahí se conservan los %1$d respaldos más recientes; los demás archivos nunca se tocan.</item>
+        <item quantity="other">Cada día Dosis guarda un respaldo completo de tus medicinas, dosis, mediciones y notas como archivo sin cifrar en la carpeta que elijas. Cualquier persona o app que pueda abrir esa carpeta puede leerlo, así que elige una carpeta que solo uses tú. Ahí se conservan los %1$d respaldos más recientes; los demás archivos nunca se tocan.</item>
+    </plurals>
+    <string name="autobackup_pick">Elegir carpeta</string>
+    <string name="autobackup_pick_failed">Dosis no pudo obtener acceso permanente a esa carpeta. Prueba con otra carpeta.</string>
+    <string name="autobackup_turned_off">El respaldo automático está desactivado. Los respaldos que ya estaban en la carpeta no se borraron.</string>
+
+    <!-- Reemplazar todos los datos (vista previa de la restauración, v0.4) -->
+</resources>

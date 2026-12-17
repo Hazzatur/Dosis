@@ -1,0 +1,111 @@
+=== text
+Resumen de Dosis, 01/12/2026 al 14/12/2026
+Paciente: Test Patient
+Ficticina: programadas 2 · a tiempo 2 · tarde 0 · omitidas 0 · sin certeza 0 · sin registrar 0
+Placebina: programadas 7 · a tiempo 6 · tarde 0 · omitidas 0 · sin certeza 0 · sin registrar 1
+Testamol: programadas 19 · a tiempo 13 · tarde 2 · omitidas 1 · sin certeza 1 · sin registrar 2
+Placebina gotas (según necesidad): dosis 4, días con uso 2, fuera de las reglas 2
+Fiebre ≥ 38.0 °C: episodios 2 · máxima 38.9 °C (102.0 °F)
+Presión arterial: mediciones 4 · ▲ 1 · ▼ 1
+
+Preguntas para el médico:
+1. Can I take Testamol with milk?
+2. ¿Cuándo vuelvo a trabajar?
+
+Registrado por el paciente en la app Dosis; no verificado por personal médico.
+=== doc
+Title(text=Dosis: resumen de medicamentos y síntomas)
+Para(text=Paciente: Test Patient, small=false, bold=true, large=false)
+Para(text=Fechas: 01/12/2026 al 14/12/2026, small=false, bold=false, large=false)
+Para(text=Creado el 14/12/2026 09:00 (zona horaria America/Mexico_City), small=true, bold=false, large=false)
+Para(text=Registrado por el paciente en la app Dosis; no verificado por personal médico., small=true, bold=false, large=false)
+Gap(points=6.0)
+Heading(text=Medicamentos)
+Table(weights=[3.0, 2.2, 2.6, 2.6], header=[Medicamento, Cantidad, Horario, Tratamiento], rows=[[Ficticina 2 mL, 1 mL, cada 90 min, 05/12/2026 al 05/12/2026
+eliminado de la app], [Placebina 10 mg, 1 tableta, diario: 08:00 · 20:30, 10/12/2026 al 13/12/2026
+suspendido el 13/12/2026], [Testamol 500 mg
+with food, 1 tableta →
+0.5 tableta desde el 11/12/2026, cada 8 h, 08/12/2026 al 14/12/2026
+en curso], [Ejemplina 5 mg, 1 tableta, según necesidad, máximo 3 en 24 h, en curso], [Placebina gotas, 20 gotas →
+15 gotas desde el 09/12/2026 →
+20 gotas desde el 12/12/2026, según necesidad, con al menos 6 h entre dosis, máximo 2 en 24 h, en curso]], numeric=[])
+Heading(text=Dosis programadas)
+Table(weights=[3.0, 1.2, 1.2, 1.2, 1.2, 1.2, 1.3], header=[Medicamento, Programadas, A tiempo, Tarde, Omitida, Sin certeza, Sin registrar], rows=[[Ficticina, 2, 2, 0, 0, 0, 0], [Placebina, 7, 6, 0, 0, 0, 1], [Testamol, 19, 13, 2, 1, 1, 2]], numeric=[1, 2, 3, 4, 5, 6])
+Para(text=A tiempo = tomada dentro de los 60 min siguientes a la hora programada. Solo se cuentan las dosis programadas hasta la hora de este reporte. Son conteos registrados por el paciente, no calificaciones., small=true, bold=false, large=false)
+Heading(text=Dosis tarde, omitidas o sin registrar)
+Table(weights=[2.2, 3.0, 2.0, 1.8, 1.6], header=[Programada, Medicamento, Qué pasó, Tomada a las, Retraso], rows=[[09/12/2026 00:00, Testamol 500 mg, Tomada tarde, 02:10, +2 h 10 min], [10/12/2026 00:00, Testamol 500 mg, Omitida, —, —], [10/12/2026 16:00, Testamol 500 mg, Sin certeza, —, —], [11/12/2026 08:00, Testamol 500 mg, Sin registrar, —, —], [11/12/2026 20:30, Placebina 10 mg, Sin registrar, —, —], [12/12/2026 08:00, Testamol 500 mg, Tomada tarde, 13/12/2026 10:00, +26 h], [14/12/2026 08:00, Testamol 500 mg, Sin registrar, —, —]], numeric=[])
+Heading(text=Medicamentos según necesidad)
+Para(text=Ejemplina 5 mg, small=false, bold=true, large=false)
+Para(text=Reglas: máximo 3 en 24 h, small=true, bold=false, large=false)
+Para(text=No se usó en estas fechas., small=false, bold=false, large=false)
+Para(text=Placebina gotas, small=false, bold=true, large=false)
+Para(text=Reglas: con al menos 6 h entre dosis, máximo 2 en 24 h, small=true, bold=false, large=false)
+Para(text=Dosis: 4 · días con uso: 2 · máximo en 24 h: 3, small=false, bold=false, large=false)
+Para(text=Por día: 09/12/2026: 3 · 12/12/2026: 1, small=true, bold=false, large=false)
+Para(text=Dosis: 09/12/2026 10:00 20 gotas · 09/12/2026 13:00 20 gotas · 09/12/2026 22:00 15 gotas · 12/12/2026 07:30 20 gotas, small=true, bold=false, large=false)
+Para(text=! 09/12/2026 13:00: 3 h después de la dosis anterior (mínimo 6 h), small=false, bold=false, large=false)
+Para(text=! 09/12/2026 22:00: 3 en 24 h (máximo 2), small=false, bold=false, large=false)
+Para(text=Las líneas marcadas con ! se calcularon a partir de las horas registradas. Incluyen dosis que el paciente registró a pesar de una advertencia., small=true, bold=false, large=false)
+Heading(text=Temperatura)
+Para(text=Mediciones: 8 · mínima 36.7 °C · máxima 38.9 °C (102.0 °F), small=false, bold=false, large=false)
+Table(weights=[2.0, 2.6, 2.6, 1.4], header=[Fecha, Mínima, Máxima, Mediciones], rows=[[09/12/2026, 36.8 °C · 07:00, 38.4 °C · 21:00, 3], [10/12/2026, 37.2 °C · 20:00, 38.9 °C (102.0 °F) · 06:00, 3], [12/12/2026, 36.7 °C · 09:00, 36.7 °C · 09:00, 1], [13/12/2026, 38.1 °C · 19:00, 38.1 °C · 19:00, 1]], numeric=[3])
+Para(text=Episodios de fiebre (≥ 38.0 °C), small=false, bold=true, large=false)
+Para(text=• 09/12/2026 21:00 – 10/12/2026 08:15: máxima 38.9 °C (102.0 °F), mediciones sobre el umbral: 3, después de un antipirético: 1; primera medición más baja 10/12/2026 20:00, small=false, bold=false, large=false)
+Para(text=• 13/12/2026 19:00: máxima 38.1 °C, mediciones sobre el umbral: 1, después de un antipirético: 0; aún sin una medición más baja, small=false, bold=false, large=false)
+Para(text=Última medición igual o mayor a 38.0 °C: 13/12/2026 19:00, small=false, bold=false, large=false)
+Para(text=Las temperaturas se muestran en °C; las que se escribieron en °F también aparecen como se escribieron, entre paréntesis. Las mediciones con menos de 12 h de diferencia forman un mismo episodio., small=true, bold=false, large=false)
+Heading(text=Presión arterial, pulso y oxigenación)
+Table(weights=[2.6, 2.0, 1.2, 1.2], header=[Hora, PA (mmHg), Pulso, SpO₂], rows=[[09/12/2026 08:00, 145/92 ▲, 88, 97 %], [10/12/2026 08:00, 118/76, 72, —], [11/12/2026 08:00, 85/55 ▼, 60, 93 % ▼], [12/12/2026 08:00, —, 70, 98 %], [13/12/2026 08:00, 128/?, —, —]], numeric=[1, 2, 3])
+Para(text=▲ presión igual o mayor a 140/90 mmHg · ▼ menor a 90/60 mmHg · SpO₂ ▼ menor a 94%. Solo son marcas de referencia, no un diagnóstico., small=true, bold=false, large=false)
+Heading(text=Preguntas para el médico)
+Para(text=1. Can I take Testamol with milk?, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=2. ¿Cuándo vuelvo a trabajar?, small=false, bold=false, large=true)
+Lines(count=2)
+Para(text=Ya respondidas, small=false, bold=true, large=false)
+Para(text=• Is the rash normal?
+  Respuesta: Yes, it fades in a week, small=false, bold=false, large=false)
+Para(text=• Shower allowed?, small=false, bold=false, large=false)
+Heading(text=Indicaciones)
+Para(text=• Soft diet, plenty of fluids (08/12/2026 – 20/12/2026), small=false, bold=false, large=false)
+Para(text=• Rest at home, small=false, bold=false, large=false)
+Para(text=Citas, small=false, bold=true, large=false)
+Para(text=• 05/12/2026 10:30 · Check-up · Clinic 3, small=false, bold=false, large=false)
+Para(text=• 18/12/2026 · Lab tests, small=false, bold=false, large=false)
+=== pdf
+Generado por Dosis el 14/12/2026 09:00. No es consejo médico.
+Página 1 de 3
+=== csv
+﻿medication,strength,planned,status,actual,as_needed,note,amount,unit
+"Ficticina","2 mL","2026-12-05T06:00","TAKEN","2026-12-05T06:00","false","","1","mL"
+"Ficticina","2 mL","2026-12-05T07:30","TAKEN","2026-12-05T07:45","false","","1","mL"
+"Testamol","500 mg","2026-12-08T08:00","TAKEN","2026-12-08T08:10","false","","1","tablet"
+"Testamol","500 mg","2026-12-08T16:00","TAKEN","2026-12-08T16:10","false","","1","tablet"
+"Testamol","500 mg","2026-12-09T00:00","TAKEN","2026-12-09T02:10","false","fell asleep","1","tablet"
+"Testamol","500 mg","2026-12-09T08:00","TAKEN","2026-12-09T08:10","false","","1","tablet"
+"Placebina gotas","","2026-12-09T10:00","TAKEN","2026-12-09T10:00","true","","20","drop"
+"Placebina gotas","","2026-12-09T13:00","TAKEN","2026-12-09T13:00","true","headache","20","drop"
+"Testamol","500 mg","2026-12-09T16:00","TAKEN","2026-12-09T16:10","false","","1","tablet"
+"Placebina gotas","","2026-12-09T22:00","TAKEN","2026-12-09T22:00","true","","15","drop"
+"Testamol","500 mg","2026-12-10T00:00","SKIPPED","2026-12-10T00:05","false","nausea","1","tablet"
+"Testamol","500 mg","2026-12-10T08:00","TAKEN","2026-12-10T08:10","false","","1","tablet"
+"Placebina","10 mg","2026-12-10T08:00","TAKEN","2026-12-10T08:03","false","","1","tablet"
+"Testamol","500 mg","2026-12-10T16:00","UNKNOWN","2026-12-10T16:00","false","","1","tablet"
+"Placebina","10 mg","2026-12-10T20:30","TAKEN","2026-12-10T20:33","false","","1","tablet"
+"Testamol","500 mg","2026-12-11T00:00","TAKEN","2026-12-11T00:10","false","","0.5","tablet"
+"Testamol","500 mg","2026-12-11T08:00","PLANNED","","false","","0.5","tablet"
+"Placebina","10 mg","2026-12-11T08:00","TAKEN","2026-12-11T08:03","false","","1","tablet"
+"Testamol","500 mg","2026-12-11T16:00","TAKEN","2026-12-11T16:10","false","","0.5","tablet"
+"Placebina","10 mg","2026-12-11T20:30","PLANNED","","false","","1","tablet"
+"Testamol","500 mg","2026-12-12T00:00","TAKEN","2026-12-12T00:10","false","","0.5","tablet"
+"Placebina gotas","","2026-12-12T07:30","TAKEN","2026-12-12T07:30","true","","20","drop"
+"Testamol","500 mg","2026-12-12T08:00","TAKEN","2026-12-13T10:00","false","","0.5","tablet"
+"Placebina","10 mg","2026-12-12T08:00","TAKEN","2026-12-12T08:03","false","","1","tablet"
+"Testamol","500 mg","2026-12-12T16:00","TAKEN","2026-12-12T16:10","false","","0.5","tablet"
+"Placebina","10 mg","2026-12-12T20:30","TAKEN","2026-12-12T20:33","false","","1","tablet"
+"Testamol","500 mg","2026-12-13T00:00","TAKEN","2026-12-13T00:10","false","","0.5","tablet"
+"Testamol","500 mg","2026-12-13T08:00","TAKEN","2026-12-13T08:10","false","","0.5","tablet"
+"Placebina","10 mg","2026-12-13T08:00","TAKEN","2026-12-13T08:03","false","","1","tablet"
+"Testamol","500 mg","2026-12-13T16:00","TAKEN","2026-12-13T16:10","false","","0.5","tablet"
+"Testamol","500 mg","2026-12-14T00:00","TAKEN","2026-12-14T00:10","false","","0.5","tablet"
+"Testamol","500 mg","2026-12-14T08:00","PLANNED","","false","","0.5","tablet"

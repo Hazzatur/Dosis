@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Dosis</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="boot.js" defer></script>
+</head>
+<body>
+<!-- Plain HTML on purpose: shown while loading, and the whole page on browsers that can't run Dosis. -->
+<main id="static">
+    <h1>Dosis</h1>
+    <p id="loading">Loading… / Cargando…</p>
+    <div id="unsupported" hidden>
+        <p lang="en">This browser can't run Dosis. Use an up-to-date Chrome, Edge, Firefox or Safari on a computer.
+            On a phone, use the Dosis app.</p>
+        <p lang="es">Este navegador no puede ejecutar Dosis. Usa Chrome, Edge, Firefox o Safari actualizado en una
+            computadora. En un teléfono, usa la app de Dosis.</p>
+    </div>
+    <noscript>
+        <p lang="en">Dosis needs JavaScript.</p>
+        <p lang="es">Dosis necesita JavaScript.</p>
+    </noscript>
+</main>
+</body>
+</html>

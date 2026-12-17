@@ -1,0 +1,24 @@
+Dosis es un recordatorio y registro de medicamentos gratuito y de código abierto. Sin anuncios, sin cuenta y sin rastreo. Tus datos se quedan en tu teléfono.
+
+<b>Recordatorios que suenan</b>
+• Una alarma exacta que se vuelve a programar después de reiniciar, actualizar la app o cambiar de zona horaria.
+• El estilo alarma (el predeterminado) suena como un despertador: usa el volumen de alarma, vibra y muestra una alarma a pantalla completa sobre la pantalla de bloqueo con “Tomé todas”, “Posponer”, “Silenciar” y “Abrir”.
+• Una notificación por horario (“10:00 p. m. · 5 medicinas”) que se repite cada 10 minutos hasta que registres las dosis, con un límite.
+• Un asistente de configuración revisa todo lo que puede impedir que suene un recordatorio (notificaciones, alarmas exactas, ahorro de batería, alarma a pantalla completa, volumen de alarma y los permisos extra de Xiaomi/Redmi/POCO) y te deja probar la alarma con el teléfono bloqueado.
+
+<b>Seguro por diseño</b>
+• Una dosis atrasada sigue ligada a su hora indicada. Cuando ya toca la siguiente dosis del mismo medicamento, la anterior solo se puede registrar (“La tomé a las…”, “No la tomé”, “No sé”); nunca se ofrece como “Tomar ahora”.
+• Te advierte antes de tomar una dosis muy cerca de la siguiente. Nunca marca nada como “omitida” por su cuenta. Sin rachas ni gamificación.
+
+<b>Todo en un solo lugar</b>
+• Hoy: dosis pendientes, la línea de tiempo del día, registro de dosis pasadas, cuentas regresivas y preguntas para tu médico.
+• Calendario: vista de día, semana (medicinas × días), mes y año. El estado se muestra con símbolos además de color.
+• Medicinas: cada ciertas horas, a horas fijas o si es necesario, con vista previa antes de guardar. Editar conserva el historial.
+• Si es necesario: registro con un toque y advertencia si es demasiado pronto o pasa del límite diario.
+• Plan de cuidados: citas, preguntas para tu médico (con vista de letra grande) e indicaciones.
+• Signos vitales: temperatura en °C o °F, presión arterial, pulso y SpO₂, con gráfica de fiebre.
+• Temas: Sistema, Claro, Oscuro y negro OLED, con 13 colores de acento o los colores del fondo de pantalla.
+• Respaldo y restauración (restaurar combina y nunca borra), exportación CSV e importación de recetas en JSON.
+• Español e inglés.
+
+Dosis no es un dispositivo médico y no da consejos médicos. Sigue las indicaciones de tu médico y de tu farmacéutico.

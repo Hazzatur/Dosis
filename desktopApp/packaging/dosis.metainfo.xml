@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Dosis contributors -->
+<component type="desktop-application">
+  <id>dosis</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Dosis</name>
+  <summary>Medication reminders and dose log</summary>
+  <summary xml:lang="es">Recordatorios de medicinas y registro de dosis</summary>
+  <description>
+    <p>
+      Dosis reminds you to take your medicines and keeps a log of every dose, on your own computer. It works offline,
+      has no accounts and no ads, and can sync with your own Dosis server and the Dosis app on your phone.
+    </p>
+    <p xml:lang="es">
+      Dosis te recuerda tomar tus medicinas y lleva el registro de cada dosis, en tu propia computadora. Funciona sin
+      conexión, sin cuentas ni anuncios, y puede sincronizarse con tu propio servidor Dosis y la app de tu teléfono.
+    </p>
+    <p>
+      Dosis reminds you on this computer only while it is on, awake and you are logged in. Keep your phone as your main alarm.
+    </p>
+    <p xml:lang="es">
+      Dosis te avisa en esta computadora solo mientras está encendida, sin suspender y con tu sesión abierta. Usa tu teléfono como alarma principal.
+    </p>
+  </description>
+  <launchable type="desktop-id">dosis.desktop</launchable>
+  <!-- Lead: add <url type="homepage"> / <url type="vcs-browser"> once the public repository URL is final. -->
+  <developer>
+    <name>Dosis contributors</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <releases>
+    <release version="0.8.0" date="2026-12-17"/>
+    <release version="0.7.0" date="2026-12-15"/>
+    <release version="0.6.0" date="2026-12-15"/>
+    <release version="0.5.0" date="2026-12-14"/>
+  </releases>
+</component>

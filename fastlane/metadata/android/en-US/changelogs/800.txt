@@ -1,0 +1,6 @@
+• First public release.
+• Open-source licenses: Settings → About.
+• Sync: show this device's connect code to connect another phone or computer.
+• When you connect a device that already has medicines, you can choose that person's short label.
+• The widget's "Logged at" line and Take button now go away on time on newer Android versions.
+• No more "added on another device" notices for people you already had, after an update.

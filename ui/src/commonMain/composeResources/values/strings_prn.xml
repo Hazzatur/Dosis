@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared UI strings, area "prn" (en). Generated once by scripts/split-strings.py from the v0.4
+     Android strings; edit HERE from now on. Compose rules: only %1$s / %1$d placeholders, no escaped quotes. -->
+<resources>
+    <string name="ed_prn_log_anyway">Log it anyway</string>
+    <string name="ed_prn_logged">%1$s logged at %2$s</string>
+    <string name="ed_prn_max_body">In the last 24 h: %1$d of %2$d. Logging this one makes %3$d of %2$d.</string>
+    <string name="ed_prn_max_title">Daily limit reached</string>
+    <string name="ed_prn_min_is">Doses must be at least %1$s apart.</string>
+    <string name="ed_prn_next_at">Next at %1$s</string>
+    <string name="ed_prn_override_max">Logged despite the daily-limit warning</string>
+    <string name="ed_prn_override_min">Logged despite the minimum-interval warning</string>
+    <string name="ed_prn_same_ingredient">Other medicines can contain the same ingredient (for example paracetamol in cold remedies). Count them too. If unsure, ask your pharmacist.</string>
+    <string name="ed_prn_soon_body">Last dose was %1$s ago (%2$s).</string>
+    <string name="ed_prn_soon_title">Too soon for another dose of %1$s</string>
+    <string name="ed_prn_wait">Wait</string>
+    <!-- v0.7 multi-person (plan-final §6/§8, UX §4). -->
+    <string name="ed_prn_max_title_person">Daily limit reached · %1$s</string>
+    <string name="prn_for">For %1$s</string>
+    <string name="prn_take_now_desc">%1$s · Take %2$s now</string>
+</resources>

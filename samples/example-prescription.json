@@ -1,0 +1,56 @@
+{
+  "format": "dosis.prescription",
+  "version": 1,
+  "prescription": {
+    "title": "Example — sore throat",
+    "prescriber": "Dr. Example",
+    "issuedOn": "2026-01-10",
+    "diagnosis": "Example diagnosis"
+  },
+  "medications": [
+    {
+      "name": "Example antibiotic",
+      "strength": "500 mg",
+      "form": "CAPSULE",
+      "doseAmount": 1,
+      "doseUnit": "capsule",
+      "instructions": "With food.",
+      "colorArgb": 4282339765,
+      "schedule": {
+        "rule": { "type": "interval", "anchor": "2026-01-10T14:00:00Z", "everyMinutes": 480 },
+        "end": { "type": "days", "days": 7 },
+        "zoneId": "America/Mexico_City"
+      },
+      "alreadyTaken": ["2026-01-10T14:00:00Z"]
+    },
+    {
+      "name": "Example syrup",
+      "strength": "100 mg/5 mL",
+      "form": "SYRUP",
+      "doseAmount": 5,
+      "doseUnit": "mL",
+      "schedule": {
+        "rule": { "type": "times", "startDate": "2026-01-10", "times": ["08:00", "20:00"] },
+        "end": { "type": "count", "count": 10 },
+        "zoneId": "America/Mexico_City"
+      }
+    },
+    {
+      "name": "Example pain reliever",
+      "strength": "500 mg",
+      "schedule": {
+        "rule": { "type": "prn", "minIntervalMinutes": 360, "maxPerDay": 4 },
+        "end": { "type": "never" },
+        "zoneId": "America/Mexico_City"
+      }
+    }
+  ],
+  "instructions": [
+    { "kind": "DIET", "text": "Plenty of fluids." },
+    { "kind": "ISOLATION", "text": "Stay home 3 days.", "startDate": "2026-01-10", "endDate": "2026-01-13" },
+    { "kind": "QUESTION", "text": "Can I take it with my usual vitamins?" }
+  ],
+  "appointments": [
+    { "title": "Follow-up", "date": "2026-01-17", "time": "10:30" }
+  ]
+}
