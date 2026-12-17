@@ -7,6 +7,12 @@ excerpt in `fastlane/metadata/android/<locale>/changelogs/<versionCode>.txt`.
 
 ## [Unreleased]
 
+### Fixed
+- Desktop: quitting stops background work before closing the database, so a save still in progress can't crash the
+  app on the way out.
+- `scripts/check-apk.sh` accepts relative APK paths from any directory.
+- `docs/release.md`: a fresh clone needs `ANDROID_HOME` set.
+
 ## [0.8.0] - 2026-12-17 (versionCode 800)
 
 **First public release.** Earlier versions were built and tested privately and never published; their notes are kept

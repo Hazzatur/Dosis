@@ -3,7 +3,11 @@ package com.hazzatur.dosis.desktop
 import com.hazzatur.dosis.desktop.notify.NotifierCaps
 import com.hazzatur.dosis.desktop.sound.AlarmTone
 import com.hazzatur.dosis.shared.importer.PrescriptionFile
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.yield
 import org.junit.After
 import java.io.File
 import java.nio.file.Files
@@ -92,6 +96,23 @@ class DesktopHostTest {
         assertEquals("\"/a/\\\$b\\\"c\"", Autostart.quote("/a/\$b\"c"))
         assertEquals(null, Autostart.currentCommand(mapOf("APPIMAGE" to "relative")).takeIf { System.getProperty("jpackage.app-path") == null })
         assertEquals("\"/x/D.AppImage\" --background", Autostart.currentCommand(mapOf("APPIMAGE" to "/x/D.AppImage")))
+    }
+
+    @Test fun closeStopsBackgroundWorkBeforeClosingTheDatabase() = runBlocking<Unit> {
+        val paths = DesktopPaths(root.resolve("data/dosis"), root.resolve("config"), root.resolve("state/dosis"), root.resolve("run/dosis"))
+        val s = DesktopServices(paths, FakeNotifier(NotifierCaps.none("test")), FakeSound(), autostart = Autostart(paths.autostartFile, null), zones = null)
+        val started = CompletableDeferred<Unit>()
+        // Database work still running when the app quits (e.g. a sync pull).
+        val job = s.scope.launch(Dispatchers.IO) {
+            while (true) {
+                s.db.doses().byIds(listOf("d1"))
+                started.complete(Unit)
+                yield()
+            }
+        }
+        started.await()
+        s.close()
+        assertTrue(job.isCompleted, "background work must be stopped before the database closes")
     }
 
     @Test fun servicesOnDiskArePrivateAndSafetyCopiesWork() = runBlocking<Unit> {

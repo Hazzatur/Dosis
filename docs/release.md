@@ -74,6 +74,7 @@ Check a signed APK: `$ANDROID_HOME/build-tools/36.0.0/apksigner verify --print-c
    ```bash
    git clone --branch v0.8.0 https://github.com/Hazzatur/Dosis.git dosis-release && cd dosis-release
    export JAVA_HOME=/path/to/jdk-21
+   export ANDROID_HOME=/path/to/Android/Sdk          # a fresh clone has no local.properties to point at the SDK
    # Signed if keystore.properties / DOSIS_* are set. The flags keep the passwords out of a long-lived daemon and out
    # of the configuration cache, and make sure nothing is reused from another checkout's build cache.
    ./gradlew --no-daemon --no-configuration-cache --no-build-cache :androidApp:assembleFossRelease

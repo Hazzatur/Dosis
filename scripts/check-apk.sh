@@ -16,10 +16,16 @@
 # Needs only bash and python3.
 set -euo pipefail
 
+# Given paths are made absolute before the cd below, so relative paths work from any directory.
+args=()
+for a in "$@"; do
+  case "$a" in /*) args+=("$a") ;; *) args+=("$PWD/$a") ;; esac
+done
+
 cd "$(dirname "$0")/.."
 
-if [ "$#" -gt 0 ]; then
-  apks=("$@")
+if [ "${#args[@]}" -gt 0 ]; then
+  apks=("${args[@]}")
 else
   mapfile -t apks < <(find androidApp/build/outputs/apk -name '*.apk' 2>/dev/null | sort)
 fi

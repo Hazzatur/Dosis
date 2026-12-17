@@ -22,8 +22,11 @@ import com.hazzatur.dosis.shared.repo.DosisRepository
 import com.hazzatur.dosis.sync.CommonSyncController
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.datetime.TimeZone
 import kotlin.time.Clock
 
@@ -112,7 +115,12 @@ class DesktopServices(
     /** Files that libraries created with the umask's mode (DataStore, SQLite's WAL) go back to 0600. */
     fun tightenFiles() = PrivateFiles.tighten(paths.data)
 
+    /**
+     * Stops the background work first, then closes the database: a write still running when the database closes can
+     * crash in SQLite's native code. The wait is bounded so a stuck job can't keep the app from quitting.
+     */
     fun close() {
+        runCatching { runBlocking { withTimeoutOrNull(2_000) { scope.coroutineContext[Job]?.cancelAndJoin() } } }
         runCatching { db.close() }
     }
 }
